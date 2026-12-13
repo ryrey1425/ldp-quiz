@@ -65,6 +65,15 @@ body[data-stage="stage-5"] {
   --accent-b: #7c3aed;
 }
 
+body[data-stage="nightmare"] {
+  /* 💀 NIGHTMARE GENIUS MODE — CRIMSON ULTRAVIOLET GOLD */
+  --bg-grad: linear-gradient(135deg, #1b052b 0%, #9d0208 38%, #ff0055 68%, #f59e0b 100%);
+  --glow-a: rgba(255, 0, 85, 0.55);
+  --glow-b: rgba(250, 204, 21, 0.5);
+  --accent-a: #dc2626;
+  --accent-b: #9333ea;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -497,6 +506,18 @@ body.modal-open {
 .mega-secondary { background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%); }
 .mega-warn { background: linear-gradient(135deg, #f59e0b 0%, #ec4899 100%); width: 100%; }
 
+.mega-nightmare {
+  width: 100%;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, #1f0633 0%, #be123c 50%, #f59e0b 100%);
+  box-shadow: 0 0 0 3px #fde047, 0 7px 0 2px var(--border-ink);
+}
+
+.nightmare-badge {
+  background: #ff0055 !important;
+  color: #fff !important;
+}
+
 .mega-badge {
   position: absolute;
   top: -12px;
@@ -784,6 +805,51 @@ body.modal-open {
   color: var(--accent-a);
   font-family: var(--font-display);
   font-size: 0.82rem;
+}
+
+/* 6. Type-It Recall Input Mechanic */
+.recall-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recall-input {
+  width: 100%;
+  padding: 15px 16px;
+  border: 3.5px solid var(--border-ink);
+  border-radius: 18px;
+  background: #fff9fd;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--border-ink);
+  box-shadow: 0 5px 0 var(--border-ink);
+  outline: none;
+}
+
+.recall-input:focus {
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(255, 0, 85, 0.25), 0 5px 0 var(--border-ink);
+}
+
+.recall-input.is-correct {
+  background: #dcfce7;
+  border-color: #047857;
+  color: #065f46;
+}
+
+.recall-input.is-wrong {
+  background: #ffe4e6;
+  border-color: #be123c;
+  color: #9f1239;
+}
+
+.recall-note {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted-ink);
+  padding-left: 4px;
 }
 
 /* ====== QUESTION CARD ====== */
@@ -1222,8 +1288,30 @@ body.modal-open {
 .feedback-box.wrong .feedback-xp { color: #be123c; }
 .feedback-explain { font-size: 0.92rem; line-height: 1.48; color: var(--border-ink); margin-bottom: 14px; }
 
+.feedback-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.redo-btn {
+  flex: 1 1 170px;
+  padding: 14px;
+  border: 3px solid var(--border-ink);
+  border-radius: 18px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.04rem;
+  box-shadow: 0 5px 0 var(--border-ink);
+  cursor: pointer;
+}
+
+.redo-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--border-ink); }
+
 .next-btn {
-  width: 100%;
+  flex: 1 1 190px;
   padding: 14px;
   border: 3px solid var(--border-ink);
   border-radius: 18px;
@@ -1231,7 +1319,7 @@ body.modal-open {
   color: var(--border-ink);
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.12rem;
+  font-size: 1.08rem;
   box-shadow: 0 5px 0 var(--border-ink);
   cursor: pointer;
 }

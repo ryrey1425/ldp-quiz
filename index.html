@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body data-stage="start">
   <!-- Ultra-Smooth 60fps Colorful Static-Mesh + Lightweight Parallax Background -->
@@ -117,6 +117,13 @@
           </button>
         </div>
 
+        <!-- 😈 NIGHTMARE GENIUS CHALLENGE BANNER -->
+        <button id="btn-start-nightmare" class="mega-btn mega-nightmare" type="button">
+          <span class="mega-badge nightmare-badge">😈 SHE SAID "TOO EASY"?! 💀</span>
+          <span class="mega-title">💀 NIGHTMARE GENIUS GAUNTLET (15 BRUTAL Qs)</span>
+          <span class="mega-sub">✍️ Type-It Recall • 😈 Deep PDF Fine-Print Traps • 🔄 Instant Redo on Any Miss • No Timer!</span>
+        </button>
+
         <!-- ALL LESSONS VISIBLE RIGHT HERE! -->
         <div class="lessons-section">
           <div class="lessons-header">
@@ -212,9 +219,14 @@
             </div>
           </div>
           <p id="feedback-explain" class="feedback-explain"></p>
-          <button id="btn-next" class="next-btn" type="button">
-            Continue ➜
-          </button>
+          <div class="feedback-actions">
+            <button id="btn-redo" class="redo-btn hidden" type="button">
+              🔄 Redo This Question
+            </button>
+            <button id="btn-next" class="next-btn" type="button">
+              Continue ➜
+            </button>
+          </div>
         </div>
       </article>
     </section>
@@ -339,7 +351,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="questions.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="questions.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

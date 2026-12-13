@@ -882,3 +882,270 @@ window.STUDY_NOTES = [
     ]
   }
 ];
+
+/* ==========================================================================
+   😈 NIGHTMARE GENIUS MODE — "SO YOU THINK IT'S TOO EASY?!" (15 BRUTAL Qs)
+   100% strictly from the 8-page PDF fine print • Timer + Type-It + Evil Traps
+   ========================================================================== */
+window.NIGHTMARE_QUESTIONS = [
+  {
+    id: 101,
+    stage: 5,
+    lessonKey: "l12",
+    type: "mcq",
+    timeLimit: 20,
+    lesson: "💀 Nightmare • Page 2 Theme Fine Print",
+    prompt: "<strong>EVIL TRAP!</strong> Five specific theme examples are printed under <em>Theme</em> on Page 2. Which one is <strong>NOT</strong> listed in your PDF?",
+    options: [
+      "Power of Nature",
+      "Traumatic Effects of War",
+      "Triumph of True Love",
+      "Survival of the Fittest"
+    ],
+    answer: 2,
+    hint: "The 5 real examples are darker/heavier: Nature, War, Inner Struggle, Justice, Survival...",
+    explanation: "Page 2 lists exactly 5 examples: <strong>Power of Nature, Traumatic Effects of War, Man's Inner Struggle, Serving Justice, and Survival of the Fittest</strong>. <em>Triumph of True Love</em> is NOT listed!"
+  },
+  {
+    id: 102,
+    stage: 5,
+    lessonKey: "l3",
+    type: "mcq",
+    timeLimit: 18,
+    lesson: "💀 Nightmare • Page 3 Fine Print",
+    prompt: "Which of the four main forms of fiction is explicitly labeled in your notes as the <strong>\"Most debated of the terms\"</strong>?",
+    options: [
+      "Flash Fiction",
+      "Short Story",
+      "Novella",
+      "Novelette"
+    ],
+    answer: 0,
+    hint: "It's the shortest of the main four terms and has 4 different word-count cutoffs (500 / 750 / 1,000 / 1,500)!",
+    explanation: "Under 2.0 on Page 3: <strong>Flash Fiction</strong> — <em>\"Shortest of the main four terms. Most debated of the terms.\"</em>"
+  },
+  {
+    id: 103,
+    stage: 5,
+    lessonKey: "l8",
+    type: "input",
+    timeLimit: 22,
+    lesson: "💀 Nightmare • Page 7 Exact Citation Recall",
+    prompt: "<strong>NO CHOICES! ✍️</strong> Type the name cited in parentheses <code>(______)</code> next to Literary Reportage's definition: <em>\"Allows narrating the events accurately while using fictional/poetic elements to sustain reader's interest.\"</em>",
+    placeholder: "Type author name...",
+    acceptedAnswers: ["tom wolfe", "wolfe"],
+    displayAnswer: "Tom Wolfe",
+    hint: "First name Tom, last name rhymes with an animal that howls at the moon 🐺!",
+    explanation: "<strong>Tom Wolfe</strong> is cited in parentheses right beside the Literary Reportage definition on Page 7!"
+  },
+  {
+    id: 104,
+    stage: 5,
+    lessonKey: "l45",
+    type: "multi",
+    timeLimit: 32,
+    lesson: "💀 Nightmare • Page 5 Character Mastery",
+    prompt: "<strong>PICK ALL 5!</strong> Which five exact tips are listed under <em>How to Make Characters Interesting</em> on Page 5?",
+    options: [
+      "Play against stereotypes",
+      "Give your character a secret",
+      "Lower their inhibitions",
+      "Make them proactive",
+      "Choose a different main character",
+      "Include a family tree",
+      "Use Third Person Omniscient"
+    ],
+    answers: [0, 1, 2, 3, 4],
+    hint: "Skip the genealogy & POV distractors — all 5 are punchy character-personality moves!",
+    explanation: "All 5 tips from Page 5: <strong>Play against stereotypes, Give your character a secret, Lower their inhibitions, Make them proactive, and Choose a different main character</strong>!"
+  },
+  {
+    id: 105,
+    stage: 5,
+    lessonKey: "l10",
+    type: "mcq",
+    timeLimit: 20,
+    lesson: "💀 Nightmare • Page 8 Microscope Trap",
+    prompt: "<strong>MICROSCOPIC DETAIL!</strong> Under Food Writing's <em>2.0 Language</em>, 4 sensory traits are listed (appearances, aromas, textures, taste). Under <em>3.0 Using Sensory Details</em>, <strong>which 5th sense</strong> gets added?",
+    options: [
+      "Temperature",
+      "Sound",
+      "Spice Level",
+      "Plating Symmetry"
+    ],
+    answer: 1,
+    hint: "Think crunch, sizzle, pop, crackle!! 👂",
+    explanation: "Section 2.0 (Language) lists 4 traits, while Section 3.0 (Using Sensory Details) adds the 5th sense: <strong>Sound</strong> (appearance, aroma, taste, texture, and sound)!"
+  },
+  {
+    id: 106,
+    stage: 5,
+    lessonKey: "l45",
+    type: "order",
+    timeLimit: 36,
+    lesson: "💀 Nightmare • Page 5 Exact 5-Step Sequence",
+    prompt: "<strong>EXACT ORDER!</strong> Tap all 5 steps of <em>\"4.0 How to Write Fiction\"</em> (Page 5) in exact sequence from Step 1 to Step 5!",
+    items: [
+      "Choose a \"What If?\" moment",
+      "Create a vivid, yet brief, snapshot",
+      "Condense a full story arc into a few impactful sentences",
+      "Make every single word have an impact",
+      "Refine the story to have lasting impact"
+    ],
+    hint: "Start with 'What If?' → snapshot of setting/characters → condense arc → every word impacts → final refine!",
+    explanation: "Page 5 exact order: <strong>1. Choose a 'What If?' moment → 2. Create a vivid, yet brief, snapshot → 3. Condense a full story arc → 4. Make every single word have an impact → 5. Refine the story to have lasting impact.</strong>"
+  },
+  {
+    id: 107,
+    stage: 5,
+    lessonKey: "l7",
+    type: "mcq",
+    timeLimit: 20,
+    lesson: "💀 Nightmare • Page 6 Biography Fine Print",
+    prompt: "According to Page 6, a <strong>Full-Length Biography</strong> covers the entirety of a person's existence and <em>\"usually includes\"</em> which exact pair of elements?",
+    options: [
+      "Vivid dialogue and a surprise twist ending",
+      "A family tree and chronology of milestones",
+      "Food descriptions and travel maps",
+      "A bystander narrator and sensory sound details"
+    ],
+    answer: 1,
+    hint: "Think ancestry diagram + timeline of major life events!",
+    explanation: "Page 6: <em>\"Entirety of the person's existence, it usually includes a <strong>family tree and chronology of milestones</strong>.\"</em>"
+  },
+  {
+    id: 108,
+    stage: 5,
+    lessonKey: "l12",
+    type: "input",
+    timeLimit: 24,
+    lesson: "💀 Nightmare • Page 1 Spelling & Recall",
+    prompt: "<strong>NO CHOICES! ✍️</strong> Type the name of the <strong>4-Part plot structure</strong> (Intro, Development, Twist, Conclusion) whose parts may feel like separate stories!",
+    placeholder: "Type plot structure name...",
+    acceptedAnswers: ["kishontenketsu", "kishotenketsu"],
+    displayAnswer: "Kishontenketsu",
+    hint: "Starts with 'Kisho...' and ends with '...ketsu'!",
+    explanation: "<strong>Kishontenketsu</strong> (4-Part: Intro, Development, Twist, and Conclusion) — parts may feel like separate stories!"
+  },
+  {
+    id: 109,
+    stage: 5,
+    lessonKey: "l8",
+    type: "multi",
+    timeLimit: 32,
+    lesson: "💀 Nightmare • Page 7 Setting vs Time TRAP!",
+    prompt: "<strong>DON'T FALL FOR THE TIME TRAP!</strong> Pick ONLY the <strong>3 exact bullets</strong> listed under <em>2.0 Importance of Setting</em> (NOT Purposes of Time!):",
+    options: [
+      "Contributes to mood and tone",
+      "Places restrictions or open possibilities",
+      "Use the setting's evolution to show how changing circumstances affect characters",
+      "Determines what kind of technology is available",
+      "Shapes the types of lives characters can lead"
+    ],
+    answers: [0, 1, 2],
+    hint: "Technology & types of lives belong to 'Purposes of Time' — skip those two traps!",
+    explanation: "Nasty trap survived! The 3 bullets under <strong>Importance of Setting</strong> are mood/tone, restrictions/possibilities, and setting's evolution. The other two are under <strong>Purposes of Time</strong>!"
+  },
+  {
+    id: 110,
+    stage: 5,
+    lessonKey: "l7",
+    type: "match",
+    timeLimit: 36,
+    lesson: "💀 Nightmare • Page 6 Bio 4-Way Showdown",
+    prompt: "<strong>SPEED MATCH!</strong> Pair all 4 biographical forms from Page 6 with their exact wording!",
+    pairs: [
+      { left: "Historical/Literary Bio", right: "Focuses on the person and involves poetic truths" },
+      { left: "Paragraph Profile", right: "Brief (1–2 paragraphs), essential details & significance" },
+      { left: "Character Sketch", right: "Look at subject from afar or highlight a singular trait" },
+      { left: "Cradle-to-Current", right: "Person's life, up to the present" }
+    ],
+    hint: "Poetic truths = Historical/Literary; Singular trait = Character Sketch; Up to present = Cradle-to-Current!",
+    explanation: "Every single Page 6 nuance locked in: <strong>Historical/Literary (poetic truths)</strong>, <strong>Paragraph Profile (1–2 paragraphs)</strong>, <strong>Character Sketch (afar / singular trait)</strong>, and <strong>Cradle-to-Current (up to present)</strong>!"
+  },
+  {
+    id: 111,
+    stage: 5,
+    lessonKey: "l45",
+    type: "mcq",
+    timeLimit: 20,
+    lesson: "💀 Nightmare • Page 5 Checklist Sniper",
+    prompt: "Under Flash Fiction's 6-item <strong>\"How to Write\"</strong> list on Page 5, which specific <strong>Point of View</strong> is explicitly recommended as item #4?",
+    options: [
+      "First-person POV",
+      "Second-person POV",
+      "Third Person Limited",
+      "Third Person Omniscient"
+    ],
+    answer: 0,
+    hint: "The most personal POV ('I') helps compress emotion fast in a super-short story!",
+    explanation: "Page 5 Flash Fiction 'How to Write': 1. Strong Imagery, 2. Stick to one moment, 3. One or Two Characters, 4. <strong>First-person POV</strong>, 5. Surprise Reader, 6. Make Good Use of Your Title."
+  },
+  {
+    id: 112,
+    stage: 5,
+    lessonKey: "l8",
+    type: "mcq",
+    timeLimit: 20,
+    lesson: "💀 Nightmare • Page 7 Exact Contestation",
+    prompt: "According to Page 7, why is <strong>Literary Reportage</strong> <em>\"often contested in the journalistic community\"</em>?",
+    options: [
+      "Because it refuses to include dialogue or real interviews",
+      "Because it posits that it becomes more than \"news,\" but \"stories\"",
+      "Because it must always be written in 100 words or less",
+      "Because it forbids writers from participating in the event"
+    ],
+    answer: 1,
+    hint: "Two exact words in quotation marks on Page 7: more than ____, but ____!",
+    explanation: "Page 7: <em>\"Often contested in the journalistic community because it posits that it becomes <strong>more than 'news,' but 'stories.'</strong>\"</em>"
+  },
+  {
+    id: 113,
+    stage: 5,
+    lessonKey: "l10",
+    type: "match",
+    timeLimit: 36,
+    lesson: "💀 Nightmare • Page 8 Food Techniques Match",
+    prompt: "<strong>SPEED MATCH!</strong> Match these 4 Food Writing Techniques (Page 8) to their exact descriptions!",
+    pairs: [
+      { left: "Finding a Story", right: "Look beyond the food; identify its history and issues" },
+      { left: "Establishing a Focus", right: "Determine what readers should learn, discover, or appreciate" },
+      { left: "Gathering Information", right: "Use observations, interviews, and credible references" },
+      { left: "Considering Audience", right: "Explain unfamiliar terms, provide background, clear language" }
+    ],
+    hint: "Observations/interviews = Gathering Info; Explain unfamiliar terms = Considering Audience!",
+    explanation: "You just nailed all 4 Page 8 Food Writing Considerations & Techniques word-for-word!"
+  },
+  {
+    id: 114,
+    stage: 5,
+    lessonKey: "l12",
+    type: "mcq",
+    timeLimit: 18,
+    lesson: "💀 Nightmare • Page 1 Exact Wording",
+    prompt: "Which plot type is defined word-for-word on Page 1 as: <em>\"The hero's initial state of equilibrium and the adventures that take him there and back\"</em>?",
+    options: [
+      "Traditional Plot Structure",
+      "Hero's Journey",
+      "Episodic Plot",
+      "Montage"
+    ],
+    answer: 1,
+    hint: "Equilibrium → adventures → there and back = classic mythic quest!",
+    explanation: "<strong>Hero's Journey</strong> — <em>\"The hero's initial state of equilibrium and the adventures that take him there and back.\"</em>"
+  },
+  {
+    id: 115,
+    stage: 5,
+    lessonKey: "l10",
+    type: "input",
+    timeLimit: 22,
+    lesson: "💀 FINAL NIGHTMARE BOSS • Page 8 Author Recall",
+    prompt: "<strong>FINAL BOSS RECALL!! 👑💀</strong> Without looking at choices, type the author of the Lesson 11 Focus Text <em>\"Chef Whites Sinarapan\"</em>!",
+    placeholder: "Type full name or last name...",
+    acceptedAnswers: ["assad baunto", "baunto"],
+    displayAnswer: "Assad Baunto",
+    hint: "First name starts with A, last name starts with B (A____ B_____)!",
+    explanation: "<strong>Assad Baunto</strong> wrote <em>Chef Whites Sinarapan</em> (Page 8, Lesson 11 Focus Text)! BOW DOWN TO THE GENIUS!! 👑💎"
+  }
+];
