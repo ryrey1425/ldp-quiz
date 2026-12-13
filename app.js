@@ -1,0 +1,1018 @@
+/* ==========================================================================
+   CREATIVE COMP 2 — RAINBOW PROGRESSIVE QUIZ ENGINE
+   Web Audio Synth + Confetti Particle Engine + 5 Interactive Question Types
+   ========================================================================== */
+
+(() => {
+  "use strict";
+
+  /* ==================== SOUND SYNTH (WEB AUDIO API) ==================== */
+  class CandySound {
+    constructor() {
+      this.enabled = true;
+      this.ctx = null;
+    }
+    ensure() {
+      if (!this.enabled) return null;
+      if (!this.ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) this.ctx = new AC();
+      }
+      if (this.ctx && this.ctx.state === "suspended") {
+        this.ctx.resume().catch(() => {});
+      }
+      return this.ctx;
+    }
+    tone(freq, dur = 0.14, type = "triangle", vol = 0.14, delay = 0) {
+      const ctx = this.ensure();
+      if (!ctx) return;
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+    tap() {
+      this.tone(540, 0.07, "sine", 0.09);
+    }
+    correct(streak = 1) {
+      const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66];
+      const base = scale[Math.min(streak - 1, scale.length - 1)];
+      this.tone(base, 0.14, "triangle", 0.15, 0);
+      this.tone(base * 1.25, 0.16, "triangle", 0.14, 0.07);
+      this.tone(base * 1.5, 0.24, "sine", 0.13, 0.14);
+    }
+    wrong() {
+      this.tone(240, 0.16, "sawtooth", 0.07, 0);
+      this.tone(195, 0.24, "triangle", 0.09, 0.11);
+    }
+    hint() {
+      this.tone(660, 0.1, "sine", 0.11, 0);
+      this.tone(880, 0.18, "sine", 0.11, 0.08);
+    }
+    fanfare() {
+      const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
+      notes.forEach((n, i) => this.tone(n, 0.22, "triangle", 0.14, i * 0.085));
+    }
+  }
+
+  /* ==================== CONFETTI & SPARKLE ENGINE ==================== */
+  class ConfettiEngine {
+    constructor(canvas) {
+      this.canvas = canvas;
+      this.ctx = canvas.getContext("2d");
+      this.particles = [];
+      this.running = false;
+      this.colors = [
+        "#ff2e93", "#ff8c00", "#fde047", "#10b981",
+        "#06b6d4", "#8b5cf6", "#ffffff", "#ff6ec7"
+      ];
+      this.resize();
+      window.addEventListener("resize", () => this.resize());
+    }
+    resize() {
+      this.canvas.width = window.innerWidth;
+      this.canvas.height = window.innerHeight;
+    }
+    burst(count = 55, originX = window.innerWidth / 2, originY = window.innerHeight * 0.45) {
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 4 + Math.random() * 11;
+        this.particles.push({
+          x: originX,
+          y: originY,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 4,
+          size: 6 + Math.random() * 8,
+          color: this.colors[Math.floor(Math.random() * this.colors.length)],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.28,
+          shape: Math.random() > 0.45 ? "rect" : "circle",
+          life: 1,
+          decay: 0.011 + Math.random() * 0.01
+        });
+      }
+      if (!this.running) {
+        this.running = true;
+        this.loop();
+      }
+    }
+    fireworks() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      this.burst(70, w * 0.25, h * 0.32);
+      setTimeout(() => this.burst(70, w * 0.75, h * 0.3), 260);
+      setTimeout(() => this.burst(90, w * 0.5, h * 0.25), 540);
+    }
+    loop() {
+      const { ctx, canvas } = this;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      this.particles = this.particles.filter(p => p.life > 0);
+      for (const p of this.particles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.26; // gravity
+        p.vx *= 0.99;
+        p.rot += p.vrot;
+        p.life -= p.decay;
+
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.color;
+        if (p.shape === "rect") {
+          ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
+        } else {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+      if (this.particles.length > 0) {
+        requestAnimationFrame(() => this.loop());
+      } else {
+        this.running = false;
+      }
+    }
+  }
+
+  /* ==================== HELPERS ==================== */
+  const $ = (id) => document.getElementById(id);
+  const shuffle = (arr) => {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+  const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
+
+  const sound = new CandySound();
+  const fx = new ConfettiEngine($("fx-canvas"));
+
+  /* ==================== FLOATING STICKERS ==================== */
+  function spawnBackgroundStickers() {
+    const container = $("floating-stickers");
+    const icons = ["💖", "✨", "📚", "🌈", "⚡", "🎀", "🔥", "👑", "✍️", "🍜", "🎭", "🌟", "💫", "🦋"];
+    container.innerHTML = "";
+    for (let i = 0; i < 20; i++) {
+      const el = document.createElement("span");
+      el.className = "sticker";
+      el.textContent = icons[i % icons.length];
+      el.style.left = `${(i * 5.2 + Math.random() * 4) % 96}%`;
+      el.style.setProperty("--sz", `${1.35 + Math.random() * 1.4}rem`);
+      el.style.setProperty("--dur", `${13 + Math.random() * 14}s`);
+      el.style.setProperty("--delay", `${-Math.random() * 20}s`);
+      container.appendChild(el);
+    }
+  }
+
+  /* ==================== POPUP + TOAST ==================== */
+  function spawnFloatingPop(text, x = window.innerWidth / 2, y = window.innerHeight * 0.4) {
+    const el = document.createElement("div");
+    el.className = "float-pop";
+    el.textContent = text;
+    el.style.left = `${x}px`;
+    el.style.top = `${y}px`;
+    $("popups-layer").appendChild(el);
+    setTimeout(() => el.remove(), 1200);
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.remove("hidden");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.add("hidden"), 2500);
+  }
+
+  /* ==================== GAME STATE ==================== */
+  const state = {
+    playerName: "Love",
+    mode: "full", // 'full' | 'sprint' | 'retry'
+    queue: [],
+    index: 0,
+    score: 0,
+    streak: 0,
+    bestStreak: 0,
+    hintsLeft: 3,
+    hintUsedOnCurrent: false,
+    answered: false,
+    correctCount: 0,
+    missedQuestions: [],
+    stageStats: {} // stageId -> { total, correct }
+  };
+
+  function getDisplayName() {
+    const raw = ($("player-name").value || "").trim();
+    return raw || "Love";
+  }
+
+  function showScreen(name) {
+    ["start", "quiz", "stage", "results"].forEach(s => {
+      $(`screen-${s}`).classList.toggle("active", s === name);
+    });
+    $("btn-home").classList.toggle("hidden", name === "start");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function setStageTheme(stageId) {
+    if (!stageId) {
+      document.body.setAttribute("data-stage", "start");
+    } else {
+      document.body.setAttribute("data-stage", `stage-${stageId}`);
+    }
+  }
+
+  function getStageObj(stageId) {
+    return window.STAGES.find(s => s.id === stageId) || window.STAGES[0];
+  }
+
+  /* ==================== START QUIZ ==================== */
+  function startQuiz(mode, customQueue = null) {
+    sound.tap();
+    state.playerName = getDisplayName();
+    state.mode = mode;
+
+    if (customQueue) {
+      state.queue = customQueue.slice();
+    } else if (mode === "sprint") {
+      state.queue = window.QUESTIONS.filter(q => q.sprint);
+    } else {
+      state.queue = window.QUESTIONS.slice();
+    }
+
+    state.index = 0;
+    state.score = 0;
+    state.streak = 0;
+    state.bestStreak = 0;
+    state.hintsLeft = 3;
+    state.correctCount = 0;
+    state.missedQuestions = [];
+    state.stageStats = {};
+    window.STAGES.forEach(s => {
+      state.stageStats[s.id] = { total: 0, correct: 0 };
+    });
+
+    showScreen("quiz");
+    fx.burst(40);
+    renderQuestion();
+  }
+
+  /* ==================== HUD UPDATE ==================== */
+  function updateHUD(q) {
+    const st = getStageObj(q.stage);
+    setStageTheme(q.stage);
+
+    $("hud-stage-emoji").textContent = st.emoji;
+    $("hud-stage-code").textContent = `${st.code} • ${st.difficulty}`;
+    $("hud-stage-name").textContent = st.name;
+
+    $("hud-score").textContent = state.score;
+    $("hud-streak").textContent = state.streak;
+    $("hud-hints").textContent = state.hintsLeft;
+    $("btn-hint").disabled = state.hintsLeft <= 0 || state.hintUsedOnCurrent || state.answered;
+
+    const streakPill = $("hud-streak-pill");
+    const fever = state.streak >= 3;
+    streakPill.classList.toggle("on-fire", fever);
+    $("quiz-card").classList.toggle("fever-mode", fever);
+
+    // Stage progress dots
+    document.querySelectorAll("#stage-dots .s-dot").forEach(dot => {
+      const sNum = Number(dot.dataset.s);
+      dot.classList.toggle("done", sNum < q.stage);
+      dot.classList.toggle("current", sNum === q.stage);
+    });
+
+    // Progress bar
+    const pct = Math.round((state.index / state.queue.length) * 100);
+    $("progress-fill").style.width = `${pct}%`;
+    $("hud-q-counter").textContent = `Question ${state.index + 1} / ${state.queue.length}`;
+
+    if (state.streak >= 5) {
+      $("hud-fever-label").textContent = `🌈 ULTRA FEVER x3 XP!! (${state.streak} streak)`;
+    } else if (state.streak >= 3) {
+      $("hud-fever-label").textContent = `🔥 FEVER MODE x2 XP! (${state.streak} streak)`;
+    } else {
+      $("hud-fever-label").textContent = `${st.emoji} ${st.subtitle}`;
+    }
+  }
+
+  /* ==================== RENDER QUESTION ==================== */
+  function renderQuestion() {
+    const q = state.queue[state.index];
+    state.answered = false;
+    state.hintUsedOnCurrent = false;
+
+    const card = $("quiz-card");
+    card.classList.remove("shake", "pop-correct");
+
+    updateHUD(q);
+
+    $("q-lesson-badge").textContent = q.lesson;
+    const typeLabels = {
+      mcq: "🎯 Multiple Choice",
+      tf: "⚡ True or False",
+      multi: "🔥 Multi-Select Combo",
+      order: "🪜 Tap in Order",
+      match: "🧩 Tap-to-Pair Match"
+    };
+    $("q-type-badge").textContent = typeLabels[q.type] || "Quiz";
+    $("q-prompt").innerHTML = q.prompt;
+
+    $("hint-box").classList.add("hidden");
+    $("feedback-box").classList.add("hidden");
+    $("feedback-box").classList.remove("correct", "wrong");
+
+    const zone = $("answer-zone");
+    zone.innerHTML = "";
+
+    if (q.type === "mcq") renderMCQ(q, zone);
+    else if (q.type === "tf") renderTF(q, zone);
+    else if (q.type === "multi") renderMulti(q, zone);
+    else if (q.type === "order") renderOrder(q, zone);
+    else if (q.type === "match") renderMatch(q, zone);
+  }
+
+  /* --- 1. Multiple Choice --- */
+  function renderMCQ(q, zone) {
+    const letters = ["A", "B", "C", "D"];
+    q.options.forEach((opt, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `mcq-btn color-${idx % 4}`;
+      btn.dataset.idx = idx;
+      btn.innerHTML = `<span class="mcq-letter">${letters[idx]}</span><span>${opt}</span>`;
+      btn.addEventListener("click", (e) => {
+        if (state.answered) return;
+        const isRight = idx === q.answer;
+        zone.querySelectorAll(".mcq-btn").forEach((b, bIdx) => {
+          b.disabled = true;
+          if (bIdx === q.answer) b.classList.add("is-correct");
+          else if (bIdx === idx && !isRight) b.classList.add("is-wrong");
+        });
+        finishQuestion(isRight, q, e.clientX, e.clientY);
+      });
+      zone.appendChild(btn);
+    });
+  }
+
+  /* --- 2. True / False --- */
+  function renderTF(q, zone) {
+    const grid = document.createElement("div");
+    grid.className = "tf-grid";
+
+    const choices = [
+      { val: true, label: "TRUE", ico: "💖", cls: "tf-true" },
+      { val: false, label: "FALSE", ico: "💥", cls: "tf-false" }
+    ];
+
+    choices.forEach(c => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `tf-btn ${c.cls}`;
+      btn.innerHTML = `<span class="tf-ico">${c.ico}</span><span>${c.label}</span>`;
+      btn.addEventListener("click", (e) => {
+        if (state.answered) return;
+        const isRight = c.val === q.answer;
+        grid.querySelectorAll(".tf-btn").forEach((b, i) => {
+          b.disabled = true;
+          const bVal = choices[i].val;
+          if (bVal === q.answer) b.classList.add("is-correct");
+          else b.classList.add("is-wrong");
+        });
+        finishQuestion(isRight, q, e.clientX, e.clientY);
+      });
+      grid.appendChild(btn);
+    });
+
+    zone.appendChild(grid);
+  }
+
+  /* --- 3. Multi-Select Boss Chips --- */
+  function renderMulti(q, zone) {
+    const picked = new Set();
+    const needed = q.answers.length;
+
+    const bar = document.createElement("div");
+    bar.className = "multi-hint-bar";
+    bar.innerHTML = `<span>Tap all ${needed} correct answers!</span><span id="multi-count">Selected: 0 / ${needed}</span>`;
+    zone.appendChild(bar);
+
+    const grid = document.createElement("div");
+    grid.className = "multi-grid";
+
+    // Shuffle display order while tracking original indices
+    const order = shuffle(q.options.map((text, origIdx) => ({ text, origIdx })));
+
+    order.forEach(item => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "multi-chip";
+      chip.dataset.orig = item.origIdx;
+      chip.innerHTML = `<span class="check-dot"></span><span>${item.text}</span>`;
+      chip.addEventListener("click", () => {
+        if (state.answered) return;
+        sound.tap();
+        if (picked.has(item.origIdx)) {
+          picked.delete(item.origIdx);
+          chip.classList.remove("selected");
+          chip.querySelector(".check-dot").textContent = "";
+        } else {
+          picked.add(item.origIdx);
+          chip.classList.add("selected");
+          chip.querySelector(".check-dot").textContent = "✓";
+        }
+        $("multi-count").textContent = `Selected: ${picked.size} / ${needed}`;
+        submitBtn.disabled = picked.size === 0;
+      });
+      grid.appendChild(chip);
+    });
+    zone.appendChild(grid);
+
+    const submitBtn = document.createElement("button");
+    submitBtn.type = "button";
+    submitBtn.className = "lock-btn";
+    submitBtn.textContent = "🔥 Lock In My Combo!";
+    submitBtn.disabled = true;
+
+    submitBtn.addEventListener("click", (e) => {
+      if (state.answered) return;
+      const ansSet = new Set(q.answers);
+      const isRight =
+        picked.size === ansSet.size && [...ansSet].every(a => picked.has(a));
+
+      grid.querySelectorAll(".multi-chip").forEach(chip => {
+        chip.disabled = true;
+        const orig = Number(chip.dataset.orig);
+        const wasPicked = picked.has(orig);
+        const shouldPick = ansSet.has(orig);
+        if (wasPicked && shouldPick) chip.classList.add("is-correct");
+        else if (wasPicked && !shouldPick) chip.classList.add("is-wrong");
+        else if (!wasPicked && shouldPick) chip.classList.add("is-missed");
+      });
+      submitBtn.classList.add("hidden");
+      finishQuestion(isRight, q, e.clientX, e.clientY);
+    });
+
+    zone.appendChild(submitBtn);
+  }
+
+  /* --- 4. Tap-to-Order Builder --- */
+  function renderOrder(q, zone) {
+    const total = q.items.length;
+    const chosen = [];
+    const shuffledItems = shuffle(q.items);
+
+    const slotsWrap = document.createElement("div");
+    slotsWrap.className = "order-slots";
+
+    const poolWrap = document.createElement("div");
+    poolWrap.className = "order-pool";
+
+    const submitBtn = document.createElement("button");
+    submitBtn.type = "button";
+    submitBtn.className = "lock-btn";
+    submitBtn.textContent = "⚡ Lock In Order!";
+    submitBtn.disabled = true;
+
+    function redrawOrder() {
+      slotsWrap.innerHTML = "";
+      for (let i = 0; i < total; i++) {
+        const slot = document.createElement("button");
+        slot.type = "button";
+        slot.className = "order-slot" + (chosen[i] ? " filled" : "");
+        slot.innerHTML = `<span class="slot-num">${i + 1}</span><span>${chosen[i] ? chosen[i] + "  (tap to undo)" : "Tap next stage below..."}</span>`;
+        if (chosen[i] && !state.answered) {
+          slot.addEventListener("click", () => {
+            sound.tap();
+            chosen.splice(i, 1);
+            redrawOrder();
+          });
+        }
+        slotsWrap.appendChild(slot);
+      }
+
+      poolWrap.innerHTML = "";
+      shuffledItems.forEach(item => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "order-chip";
+        chip.textContent = item;
+        chip.disabled = chosen.includes(item) || state.answered;
+        chip.addEventListener("click", () => {
+          if (state.answered || chosen.includes(item)) return;
+          sound.tap();
+          chosen.push(item);
+          redrawOrder();
+        });
+        poolWrap.appendChild(chip);
+      });
+
+      submitBtn.disabled = chosen.length !== total;
+    }
+
+    submitBtn.addEventListener("click", (e) => {
+      if (state.answered || chosen.length !== total) return;
+      const isRight = q.items.every((val, idx) => chosen[idx] === val);
+      slotsWrap.querySelectorAll(".order-slot").forEach((slot, idx) => {
+        slot.disabled = true;
+        slot.innerHTML = `<span class="slot-num">${idx + 1}</span><span>${chosen[idx]}${chosen[idx] === q.items[idx] ? " ✓" : ` → should be ${q.items[idx]}`}</span>`;
+        slot.classList.add(chosen[idx] === q.items[idx] ? "is-correct" : "is-wrong");
+      });
+      poolWrap.classList.add("hidden");
+      submitBtn.classList.add("hidden");
+      finishQuestion(isRight, q, e.clientX, e.clientY);
+    });
+
+    zone.appendChild(slotsWrap);
+    zone.appendChild(poolWrap);
+    zone.appendChild(submitBtn);
+    redrawOrder();
+  }
+
+  /* --- 5. Tap-to-Pair Matching Board --- */
+  function renderMatch(q, zone) {
+    const guide = document.createElement("div");
+    guide.className = "match-guide";
+    guide.textContent = "Tap a pink card on the left, then tap its matching blue card on the right! ✨";
+    zone.appendChild(guide);
+
+    const board = document.createElement("div");
+    board.className = "match-board";
+
+    const leftCol = document.createElement("div");
+    leftCol.className = "match-col";
+    const rightCol = document.createElement("div");
+    rightCol.className = "match-col";
+
+    const leftItems = shuffle(q.pairs.map((p, idx) => ({ idx, text: p.left })));
+    const rightItems = shuffle(q.pairs.map((p, idx) => ({ idx, text: p.right })));
+
+    let selectedLeft = null;
+    let selectedRight = null;
+    let matchedCount = 0;
+    let mistakes = 0;
+    const matchedIds = new Set();
+
+    function tryResolvePair(clickX, clickY) {
+      if (!selectedLeft || !selectedRight) return;
+      const lIdx = Number(selectedLeft.dataset.pair);
+      const rIdx = Number(selectedRight.dataset.pair);
+
+      if (lIdx === rIdx) {
+        sound.correct(matchedCount + 1);
+        const colorCls = `matched-${matchedCount % 4}`;
+        selectedLeft.classList.remove("active-pick");
+        selectedRight.classList.remove("active-pick");
+        selectedLeft.classList.add(colorCls);
+        selectedRight.classList.add(colorCls);
+        selectedLeft.disabled = true;
+        selectedRight.disabled = true;
+        matchedIds.add(lIdx);
+        matchedCount++;
+        fx.burst(18, clickX, clickY);
+        spawnFloatingPop("MATCH! ✨", clickX, clickY);
+        selectedLeft = null;
+        selectedRight = null;
+
+        if (matchedCount === q.pairs.length) {
+          // Clean pass if <= 1 tiny slip, otherwise still celebrates completion with honest feedback!
+          const isClean = mistakes <= 1;
+          guide.textContent = mistakes === 0
+            ? "FLAWLESS PERFECT MATCH!! 💖👑"
+            : `All matched! (${mistakes} tiny slip${mistakes > 1 ? "s" : ""})`;
+          finishQuestion(isClean, q, clickX, clickY);
+        }
+      } else {
+        mistakes++;
+        sound.wrong();
+        const a = selectedLeft;
+        const b = selectedRight;
+        a.classList.remove("active-pick");
+        b.classList.remove("active-pick");
+        a.classList.add("flash-wrong");
+        b.classList.add("flash-wrong");
+        guide.textContent = "Oops, not that pair! Try another combo 💕";
+        setTimeout(() => {
+          a.classList.remove("flash-wrong");
+          b.classList.remove("flash-wrong");
+        }, 380);
+        selectedLeft = null;
+        selectedRight = null;
+      }
+    }
+
+    leftItems.forEach(item => {
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "match-tile match-left";
+      tile.dataset.pair = item.idx;
+      tile.textContent = item.text;
+      tile.addEventListener("click", (e) => {
+        if (state.answered || matchedIds.has(item.idx)) return;
+        sound.tap();
+        if (selectedLeft) selectedLeft.classList.remove("active-pick");
+        selectedLeft = tile;
+        tile.classList.add("active-pick");
+        tryResolvePair(e.clientX, e.clientY);
+      });
+      leftCol.appendChild(tile);
+    });
+
+    rightItems.forEach(item => {
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "match-tile match-right";
+      tile.dataset.pair = item.idx;
+      tile.textContent = item.text;
+      tile.addEventListener("click", (e) => {
+        if (state.answered || matchedIds.has(item.idx)) return;
+        sound.tap();
+        if (selectedRight) selectedRight.classList.remove("active-pick");
+        selectedRight = tile;
+        tile.classList.add("active-pick");
+        tryResolvePair(e.clientX, e.clientY);
+      });
+      rightCol.appendChild(tile);
+    });
+
+    board.appendChild(leftCol);
+    board.appendChild(rightCol);
+    zone.appendChild(board);
+  }
+
+  /* ==================== FINISH QUESTION & SCORING ==================== */
+  function finishQuestion(isRight, q, x, y) {
+    state.answered = true;
+    $("btn-hint").disabled = true;
+
+    const stStat = state.stageStats[q.stage];
+    if (stStat) stStat.total++;
+
+    const card = $("quiz-card");
+    const fb = $("feedback-box");
+    fb.classList.remove("hidden", "correct", "wrong");
+
+    const popX = x || window.innerWidth / 2;
+    const popY = y || window.innerHeight * 0.45;
+
+    if (isRight) {
+      state.correctCount++;
+      if (stStat) stStat.correct++;
+      state.streak++;
+      if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+
+      const mult = state.streak >= 5 ? 3 : state.streak >= 3 ? 2 : 1;
+      const baseXP = 100 + (q.stage - 1) * 35;
+      const earned = baseXP * mult;
+      state.score += earned;
+
+      sound.correct(state.streak);
+      fx.burst(state.streak >= 3 ? 65 : 35, popX, popY);
+      spawnFloatingPop(
+        mult > 1 ? `+${earned} XP 🔥 x${mult}!` : `+${earned} XP ✨`,
+        popX,
+        popY
+      );
+
+      card.classList.add("pop-correct");
+      fb.classList.add("correct");
+      $("feedback-emoji").textContent = state.streak >= 3 ? "🔥" : "💖";
+      $("feedback-title").textContent = pickRandom(window.PRAISE_LINES);
+      $("feedback-xp").textContent = mult > 1
+        ? `+${earned} XP (${state.streak} Streak • x${mult} FEVER BONUS!)`
+        : `+${earned} XP`;
+    } else {
+      state.streak = 0;
+      if (!state.missedQuestions.some(m => m.id === q.id)) {
+        state.missedQuestions.push(q);
+      }
+
+      sound.wrong();
+      card.classList.add("shake");
+      fb.classList.add("wrong");
+      $("feedback-emoji").textContent = "💌";
+      $("feedback-title").textContent = pickRandom(window.COMFORT_LINES);
+      $("feedback-xp").textContent = "Saved to your Practice Missed list for later!";
+    }
+
+    $("feedback-explain").innerHTML = q.explanation;
+
+    // Update live HUD numbers
+    $("hud-score").textContent = state.score;
+    $("hud-streak").textContent = state.streak;
+    $("hud-streak-pill").classList.toggle("on-fire", state.streak >= 3);
+    $("quiz-card").classList.toggle("fever-mode", state.streak >= 3);
+
+    // Label next button
+    const nextQ = state.queue[state.index + 1];
+    if (!nextQ) {
+      $("btn-next").textContent = "🏆 See My Final Crown & Score!";
+    } else if (nextQ.stage > q.stage && state.mode !== "retry") {
+      const nextSt = getStageObj(nextQ.stage);
+      $("btn-next").textContent = `🎉 Stage ${q.stage} Clear! Unlock ${nextSt.name} ${nextSt.emoji}`;
+    } else {
+      $("btn-next").textContent = "Next Question ➜";
+    }
+
+    // Smooth scroll feedback into view on small phones
+    setTimeout(() => {
+      fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }, 80);
+  }
+
+  /* ==================== SWEET HINT LIFELINE ==================== */
+  function useSweetHint() {
+    if (state.answered || state.hintsLeft <= 0 || state.hintUsedOnCurrent) return;
+    const q = state.queue[state.index];
+    state.hintsLeft--;
+    state.hintUsedOnCurrent = true;
+    sound.hint();
+
+    $("hud-hints").textContent = state.hintsLeft;
+    $("btn-hint").disabled = true;
+    $("hint-text").textContent = q.hint;
+    $("hint-box").classList.remove("hidden");
+
+    // Bonus perk on MCQ: cross out 1 wrong choice automatically!
+    if (q.type === "mcq") {
+      const wrongBtns = [...document.querySelectorAll("#answer-zone .mcq-btn")]
+        .filter(b => Number(b.dataset.idx) !== q.answer);
+      if (wrongBtns.length > 0) {
+        const victim = pickRandom(wrongBtns);
+        victim.classList.add("eliminated");
+        victim.disabled = true;
+      }
+    }
+    showToast("💌 Sweet Hint unlocked!");
+  }
+
+  /* ==================== ADVANCE / STAGE CLEAR / RESULTS ==================== */
+  function handleNext() {
+    sound.tap();
+    const prevQ = state.queue[state.index];
+    state.index++;
+
+    if (state.index >= state.queue.length) {
+      showResults();
+      return;
+    }
+
+    const nextQ = state.queue[state.index];
+    if (nextQ.stage > prevQ.stage && state.mode !== "retry") {
+      showStageTransition(prevQ.stage, nextQ.stage);
+    } else {
+      renderQuestion();
+    }
+  }
+
+  function showStageTransition(clearedId, nextId) {
+    const cleared = getStageObj(clearedId);
+    const next = getStageObj(nextId);
+    const stStat = state.stageStats[clearedId] || { total: 1, correct: 1 };
+    const acc = stStat.total > 0 ? Math.round((stStat.correct / stStat.total) * 100) : 100;
+
+    setStageTheme(nextId);
+    sound.fanfare();
+    fx.fireworks();
+
+    $("stage-clear-emoji").textContent = cleared.emoji;
+    $("stage-clear-kicker").textContent = `${cleared.code} COMPLETE!`;
+    $("stage-clear-title").textContent = cleared.clearTitle;
+    $("stage-clear-msg").textContent = cleared.clearMsg;
+
+    $("stage-acc").textContent = `${acc}%`;
+    $("stage-total-xp").textContent = state.score;
+    $("stage-best-streak").textContent = `${state.bestStreak}🔥`;
+
+    $("nsp-emoji").textContent = next.emoji;
+    $("nsp-name").textContent = `${next.code}: ${next.name}`;
+    $("nsp-sub").textContent = `Difficulty: ${next.difficulty} • ${next.subtitle}`;
+    $("nsp-cheer").textContent = next.cheer;
+    $("btn-next-stage-label").textContent = `🚀 Start ${next.code}: ${next.name}!`;
+
+    showScreen("stage");
+  }
+
+  function showResults() {
+    setStageTheme(5);
+    sound.fanfare();
+    fx.fireworks();
+
+    const total = state.queue.length;
+    const acc = total > 0 ? Math.round((state.correctCount / total) * 100) : 0;
+    const name = state.playerName;
+
+    let rank = "B+";
+    let kicker = "RISING STORYTELLER ✨";
+    let title = `Great Run, ${name}!! 💖`;
+    let loveNote = `You powered all the way through the escalating difficulty levels, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this quiz for real! 💪🌈`;
+
+    if (acc >= 95) {
+      rank = "S+";
+      kicker = "ULTIMATE CREATIVE COMP QUEEN 👑🌈";
+      title = `ABSOLUTELY ICONIC, ${name.toUpperCase()}!! 🏆`;
+      loveNote = `WAIT A SECOND — ${acc}%?! You literally destroyed every stage from Easy all the way to the Prismatic Final Boss! I am SO unbelievably proud of you, ${name}. Go ace that test like the genius you are!! 💖✨`;
+    } else if (acc >= 85) {
+      rank = "A+";
+      kicker = "CREATIVE COMP SUPERSTAR 🌟";
+      title = `You Crushed It, ${name}!! 💖`;
+      loveNote = `${acc}% across all 5 progressive difficulty stages — that's seriously impressive, ${name}! Review the tiny handful you missed and you're 100% locked in for a perfect score! 🔥✨`;
+    } else if (acc >= 70) {
+      rank = "A";
+      kicker = "PLOT TWIST CHAMPION ⚡";
+      title = `Awesome Job, ${name}!! 🎀`;
+      loveNote = `You're already super solid on most of Term 2, ${name}! Tap the Practice Missed button below to conquer the spicy Stage 4–5 Boss questions in 2 minutes! 💕`;
+    }
+
+    $("res-rank").textContent = rank;
+    $("res-kicker").textContent = kicker;
+    $("res-title").textContent = title;
+    $("res-love-note").textContent = loveNote;
+
+    $("res-score-frac").textContent = `${state.correctCount}/${total}`;
+    $("res-accuracy").textContent = `${acc}%`;
+    $("res-xp").textContent = state.score;
+    $("res-streak").textContent = `${state.bestStreak}🔥`;
+
+    // Stage breakdown bars
+    const bars = $("res-breakdown-bars");
+    bars.innerHTML = "";
+    const barGradients = [
+      "linear-gradient(90deg, #ff6ec7, #38bdf8)",
+      "linear-gradient(90deg, #ff512f, #ffbe0b)",
+      "linear-gradient(90deg, #8b5cf6, #06b6d4)",
+      "linear-gradient(90deg, #ff0055, #facc15)",
+      "linear-gradient(90deg, #ff0080, #fde047, #00dfd8)"
+    ];
+
+    window.STAGES.forEach((st, idx) => {
+      const stat = state.stageStats[st.id];
+      if (!stat || stat.total === 0) return;
+      const pct = Math.round((stat.correct / stat.total) * 100);
+      const row = document.createElement("div");
+      row.className = "bd-row";
+      row.innerHTML = `
+        <span>${st.emoji} ${st.name}</span>
+        <div class="bd-track">
+          <div class="bd-fill" style="width: ${pct}%; background: ${barGradients[idx]}"></div>
+        </div>
+        <span>${stat.correct}/${stat.total}</span>
+      `;
+      bars.appendChild(row);
+    });
+
+    // Retry Missed button
+    const retryBtn = $("btn-retry-missed");
+    if (state.missedQuestions.length > 0) {
+      retryBtn.classList.remove("hidden");
+      $("btn-retry-missed-label").textContent =
+        `🔁 Practice My ${state.missedQuestions.length} Missed Question${state.missedQuestions.length > 1 ? "s" : ""}`;
+    } else {
+      retryBtn.classList.add("hidden");
+    }
+
+    showScreen("results");
+  }
+
+  /* ==================== SHARE SCORE CARD ==================== */
+  function copyScoreCard() {
+    const total = state.queue.length;
+    const acc = Math.round((state.correctCount / total) * 100);
+    const rank = $("res-rank").textContent;
+    const text =
+      `💖 Creative Comp 2 Rainbow Quiz Result!\n` +
+      `👑 Player: ${state.playerName}\n` +
+      `🏆 Rank: ${rank} (${state.correctCount}/${total} • ${acc}%)\n` +
+      `⭐ Total XP: ${state.score} | 🔥 Max Streak: ${state.bestStreak}\n` +
+      `🌈 Survived Stage 1 Easy ➜ Stage 5 Final Boss!`;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text)
+        .then(() => showToast("💌 Score card copied! Paste & send it to him!"))
+        .catch(() => showToast("💖 Take a screenshot & send it to him!"));
+    } else {
+      showToast("💖 Take a screenshot & send it to him!");
+    }
+  }
+
+  /* ==================== CHEAT SHEET / NOTES MODAL ==================== */
+  function renderNotes(filter = "") {
+    const container = $("notes-content");
+    const q = filter.trim().toLowerCase();
+    container.innerHTML = "";
+
+    const matched = window.STUDY_NOTES.filter(sec => {
+      if (!q) return true;
+      return (
+        sec.title.toLowerCase().includes(q) ||
+        sec.bullets.some(b => b.toLowerCase().includes(q))
+      );
+    });
+
+    if (matched.length === 0) {
+      container.innerHTML = `<p style="text-align:center;font-weight:700;padding:24px;color:#6b7280;">No matching notes found for "${filter}" ✨</p>`;
+      return;
+    }
+
+    matched.forEach(sec => {
+      const card = document.createElement("div");
+      card.className = "note-card";
+      const bulletsHtml = sec.bullets
+        .filter(b => !q || b.toLowerCase().includes(q) || sec.title.toLowerCase().includes(q))
+        .map(b => `<li>${b}</li>`)
+        .join("");
+
+      card.innerHTML = `
+        <div class="note-card-head" style="background: ${sec.color}">
+          <span>${sec.title}</span>
+          <span class="note-page-badge">${sec.badge}</span>
+        </div>
+        <ul>${bulletsHtml}</ul>
+      `;
+      container.appendChild(card);
+    });
+  }
+
+  function openNotes() {
+    sound.tap();
+    renderNotes($("notes-search").value);
+    $("notes-modal").classList.remove("hidden");
+  }
+
+  function closeNotes() {
+    sound.tap();
+    $("notes-modal").classList.add("hidden");
+  }
+
+  /* ==================== EVENT WIRING ==================== */
+  $("btn-start-full").addEventListener("click", () => startQuiz("full"));
+  $("btn-start-sprint").addEventListener("click", () => startQuiz("sprint"));
+  $("btn-next").addEventListener("click", handleNext);
+  $("btn-hint").addEventListener("click", useSweetHint);
+
+  $("btn-enter-next-stage").addEventListener("click", () => {
+    sound.tap();
+    showScreen("quiz");
+    renderQuestion();
+  });
+
+  $("btn-retry-missed").addEventListener("click", () => {
+    if (state.missedQuestions.length > 0) {
+      startQuiz("retry", state.missedQuestions.slice());
+    }
+  });
+
+  $("btn-play-again").addEventListener("click", () => {
+    sound.tap();
+    setStageTheme(null);
+    showScreen("start");
+  });
+
+  $("btn-home").addEventListener("click", () => {
+    sound.tap();
+    setStageTheme(null);
+    showScreen("start");
+  });
+
+  $("btn-share-score").addEventListener("click", copyScoreCard);
+
+  $("btn-notes").addEventListener("click", openNotes);
+  $("btn-open-notes-hero").addEventListener("click", openNotes);
+  $("btn-close-notes").addEventListener("click", closeNotes);
+  $("notes-modal").addEventListener("click", (e) => {
+    if (e.target === $("notes-modal")) closeNotes();
+  });
+  $("notes-search").addEventListener("input", (e) => renderNotes(e.target.value));
+
+  $("btn-sound").addEventListener("click", () => {
+    sound.enabled = !sound.enabled;
+    $("sound-icon").textContent = sound.enabled ? "🔊" : "🔇";
+    $("btn-sound").setAttribute("aria-pressed", String(sound.enabled));
+    if (sound.enabled) sound.tap();
+    showToast(sound.enabled ? "🔊 Sound effects ON!" : "🔇 Sound muted");
+  });
+
+  // Keyboard Escape closes notes modal
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !$("notes-modal").classList.contains("hidden")) {
+      closeNotes();
+    }
+  });
+
+  /* ==================== BOOT ==================== */
+  spawnBackgroundStickers();
+})();

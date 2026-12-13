@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>💖 Creative Comp 2 — Rainbow Progressive Quiz!</title>
+  <meta name="description" content="A super colorful, progressively harder Creative Composition 2 Term 2 quiz game made with love!" />
+  <meta property="og:title" content="💖 Creative Comp 2 — Ultimate Rainbow Progressive Quiz!" />
+  <meta property="og:description" content="Starts super easy & breezy, climbs through 5 dazzling color stages all the way to the Prismatic Final Boss! Made with love 💖🌈" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ff2e93" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-stage="start">
+  <!-- Animated Aurora & Sticker Wonderland Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="aurora aurora-4"></div>
+    <div class="grid-overlay"></div>
+    <div id="floating-stickers" class="floating-stickers"></div>
+  </div>
+
+  <!-- Full-Screen Confetti & Sparkle Particle Canvas -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Score / Combo Popups Layer -->
+  <div id="popups-layer" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <header class="top-bar">
+    <button id="btn-home" class="pill-btn pill-home hidden" type="button" aria-label="Back to start">
+      <span>🏠</span><span class="pill-label">Home</span>
+    </button>
+
+    <div class="brand-chip">
+      <span class="brand-sparkle">✨</span>
+      <span>Creative Comp 2 • Term 2</span>
+    </div>
+
+    <div class="top-actions">
+      <button id="btn-notes" class="pill-btn pill-notes" type="button" title="Open Study Cheat Sheet">
+        <span>📖</span><span class="pill-label">Notes</span>
+      </button>
+      <button id="btn-sound" class="pill-btn pill-sound" type="button" title="Toggle Sound Effects" aria-pressed="true">
+        <span id="sound-icon">🔊</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- ==================== 1. START / HERO SCREEN ==================== -->
+    <section id="screen-start" class="screen active">
+      <div class="hero-card rainbow-border">
+        <div class="hero-ribbon">💌 MADE SPECIALLY FOR YOU • GOOD LUCK BABE! 💌</div>
+
+        <div class="hero-mascot-wrap">
+          <div class="hero-mascot">👑</div>
+          <div class="orbit-tag orbit-1">Fiction ✨</div>
+          <div class="orbit-tag orbit-2">Flash ⚡</div>
+          <div class="orbit-tag orbit-3">Bio 📝</div>
+          <div class="orbit-tag orbit-4">Food 🍜</div>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="gradient-text">CREATIVE COMP 2</span>
+          <span class="hero-sub-title">ULTIMATE RAINBOW QUIZ! 🌈</span>
+        </h1>
+
+        <p class="hero-desc">
+          Starts <strong>super easy &amp; breezy</strong>, then levels up across
+          <strong>5 dazzling difficulty stages</strong> until you conquer the
+          <strong>Prismatic Final Boss!</strong>
+        </p>
+
+        <!-- Difficulty Ladder Preview -->
+        <div class="ladder-preview" aria-label="5 Difficulty Stages">
+          <div class="ladder-pill lp-1"><span>🍬</span><small>1. Easy</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-2"><span>🌅</span><small>2. Rising</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-3"><span>⚡</span><small>3. Twist</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-4"><span>🔥</span><small>4. Hard</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-5"><span>👑</span><small>5. BOSS</small></div>
+        </div>
+
+        <!-- Cute Name Input -->
+        <div class="name-box">
+          <label for="player-name" class="name-label">Your cute nickname (optional) 💖</label>
+          <input
+            id="player-name"
+            type="text"
+            maxlength="24"
+            placeholder="e.g. Love, Babe, Queen..."
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- Mode Buttons -->
+        <div class="mode-grid">
+          <button id="btn-start-full" class="mega-btn mega-primary" type="button">
+            <span class="mega-badge">RECOMMENDED 🌟</span>
+            <span class="mega-title">🚀 Full Progressive Adventure</span>
+            <span class="mega-sub">All 30 questions • Stage 1 Easy ➜ Stage 5 Boss</span>
+          </button>
+
+          <button id="btn-start-sprint" class="mega-btn mega-secondary" type="button">
+            <span class="mega-badge">FAST CRAM ⚡</span>
+            <span class="mega-title">⚡ Quick 15-Q Sprint</span>
+            <span class="mega-sub">3 Qs per stage • Fast climb to Final Boss</span>
+          </button>
+        </div>
+
+        <div class="hero-footer-row">
+          <button id="btn-open-notes-hero" class="link-pill" type="button">
+            📖 Peek at the Full 8-Page Cheat Sheet First
+          </button>
+          <span class="perk-pill">💌 3 Sweet Hints Included</span>
+          <span class="perk-pill">🔥 Combo Fever Multiplier</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. QUIZ GAMEPLAY SCREEN ==================== -->
+    <section id="screen-quiz" class="screen">
+      <!-- Live HUD Bar -->
+      <div class="hud-panel">
+        <div class="hud-top">
+          <div class="stage-chip" id="hud-stage-chip">
+            <span id="hud-stage-emoji">🍬</span>
+            <div>
+              <div class="stage-chip-code" id="hud-stage-code">STAGE 1 • EASY</div>
+              <div class="stage-chip-name" id="hud-stage-name">Exposition</div>
+            </div>
+          </div>
+
+          <div class="hud-stats">
+            <div class="stat-pill stat-xp">
+              <span>⭐</span><span id="hud-score">0</span><small>XP</small>
+            </div>
+            <div class="stat-pill stat-streak" id="hud-streak-pill">
+              <span>🔥</span><span id="hud-streak">0</span>
+            </div>
+            <button id="btn-hint" class="stat-pill stat-hint" type="button" title="Use a Sweet Hint!">
+              <span>💌</span><span id="hud-hints">3</span><small>Hints</small>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stage Progress Ladder + Rainbow Bar -->
+        <div class="stage-dots" id="stage-dots" aria-label="Stage progress">
+          <div class="s-dot" data-s="1">🍬</div>
+          <div class="s-dot" data-s="2">🌅</div>
+          <div class="s-dot" data-s="3">⚡</div>
+          <div class="s-dot" data-s="4">🔥</div>
+          <div class="s-dot" data-s="5">👑</div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="hud-q-counter">Question 1 / 30</span>
+            <span id="hud-fever-label" class="fever-label">Warm-Up Mode 💖</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Question Card -->
+      <article id="quiz-card" class="quiz-card">
+        <div class="q-meta-row">
+          <span id="q-lesson-badge" class="lesson-badge">Lesson 1–2 • Elements of Fiction</span>
+          <span id="q-type-badge" class="type-badge">Multiple Choice</span>
+        </div>
+
+        <h2 id="q-prompt" class="q-prompt">Loading question...</h2>
+
+        <!-- Sweet Hint Reveal Box -->
+        <div id="hint-box" class="hint-box hidden">
+          <span class="hint-icon">💌</span>
+          <div>
+            <strong>Sweet Hint from Babe:</strong>
+            <span id="hint-text"></span>
+          </div>
+        </div>
+
+        <!-- Interactive Answer Zone (dynamically rendered per type) -->
+        <div id="answer-zone" class="answer-zone"></div>
+
+        <!-- Feedback Banner + Next Button -->
+        <div id="feedback-box" class="feedback-box hidden">
+          <div class="feedback-header">
+            <span id="feedback-emoji" class="feedback-emoji">🎉</span>
+            <div>
+              <div id="feedback-title" class="feedback-title">Slay!! Too smart!</div>
+              <div id="feedback-xp" class="feedback-xp">+100 XP</div>
+            </div>
+          </div>
+          <p id="feedback-explain" class="feedback-explain"></p>
+          <button id="btn-next" class="next-btn" type="button">
+            Continue ➜
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== 3. STAGE TRANSITION SCREEN ==================== -->
+    <section id="screen-stage" class="screen">
+      <div class="stage-banner-card rainbow-border">
+        <div class="stage-clear-burst" id="stage-clear-emoji">🎀</div>
+        <div class="stage-clear-kicker" id="stage-clear-kicker">STAGE 1 COMPLETE!</div>
+        <h2 class="stage-clear-title" id="stage-clear-title">Exposition Cleared!</h2>
+        <p class="stage-clear-msg" id="stage-clear-msg"></p>
+
+        <div class="stage-mini-stats">
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-acc">100%</div>
+            <div class="mini-lbl">Stage Accuracy</div>
+          </div>
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-total-xp">600</div>
+            <div class="mini-lbl">Total XP</div>
+          </div>
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-best-streak">6🔥</div>
+            <div class="mini-lbl">Best Streak</div>
+          </div>
+        </div>
+
+        <div class="next-stage-preview">
+          <div class="nsp-label">NEXT LEVEL UNLOCKED:</div>
+          <div class="nsp-row">
+            <span id="nsp-emoji" class="nsp-emoji">🌅</span>
+            <div>
+              <div id="nsp-name" class="nsp-name">Stage 2: Rising Action</div>
+              <div id="nsp-sub" class="nsp-sub">Difficulty: EASY–MED • Tropical Sunset Groove</div>
+            </div>
+          </div>
+          <p id="nsp-cheer" class="nsp-cheer"></p>
+        </div>
+
+        <button id="btn-enter-next-stage" class="mega-btn mega-primary" type="button">
+          <span class="mega-title" id="btn-next-stage-label">🚀 Enter Stage 2!</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FINAL RESULTS SCREEN ==================== -->
+    <section id="screen-results" class="screen">
+      <div class="results-card rainbow-border">
+        <div class="rank-medal" id="res-medal">
+          <span id="res-rank">S+</span>
+        </div>
+        <div class="res-kicker" id="res-kicker">CREATIVE COMPOSITION QUEEN 👑</div>
+        <h2 class="res-title" id="res-title">You Did Amazing, Love!! 💖</h2>
+        <p class="res-love-note" id="res-love-note"></p>
+
+        <div class="res-stats-grid">
+          <div class="res-stat rs-1">
+            <div class="rs-val" id="res-score-frac">30/30</div>
+            <div class="rs-lbl">Correct</div>
+          </div>
+          <div class="res-stat rs-2">
+            <div class="rs-val" id="res-accuracy">100%</div>
+            <div class="rs-lbl">Accuracy</div>
+          </div>
+          <div class="res-stat rs-3">
+            <div class="rs-val" id="res-xp">4500</div>
+            <div class="rs-lbl">Total XP</div>
+          </div>
+          <div class="res-stat rs-4">
+            <div class="rs-val" id="res-streak">15🔥</div>
+            <div class="rs-lbl">Max Streak</div>
+          </div>
+        </div>
+
+        <!-- Stage-by-Stage Difficulty Breakdown -->
+        <div class="breakdown-box">
+          <h3 class="breakdown-title">🌈 Stage-by-Stage Difficulty Breakdown</h3>
+          <div id="res-breakdown-bars" class="breakdown-bars"></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="results-actions">
+          <button id="btn-retry-missed" class="mega-btn mega-warn hidden" type="button">
+            <span class="mega-title" id="btn-retry-missed-label">🔁 Practice Missed Questions</span>
+            <span class="mega-sub">Turn every single miss into a 100% flex!</span>
+          </button>
+
+          <div class="results-btn-row">
+            <button id="btn-share-score" class="action-btn ab-pink" type="button">
+              💌 Copy Score Card to Send Him
+            </button>
+            <button id="btn-play-again" class="action-btn ab-cyan" type="button">
+              🔄 Play Again
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CHEAT SHEET / NOTES MODAL ==================== -->
+  <div id="notes-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="notes-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker">ALL 8 PAGES CONDENSED ✨</div>
+          <h2 id="notes-modal-title">📖 Creative Comp 2 Cheat Sheet</h2>
+        </div>
+        <button id="btn-close-notes" class="close-btn" type="button" aria-label="Close notes">✕</button>
+      </div>
+      <div class="modal-search-wrap">
+        <input id="notes-search" type="search" placeholder="Search any term (e.g. Kishontenketsu, Orwell, Irony, Profile)..." />
+      </div>
+      <div id="notes-content" class="notes-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
