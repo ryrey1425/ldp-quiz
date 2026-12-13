@@ -178,13 +178,27 @@
     }
   }
 
-  /* ==================== RENDER VISIBLE LESSON 1–11 PICKER CARDS ==================== */
+  /* ==================== RENDER VISIBLE ALL-LESSONS & FULL-TEXT PICKER CARDS ==================== */
+  function getAllQuestionsForLesson(lessonKey) {
+    const main = window.QUESTIONS.filter(q => q.lessonKey === lessonKey);
+    const nightmare = window.NIGHTMARE_QUESTIONS.filter(q => q.lessonKey === lessonKey);
+    const seen = new Set();
+    return [...main, ...nightmare]
+      .filter(q => {
+        if (seen.has(q.id)) return false;
+        seen.add(q.id);
+        return true;
+      })
+      .sort((a, b) => a.stage - b.stage || a.id - b.id);
+  }
+
   function renderLessonCards() {
     const grid = $("lesson-cards-grid");
     grid.innerHTML = "";
 
     window.LESSONS.forEach(lesson => {
-      const count = window.QUESTIONS.filter(q => q.lessonKey === lesson.key).length;
+      const subset = getAllQuestionsForLesson(lesson.key);
+      const count = subset.length;
       const card = document.createElement("div");
       card.className = "lesson-pick-card";
       card.innerHTML = `
@@ -197,14 +211,11 @@
         </div>
         <div class="lesson-pick-actions">
           <button type="button" class="lp-btn lp-play" style="background: ${lesson.color}">▶ Quiz (${count} Qs)</button>
-          <button type="button" class="lp-btn lp-read">📖 Notes</button>
+          <button type="button" class="lp-btn lp-read">📖 Full Info</button>
         </div>
       `;
 
       card.querySelector(".lp-play").addEventListener("click", () => {
-        const subset = window.QUESTIONS
-          .filter(q => q.lessonKey === lesson.key)
-          .sort((a, b) => a.stage - b.stage);
         startQuiz("lesson", subset, `${lesson.code}: ${lesson.title}`);
       });
 
@@ -250,7 +261,9 @@
     hintUsedOnCurrent: false,
     answered: false,
     isRedoing: false,
+    repeatCountOnCurrent: 0,
     gradedIndices: new Set(),
+    redeemedIds: new Set(),
     correctCount: 0,
     missedQuestions: [],
     stageStats: {}
@@ -304,9 +317,11 @@
     state.score = 0;
     state.streak = 0;
     state.bestStreak = 0;
-    state.hintsLeft = mode === "nightmare" ? 2 : 3;
+    state.hintsLeft = mode === "full" ? 5 : 3;
     state.isRedoing = false;
+    state.repeatCountOnCurrent = 0;
     state.gradedIndices = new Set();
+    state.redeemedIds = new Set();
     state.correctCount = 0;
     state.missedQuestions = [];
     state.stageStats = {};
@@ -382,7 +397,7 @@
       input: "✍️ Type-It Recall"
     };
     $("q-type-badge").textContent = state.isRedoing
-      ? `🔄 Redo • ${typeLabels[q.type] || "Quiz"}`
+      ? `🔄 Repeat #${state.repeatCountOnCurrent} • ${typeLabels[q.type] || "Quiz"}`
       : (typeLabels[q.type] || "Quiz");
     $("q-prompt").innerHTML = q.prompt;
 
@@ -390,6 +405,7 @@
     $("feedback-box").classList.add("hidden");
     $("feedback-box").classList.remove("correct", "wrong");
     $("btn-redo").classList.add("hidden");
+    $("btn-next").classList.remove("secondary-next");
 
     const zone = $("answer-zone");
     zone.innerHTML = "";
@@ -448,7 +464,7 @@
       inp.disabled = true;
       inp.classList.add(isRight ? "is-correct" : "is-wrong");
       if (!isRight) {
-        note.innerHTML = `Correct answer: <strong>${q.displayAnswer}</strong> — tap <strong>Redo This Question</strong> below to type it from memory!`;
+        note.innerHTML = `Correct answer: <strong>${q.displayAnswer}</strong> — tap <strong>Repeat This Question</strong> below to type it from memory!`;
       }
       submitBtn.classList.add("hidden");
       const rect = submitBtn.getBoundingClientRect();
@@ -462,21 +478,26 @@
     setTimeout(() => inp.focus(), 60);
   }
 
-  /* --- 1. Multiple Choice --- */
+  /* --- 1. Multiple Choice (Shuffles every attempt & repeat for true recall!) --- */
   function renderMCQ(q, zone) {
     const letters = ["A", "B", "C", "D"];
-    q.options.forEach((opt, idx) => {
+    const shuffledOptions = shuffle(
+      q.options.map((opt, origIdx) => ({ text: opt, isCorrect: origIdx === q.answer }))
+    );
+
+    shuffledOptions.forEach((item, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = `mcq-btn color-${idx % 4}`;
       btn.dataset.idx = idx;
-      btn.innerHTML = `<span class="mcq-letter">${letters[idx]}</span><span>${opt}</span>`;
+      btn.dataset.correct = item.isCorrect ? "true" : "false";
+      btn.innerHTML = `<span class="mcq-letter">${letters[idx]}</span><span>${item.text}</span>`;
       btn.addEventListener("click", (e) => {
         if (state.answered) return;
-        const isRight = idx === q.answer;
+        const isRight = item.isCorrect;
         zone.querySelectorAll(".mcq-btn").forEach((b, bIdx) => {
           b.disabled = true;
-          if (bIdx === q.answer) b.classList.add("is-correct");
+          if (b.dataset.correct === "true") b.classList.add("is-correct");
           else if (bIdx === idx && !isRight) b.classList.add("is-wrong");
         });
         finishQuestion(isRight, q, e.clientX, e.clientY);
@@ -704,10 +725,10 @@
         selectedRight = null;
 
         if (matchedCount === q.pairs.length) {
-          const isClean = mistakes <= 1;
-          guide.textContent = mistakes === 0
-            ? "FLAWLESS PERFECT MATCH!! 💖👑"
-            : `All matched! (${mistakes} tiny slip${mistakes > 1 ? "s" : ""})`;
+          const isClean = mistakes === 0;
+          guide.textContent = isClean
+            ? "FLAWLESS ZERO-MISTAKE MATCH!! 💖👑"
+            : `All paired with ${mistakes} slip${mistakes > 1 ? "s" : ""} — hit Repeat below to nail all 4 cleanly!`;
           finishQuestion(isClean, q, clickX, clickY);
         }
       } else {
@@ -719,7 +740,7 @@
         b.classList.remove("active-pick");
         a.classList.add("flash-wrong");
         b.classList.add("flash-wrong");
-        guide.textContent = "Oops, not that pair! Try another combo 💕";
+        guide.textContent = `Oops, not that pair! (${mistakes} miss${mistakes > 1 ? "es" : ""} — finish pairing, then Repeat for a flawless run! 💕)`;
         setTimeout(() => {
           a.classList.remove("flash-wrong");
           b.classList.remove("flash-wrong");
@@ -789,6 +810,7 @@
 
     if (isRight) {
       $("btn-redo").classList.add("hidden");
+      $("btn-next").classList.remove("secondary-next");
 
       if (!alreadyGraded) {
         state.correctCount++;
@@ -797,7 +819,7 @@
         if (state.streak > state.bestStreak) state.bestStreak = state.streak;
 
         const mult = state.streak >= 5 ? 3 : state.streak >= 3 ? 2 : 1;
-        const baseXP = (state.mode === "nightmare" ? 200 : 100) + (q.stage - 1) * 35;
+        const baseXP = (state.mode === "nightmare" ? 220 : 120) + (q.stage - 1) * 40;
         const earned = baseXP * mult;
         state.score += earned;
 
@@ -816,16 +838,20 @@
           ? `+${earned} XP (${state.streak} Streak • x${mult} FEVER BONUS!)`
           : `+${earned} XP`;
       } else {
-        // Redeemed on Redo!
-        state.score += 60;
+        // Mastered on Repeat!
+        const firstRedeem = !state.redeemedIds.has(q.id);
+        state.redeemedIds.add(q.id);
+        if (firstRedeem) state.score += 60;
         sound.correct(2);
         fx.burst(28, popX, popY);
-        spawnFloatingPop("REDEEMED! 💖 +60 XP", popX, popY);
+        spawnFloatingPop(firstRedeem ? "LOCKED IN! 🧠 +60 XP" : "MASTERED! 💖", popX, popY);
 
         fb.classList.add("correct");
-        $("feedback-emoji").textContent = "💖";
-        $("feedback-title").textContent = "REDEEMED!! You nailed it on the redo! 🌟";
-        $("feedback-xp").textContent = "+60 Redemption XP • Now locked into memory forever!";
+        $("feedback-emoji").textContent = "🧠";
+        $("feedback-title").textContent = "LOCKED IN!! You nailed it on Repeat! 🌟";
+        $("feedback-xp").textContent = firstRedeem
+          ? "+60 Mastery XP • Now you actually KNOW it forever!"
+          : "Solid recall!! Ready for the next challenge!";
       }
     } else {
       state.streak = 0;
@@ -836,10 +862,14 @@
       sound.wrong();
       card.classList.add("shake");
       fb.classList.add("wrong");
-      $("feedback-emoji").textContent = "💌";
+      $("feedback-emoji").textContent = "🧠";
       $("feedback-title").textContent = pickRandom(window.COMFORT_LINES);
-      $("feedback-xp").textContent = "Tap 'Redo This Question' to try again right now, or continue!";
+      $("feedback-xp").textContent = "Read the info below, then tap 'Repeat This Question' (choices reshuffle!) so you lock it in!";
+      $("btn-redo").textContent = state.repeatCountOnCurrent > 0
+        ? `🔄 Repeat Again (Attempt #${state.repeatCountOnCurrent + 1})`
+        : "🔄 Repeat This Question (Learn It!)";
       $("btn-redo").classList.remove("hidden");
+      $("btn-next").classList.add("secondary-next");
     }
 
     $("feedback-explain").innerHTML = q.explanation;
@@ -851,20 +881,23 @@
 
     const nextQ = state.queue[state.index + 1];
     if (!nextQ) {
-      $("btn-next").textContent = "🏆 See My Final Crown & Score!";
+      $("btn-next").textContent = isRight ? "🏆 See My Final Crown & Score!" : "Skip to Final Score ➜";
     } else if (nextQ.stage > q.stage && (state.mode === "full" || state.mode === "sprint")) {
       const nextSt = getStageObj(nextQ.stage);
-      $("btn-next").textContent = `🎉 Stage ${q.stage} Clear! Unlock ${nextSt.name} ${nextSt.emoji}`;
+      $("btn-next").textContent = isRight
+        ? `🎉 Stage ${q.stage} Clear! Unlock ${nextSt.name} ${nextSt.emoji}`
+        : `Skip to ${nextSt.name} ➜`;
     } else {
-      $("btn-next").textContent = "Next Question ➜";
+      $("btn-next").textContent = isRight ? "Next Question ➜" : "Skip / Next ➜";
     }
   }
 
   function handleRedo() {
     sound.tap();
     state.isRedoing = true;
+    state.repeatCountOnCurrent++;
     renderQuestion();
-    showToast("🔄 Redo unlocked — you've got this love! 💖");
+    showToast(`🔄 Repeat #${state.repeatCountOnCurrent} — choices reshuffled, nail it love! 🧠💖`);
   }
 
   /* ==================== SWEET HINT LIFELINE ==================== */
@@ -882,7 +915,7 @@
 
     if (q.type === "mcq") {
       const wrongBtns = [...document.querySelectorAll("#answer-zone .mcq-btn")]
-        .filter(b => Number(b.dataset.idx) !== q.answer);
+        .filter(b => b.dataset.correct !== "true");
       if (wrongBtns.length > 0) {
         const victim = pickRandom(wrongBtns);
         victim.classList.add("eliminated");
@@ -896,6 +929,7 @@
   function handleNext() {
     sound.tap();
     state.isRedoing = false;
+    state.repeatCountOnCurrent = 0;
     const prevQ = state.queue[state.index];
     state.index++;
 
@@ -955,26 +989,33 @@
     let title = `Great Run, ${name}!! 💖`;
     let loveNote = `You powered through the escalating difficulty levels, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this quiz for real! 💪🌈`;
 
-    if (state.mode === "nightmare" && acc >= 93) {
+    const redeemed = state.redeemedIds.size;
+    const redeemSuffix = redeemed > 0
+      ? ` Plus you immediately repeated and mastered ${redeemed} tricky miss${redeemed > 1 ? "es" : ""}!! 🧠✨`
+      : "";
+
+    if (state.mode === "nightmare" && acc >= 90) {
       rank = "S++";
       kicker = "💎 MYTHIC NIGHTMARE GODDESS 👑💀";
       title = `OKAY FINE ${name.toUpperCase()}, YOU'RE TOO SMART!! 😭🏆`;
-      loveNote = `NO WAY — ${acc}% ON NIGHTMARE GENIUS MODE?! Even with fine-print traps, 5-step ordering, and NO multiple-choice recall?! Officially unstoppable. Reynard bows down to the Creative Comp Queen!! 👑💖✨`;
-    } else if (acc >= 95) {
+      loveNote = `NO WAY — ${acc}% ON THE 25-Q FULL-TEXT NIGHTMARE GAUNTLET?! Even with 5-digit mileages, Chinese characters, Pigou/Coase/Dale, and zero-choice recall?! Officially unstoppable.${redeemSuffix} Reynard bows down!! 👑💖✨`;
+    } else if (acc >= 92) {
       rank = "S+";
       kicker = "ULTIMATE CREATIVE COMP QUEEN 👑🌈";
       title = `ABSOLUTELY ICONIC, ${name.toUpperCase()}!! 🏆`;
-      loveNote = `WAIT A SECOND — ${acc}%?! You literally destroyed every single stage from Easy all the way to the Prismatic Final Boss! I am SO unbelievably proud of you, ${name}. Go ace that test like the genius you are!! 💖✨`;
-    } else if (acc >= 85) {
+      loveNote = `WAIT A SECOND — ${acc}% ON ALL-HARD MODE?! You literally conquered every stage from Hard Stage 1 all the way to God-Tier Final Boss across ALL full texts & handouts!${redeemSuffix} Go destroy that exam!! 💖✨`;
+    } else if (acc >= 80) {
       rank = "A+";
-      kicker = "CREATIVE COMP SUPERSTAR 🌟";
-      title = `You Crushed It, ${name}!! 💖`;
-      loveNote = `${acc}% — that's seriously impressive, ${name}! Review the tiny handful you missed and you're 100% locked in for a perfect score! 🔥✨`;
-    } else if (acc >= 70) {
+      kicker = "FULL-TEXT SUPERSTAR 🌟";
+      title = `You Crushed Hard Mode, ${name}!! 💖`;
+      loveNote = `${acc}% on All-Hard Full-Text Mode — that's seriously elite, ${name}!${redeemSuffix} Hit "Re-Test Missed Questions" once and you're 100% invincible! 🔥✨`;
+    } else if (acc >= 65) {
       rank = "A";
       kicker = "PLOT TWIST CHAMPION ⚡";
-      title = `Awesome Job, ${name}!! 🎀`;
-      loveNote = `You're already super solid on most of Term 2, ${name}! Tap the Practice Missed button below to conquer the tricky Boss questions in 2 minutes! 💕`;
+      title = `Strong Run, ${name}!! 🎀`;
+      loveNote = `These questions pulled deep fine print from ALL 3 full texts and handouts, and you still scored ${acc}%!${redeemSuffix} Tap Practice Missed below to lock in the rest! 💕`;
+    } else {
+      loveNote = `This new All-Hard mode starts brutal from Question 1 — every single miss just showed you an exam trap before the real test!${redeemSuffix} Hit "Practice Missed Questions" below to lock them all in! 💪🌈`;
     }
 
     $("res-rank").textContent = rank;
