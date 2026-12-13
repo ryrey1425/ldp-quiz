@@ -1,10 +1,12 @@
 /* ==========================================================================
-   CREATIVE COMP 2 — RAINBOW PROGRESSIVE QUIZ ENGINE
-   Web Audio Synth + Confetti Particle Engine + 5 Interactive Question Types
+   CREATIVE COMP 2 — BUTTER-SMOOTH RAINBOW PROGRESSIVE QUIZ ENGINE
+   Zero-lag Confetti + Web Audio + Lesson Picker + 5 Interactive Question Types
    ========================================================================== */
 
 (() => {
   "use strict";
+
+  const BOYFRIEND_NAME = "Muhammad Reynard Fawwaz Nuriansyah";
 
   /* ==================== SOUND SYNTH (WEB AUDIO API) ==================== */
   class CandySound {
@@ -23,7 +25,7 @@
       }
       return this.ctx;
     }
-    tone(freq, dur = 0.14, type = "triangle", vol = 0.14, delay = 0) {
+    tone(freq, dur = 0.14, type = "triangle", vol = 0.13, delay = 0) {
       const ctx = this.ensure();
       if (!ctx) return;
       const now = ctx.currentTime + delay;
@@ -40,30 +42,30 @@
       osc.stop(now + dur + 0.02);
     }
     tap() {
-      this.tone(540, 0.07, "sine", 0.09);
+      this.tone(540, 0.06, "sine", 0.08);
     }
     correct(streak = 1) {
       const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66];
       const base = scale[Math.min(streak - 1, scale.length - 1)];
-      this.tone(base, 0.14, "triangle", 0.15, 0);
-      this.tone(base * 1.25, 0.16, "triangle", 0.14, 0.07);
-      this.tone(base * 1.5, 0.24, "sine", 0.13, 0.14);
+      this.tone(base, 0.14, "triangle", 0.14, 0);
+      this.tone(base * 1.25, 0.16, "triangle", 0.13, 0.07);
+      this.tone(base * 1.5, 0.22, "sine", 0.12, 0.14);
     }
     wrong() {
-      this.tone(240, 0.16, "sawtooth", 0.07, 0);
-      this.tone(195, 0.24, "triangle", 0.09, 0.11);
+      this.tone(240, 0.15, "sawtooth", 0.06, 0);
+      this.tone(195, 0.22, "triangle", 0.08, 0.1);
     }
     hint() {
-      this.tone(660, 0.1, "sine", 0.11, 0);
-      this.tone(880, 0.18, "sine", 0.11, 0.08);
+      this.tone(660, 0.1, "sine", 0.1, 0);
+      this.tone(880, 0.16, "sine", 0.1, 0.08);
     }
     fanfare() {
       const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
-      notes.forEach((n, i) => this.tone(n, 0.22, "triangle", 0.14, i * 0.085));
+      notes.forEach((n, i) => this.tone(n, 0.2, "triangle", 0.13, i * 0.08));
     }
   }
 
-  /* ==================== CONFETTI & SPARKLE ENGINE ==================== */
+  /* ==================== LIGHTWEIGHT CONFETTI ENGINE ==================== */
   class ConfettiEngine {
     constructor(canvas) {
       this.canvas = canvas;
@@ -81,22 +83,23 @@
       this.canvas.width = window.innerWidth;
       this.canvas.height = window.innerHeight;
     }
-    burst(count = 55, originX = window.innerWidth / 2, originY = window.innerHeight * 0.45) {
-      for (let i = 0; i < count; i++) {
+    burst(count = 36, originX = window.innerWidth / 2, originY = window.innerHeight * 0.45) {
+      const capped = Math.min(count, 50);
+      for (let i = 0; i < capped; i++) {
+        if (this.particles.length >= 100) break;
         const angle = Math.random() * Math.PI * 2;
-        const speed = 4 + Math.random() * 11;
+        const speed = 4 + Math.random() * 10;
         this.particles.push({
           x: originX,
           y: originY,
           vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed - 4,
-          size: 6 + Math.random() * 8,
+          vy: Math.sin(angle) * speed - 3.5,
+          size: 6 + Math.random() * 7,
           color: this.colors[Math.floor(Math.random() * this.colors.length)],
           rot: Math.random() * Math.PI * 2,
-          vrot: (Math.random() - 0.5) * 0.28,
-          shape: Math.random() > 0.45 ? "rect" : "circle",
+          vrot: (Math.random() - 0.5) * 0.25,
           life: 1,
-          decay: 0.011 + Math.random() * 0.01
+          decay: 0.016 + Math.random() * 0.012
         });
       }
       if (!this.running) {
@@ -107,39 +110,37 @@
     fireworks() {
       const w = window.innerWidth;
       const h = window.innerHeight;
-      this.burst(70, w * 0.25, h * 0.32);
-      setTimeout(() => this.burst(70, w * 0.75, h * 0.3), 260);
-      setTimeout(() => this.burst(90, w * 0.5, h * 0.25), 540);
+      this.burst(40, w * 0.3, h * 0.32);
+      setTimeout(() => this.burst(40, w * 0.7, h * 0.3), 240);
     }
     loop() {
       const { ctx, canvas } = this;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      this.particles = this.particles.filter(p => p.life > 0);
-      for (const p of this.particles) {
+      const next = [];
+      for (let i = 0; i < this.particles.length; i++) {
+        const p = this.particles[i];
         p.x += p.vx;
         p.y += p.vy;
-        p.vy += 0.26; // gravity
+        p.vy += 0.28;
         p.vx *= 0.99;
         p.rot += p.vrot;
         p.life -= p.decay;
+        if (p.life <= 0) continue;
 
+        next.push(p);
         ctx.save();
-        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.globalAlpha = p.life;
         ctx.translate(p.x, p.y);
         ctx.rotate(p.rot);
         ctx.fillStyle = p.color;
-        if (p.shape === "rect") {
-          ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
-        } else {
-          ctx.beginPath();
-          ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
-          ctx.fill();
-        }
+        ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
         ctx.restore();
       }
+      this.particles = next;
       if (this.particles.length > 0) {
         requestAnimationFrame(() => this.loop());
       } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
         this.running = false;
       }
     }
@@ -160,21 +161,59 @@
   const sound = new CandySound();
   const fx = new ConfettiEngine($("fx-canvas"));
 
-  /* ==================== FLOATING STICKERS ==================== */
+  /* ==================== LIGHTWEIGHT FLOATING STICKERS ==================== */
   function spawnBackgroundStickers() {
     const container = $("floating-stickers");
-    const icons = ["💖", "✨", "📚", "🌈", "⚡", "🎀", "🔥", "👑", "✍️", "🍜", "🎭", "🌟", "💫", "🦋"];
+    const icons = ["💖", "✨", "📚", "🌈", "⚡", "🎀", "🔥", "👑", "✍️", "🍜"];
     container.innerHTML = "";
-    for (let i = 0; i < 20; i++) {
+    for (let i = 0; i < icons.length; i++) {
       const el = document.createElement("span");
       el.className = "sticker";
-      el.textContent = icons[i % icons.length];
-      el.style.left = `${(i * 5.2 + Math.random() * 4) % 96}%`;
-      el.style.setProperty("--sz", `${1.35 + Math.random() * 1.4}rem`);
-      el.style.setProperty("--dur", `${13 + Math.random() * 14}s`);
-      el.style.setProperty("--delay", `${-Math.random() * 20}s`);
+      el.textContent = icons[i];
+      el.style.left = `${(i * 9.5 + 3) % 94}%`;
+      el.style.setProperty("--sz", `${1.4 + (i % 3) * 0.4}rem`);
+      el.style.setProperty("--dur", `${18 + (i % 4) * 4}s`);
+      el.style.setProperty("--delay", `${-(i * 2.3)}s`);
       container.appendChild(el);
     }
+  }
+
+  /* ==================== RENDER VISIBLE LESSON 1–11 PICKER CARDS ==================== */
+  function renderLessonCards() {
+    const grid = $("lesson-cards-grid");
+    grid.innerHTML = "";
+
+    window.LESSONS.forEach(lesson => {
+      const count = window.QUESTIONS.filter(q => q.lessonKey === lesson.key).length;
+      const card = document.createElement("div");
+      card.className = "lesson-pick-card";
+      card.innerHTML = `
+        <div class="lesson-pick-top">
+          <div class="lesson-pick-ico" style="background: ${lesson.color}">${lesson.emoji}</div>
+          <div>
+            <div class="lesson-pick-code" style="color: ${lesson.color}">${lesson.code} • ${lesson.pages}</div>
+            <div class="lesson-pick-title">${lesson.title}</div>
+          </div>
+        </div>
+        <div class="lesson-pick-actions">
+          <button type="button" class="lp-btn lp-play" style="background: ${lesson.color}">▶ Quiz (${count} Qs)</button>
+          <button type="button" class="lp-btn lp-read">📖 Notes</button>
+        </div>
+      `;
+
+      card.querySelector(".lp-play").addEventListener("click", () => {
+        const subset = window.QUESTIONS
+          .filter(q => q.lessonKey === lesson.key)
+          .sort((a, b) => a.stage - b.stage);
+        startQuiz("lesson", subset, `${lesson.code}: ${lesson.title}`);
+      });
+
+      card.querySelector(".lp-read").addEventListener("click", () => {
+        openNotes(lesson.key);
+      });
+
+      grid.appendChild(card);
+    });
   }
 
   /* ==================== POPUP + TOAST ==================== */
@@ -185,7 +224,7 @@
     el.style.left = `${x}px`;
     el.style.top = `${y}px`;
     $("popups-layer").appendChild(el);
-    setTimeout(() => el.remove(), 1200);
+    setTimeout(() => el.remove(), 1000);
   }
 
   let toastTimer = null;
@@ -200,7 +239,8 @@
   /* ==================== GAME STATE ==================== */
   const state = {
     playerName: "Love",
-    mode: "full", // 'full' | 'sprint' | 'retry'
+    mode: "full", // 'full' | 'sprint' | 'lesson' | 'retry'
+    modeTitle: "",
     queue: [],
     index: 0,
     score: 0,
@@ -211,7 +251,7 @@
     answered: false,
     correctCount: 0,
     missedQuestions: [],
-    stageStats: {} // stageId -> { total, correct }
+    stageStats: {}
   };
 
   function getDisplayName() {
@@ -224,7 +264,7 @@
       $(`screen-${s}`).classList.toggle("active", s === name);
     });
     $("btn-home").classList.toggle("hidden", name === "start");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo(0, 0);
   }
 
   function setStageTheme(stageId) {
@@ -240,10 +280,11 @@
   }
 
   /* ==================== START QUIZ ==================== */
-  function startQuiz(mode, customQueue = null) {
+  function startQuiz(mode, customQueue = null, modeTitle = "") {
     sound.tap();
     state.playerName = getDisplayName();
     state.mode = mode;
+    state.modeTitle = modeTitle;
 
     if (customQueue) {
       state.queue = customQueue.slice();
@@ -266,7 +307,7 @@
     });
 
     showScreen("quiz");
-    fx.burst(40);
+    fx.burst(30);
     renderQuestion();
   }
 
@@ -276,7 +317,9 @@
     setStageTheme(q.stage);
 
     $("hud-stage-emoji").textContent = st.emoji;
-    $("hud-stage-code").textContent = `${st.code} • ${st.difficulty}`;
+    $("hud-stage-code").textContent = state.mode === "lesson"
+      ? `${state.modeTitle.split(":")[0]} • ${st.difficulty}`
+      : `${st.code} • ${st.difficulty}`;
     $("hud-stage-name").textContent = st.name;
 
     $("hud-score").textContent = state.score;
@@ -284,19 +327,16 @@
     $("hud-hints").textContent = state.hintsLeft;
     $("btn-hint").disabled = state.hintsLeft <= 0 || state.hintUsedOnCurrent || state.answered;
 
-    const streakPill = $("hud-streak-pill");
     const fever = state.streak >= 3;
-    streakPill.classList.toggle("on-fire", fever);
+    $("hud-streak-pill").classList.toggle("on-fire", fever);
     $("quiz-card").classList.toggle("fever-mode", fever);
 
-    // Stage progress dots
     document.querySelectorAll("#stage-dots .s-dot").forEach(dot => {
       const sNum = Number(dot.dataset.s);
       dot.classList.toggle("done", sNum < q.stage);
       dot.classList.toggle("current", sNum === q.stage);
     });
 
-    // Progress bar
     const pct = Math.round((state.index / state.queue.length) * 100);
     $("progress-fill").style.width = `${pct}%`;
     $("hud-q-counter").textContent = `Question ${state.index + 1} / ${state.queue.length}`;
@@ -317,11 +357,11 @@
     state.hintUsedOnCurrent = false;
 
     const card = $("quiz-card");
-    card.classList.remove("shake", "pop-correct");
+    card.classList.remove("shake");
 
     updateHUD(q);
 
-    $("q-lesson-badge").textContent = q.lesson;
+    $("q-lesson-badge").textContent = `📘 ${q.lesson}`;
     const typeLabels = {
       mcq: "🎯 Multiple Choice",
       tf: "⚡ True or False",
@@ -414,7 +454,6 @@
     const grid = document.createElement("div");
     grid.className = "multi-grid";
 
-    // Shuffle display order while tracking original indices
     const order = shuffle(q.options.map((text, origIdx) => ({ text, origIdx })));
 
     order.forEach(item => {
@@ -583,13 +622,12 @@
         selectedRight.disabled = true;
         matchedIds.add(lIdx);
         matchedCount++;
-        fx.burst(18, clickX, clickY);
+        fx.burst(16, clickX, clickY);
         spawnFloatingPop("MATCH! ✨", clickX, clickY);
         selectedLeft = null;
         selectedRight = null;
 
         if (matchedCount === q.pairs.length) {
-          // Clean pass if <= 1 tiny slip, otherwise still celebrates completion with honest feedback!
           const isClean = mistakes <= 1;
           guide.textContent = mistakes === 0
             ? "FLAWLESS PERFECT MATCH!! 💖👑"
@@ -609,7 +647,7 @@
         setTimeout(() => {
           a.classList.remove("flash-wrong");
           b.classList.remove("flash-wrong");
-        }, 380);
+        }, 320);
         selectedLeft = null;
         selectedRight = null;
       }
@@ -681,14 +719,13 @@
       state.score += earned;
 
       sound.correct(state.streak);
-      fx.burst(state.streak >= 3 ? 65 : 35, popX, popY);
+      fx.burst(state.streak >= 3 ? 42 : 24, popX, popY);
       spawnFloatingPop(
         mult > 1 ? `+${earned} XP 🔥 x${mult}!` : `+${earned} XP ✨`,
         popX,
         popY
       );
 
-      card.classList.add("pop-correct");
       fb.classList.add("correct");
       $("feedback-emoji").textContent = state.streak >= 3 ? "🔥" : "💖";
       $("feedback-title").textContent = pickRandom(window.PRAISE_LINES);
@@ -711,27 +748,20 @@
 
     $("feedback-explain").innerHTML = q.explanation;
 
-    // Update live HUD numbers
     $("hud-score").textContent = state.score;
     $("hud-streak").textContent = state.streak;
     $("hud-streak-pill").classList.toggle("on-fire", state.streak >= 3);
     $("quiz-card").classList.toggle("fever-mode", state.streak >= 3);
 
-    // Label next button
     const nextQ = state.queue[state.index + 1];
     if (!nextQ) {
       $("btn-next").textContent = "🏆 See My Final Crown & Score!";
-    } else if (nextQ.stage > q.stage && state.mode !== "retry") {
+    } else if (nextQ.stage > q.stage && (state.mode === "full" || state.mode === "sprint")) {
       const nextSt = getStageObj(nextQ.stage);
       $("btn-next").textContent = `🎉 Stage ${q.stage} Clear! Unlock ${nextSt.name} ${nextSt.emoji}`;
     } else {
       $("btn-next").textContent = "Next Question ➜";
     }
-
-    // Smooth scroll feedback into view on small phones
-    setTimeout(() => {
-      fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    }, 80);
   }
 
   /* ==================== SWEET HINT LIFELINE ==================== */
@@ -747,7 +777,6 @@
     $("hint-text").textContent = q.hint;
     $("hint-box").classList.remove("hidden");
 
-    // Bonus perk on MCQ: cross out 1 wrong choice automatically!
     if (q.type === "mcq") {
       const wrongBtns = [...document.querySelectorAll("#answer-zone .mcq-btn")]
         .filter(b => Number(b.dataset.idx) !== q.answer);
@@ -757,7 +786,7 @@
         victim.disabled = true;
       }
     }
-    showToast("💌 Sweet Hint unlocked!");
+    showToast("💌 Sweet Hint unlocked from Reynard!");
   }
 
   /* ==================== ADVANCE / STAGE CLEAR / RESULTS ==================== */
@@ -772,10 +801,11 @@
     }
 
     const nextQ = state.queue[state.index];
-    if (nextQ.stage > prevQ.stage && state.mode !== "retry") {
+    if (nextQ.stage > prevQ.stage && (state.mode === "full" || state.mode === "sprint")) {
       showStageTransition(prevQ.stage, nextQ.stage);
     } else {
       renderQuestion();
+      window.scrollTo(0, 0);
     }
   }
 
@@ -819,23 +849,23 @@
     let rank = "B+";
     let kicker = "RISING STORYTELLER ✨";
     let title = `Great Run, ${name}!! 💖`;
-    let loveNote = `You powered all the way through the escalating difficulty levels, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this quiz for real! 💪🌈`;
+    let loveNote = `You powered through the escalating difficulty levels, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this quiz for real! 💪🌈`;
 
     if (acc >= 95) {
       rank = "S+";
       kicker = "ULTIMATE CREATIVE COMP QUEEN 👑🌈";
       title = `ABSOLUTELY ICONIC, ${name.toUpperCase()}!! 🏆`;
-      loveNote = `WAIT A SECOND — ${acc}%?! You literally destroyed every stage from Easy all the way to the Prismatic Final Boss! I am SO unbelievably proud of you, ${name}. Go ace that test like the genius you are!! 💖✨`;
+      loveNote = `WAIT A SECOND — ${acc}%?! You literally destroyed every single stage from Easy all the way to the Prismatic Final Boss! I am SO unbelievably proud of you, ${name}. Go ace that test like the genius you are!! 💖✨`;
     } else if (acc >= 85) {
       rank = "A+";
       kicker = "CREATIVE COMP SUPERSTAR 🌟";
       title = `You Crushed It, ${name}!! 💖`;
-      loveNote = `${acc}% across all 5 progressive difficulty stages — that's seriously impressive, ${name}! Review the tiny handful you missed and you're 100% locked in for a perfect score! 🔥✨`;
+      loveNote = `${acc}% across the progressive difficulty stages — that's seriously impressive, ${name}! Review the tiny handful you missed and you're 100% locked in for a perfect score! 🔥✨`;
     } else if (acc >= 70) {
       rank = "A";
       kicker = "PLOT TWIST CHAMPION ⚡";
       title = `Awesome Job, ${name}!! 🎀`;
-      loveNote = `You're already super solid on most of Term 2, ${name}! Tap the Practice Missed button below to conquer the spicy Stage 4–5 Boss questions in 2 minutes! 💕`;
+      loveNote = `You're already super solid on most of Term 2, ${name}! Tap the Practice Missed button below to conquer the tricky Boss questions in 2 minutes! 💕`;
     }
 
     $("res-rank").textContent = rank;
@@ -848,7 +878,6 @@
     $("res-xp").textContent = state.score;
     $("res-streak").textContent = `${state.bestStreak}🔥`;
 
-    // Stage breakdown bars
     const bars = $("res-breakdown-bars");
     bars.innerHTML = "";
     const barGradients = [
@@ -875,7 +904,6 @@
       bars.appendChild(row);
     });
 
-    // Retry Missed button
     const retryBtn = $("btn-retry-missed");
     if (state.missedQuestions.length > 0) {
       retryBtn.classList.remove("hidden");
@@ -898,27 +926,60 @@
       `👑 Player: ${state.playerName}\n` +
       `🏆 Rank: ${rank} (${state.correctCount}/${total} • ${acc}%)\n` +
       `⭐ Total XP: ${state.score} | 🔥 Max Streak: ${state.bestStreak}\n` +
-      `🌈 Survived Stage 1 Easy ➜ Stage 5 Final Boss!`;
+      `💌 Quiz made with love by ${BOYFRIEND_NAME}!`;
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text)
-        .then(() => showToast("💌 Score card copied! Paste & send it to him!"))
-        .catch(() => showToast("💖 Take a screenshot & send it to him!"));
+        .then(() => showToast("💌 Score card copied! Paste & send it to Reynard!"))
+        .catch(() => showToast("💖 Take a screenshot & send it to Reynard!"));
     } else {
-      showToast("💖 Take a screenshot & send it to him!");
+      showToast("💖 Take a screenshot & send it to Reynard!");
     }
   }
 
-  /* ==================== CHEAT SHEET / NOTES MODAL ==================== */
+  /* ==================== CHEAT SHEET / NOTES MODAL (WITH LESSON CHIPS) ==================== */
+  let activeLessonFilter = "all";
+
+  function renderNotesFilterChips() {
+    const wrap = $("notes-filter-chips");
+    wrap.innerHTML = "";
+
+    const allChip = document.createElement("button");
+    allChip.type = "button";
+    allChip.className = "nf-chip" + (activeLessonFilter === "all" ? " active" : "");
+    allChip.textContent = "🌈 All Lessons";
+    allChip.addEventListener("click", () => {
+      activeLessonFilter = "all";
+      renderNotesFilterChips();
+      renderNotes($("notes-search").value);
+    });
+    wrap.appendChild(allChip);
+
+    window.LESSONS.forEach(l => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "nf-chip" + (activeLessonFilter === l.key ? " active" : "");
+      chip.textContent = `${l.emoji} ${l.code}`;
+      chip.addEventListener("click", () => {
+        activeLessonFilter = l.key;
+        renderNotesFilterChips();
+        renderNotes($("notes-search").value);
+      });
+      wrap.appendChild(chip);
+    });
+  }
+
   function renderNotes(filter = "") {
     const container = $("notes-content");
     const q = filter.trim().toLowerCase();
     container.innerHTML = "";
 
     const matched = window.STUDY_NOTES.filter(sec => {
+      if (activeLessonFilter !== "all" && sec.key !== activeLessonFilter) return false;
       if (!q) return true;
       return (
         sec.title.toLowerCase().includes(q) ||
+        sec.badge.toLowerCase().includes(q) ||
         sec.bullets.some(b => b.toLowerCase().includes(q))
       );
     });
@@ -947,9 +1008,12 @@
     });
   }
 
-  function openNotes() {
+  function openNotes(lessonKey = "all") {
     sound.tap();
-    renderNotes($("notes-search").value);
+    activeLessonFilter = lessonKey;
+    $("notes-search").value = "";
+    renderNotesFilterChips();
+    renderNotes("");
     $("notes-modal").classList.remove("hidden");
   }
 
@@ -990,8 +1054,8 @@
 
   $("btn-share-score").addEventListener("click", copyScoreCard);
 
-  $("btn-notes").addEventListener("click", openNotes);
-  $("btn-open-notes-hero").addEventListener("click", openNotes);
+  $("btn-notes").addEventListener("click", () => openNotes("all"));
+  $("btn-open-notes-hero").addEventListener("click", () => openNotes("all"));
   $("btn-close-notes").addEventListener("click", closeNotes);
   $("notes-modal").addEventListener("click", (e) => {
     if (e.target === $("notes-modal")) closeNotes();
@@ -1006,7 +1070,6 @@
     showToast(sound.enabled ? "🔊 Sound effects ON!" : "🔇 Sound muted");
   });
 
-  // Keyboard Escape closes notes modal
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !$("notes-modal").classList.contains("hidden")) {
       closeNotes();
@@ -1015,4 +1078,5 @@
 
   /* ==================== BOOT ==================== */
   spawnBackgroundStickers();
+  renderLessonCards();
 })();

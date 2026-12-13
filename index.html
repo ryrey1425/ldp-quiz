@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>💖 Creative Comp 2 — Rainbow Progressive Quiz!</title>
-  <meta name="description" content="A super colorful, progressively harder Creative Composition 2 Term 2 quiz game made with love!" />
-  <meta property="og:title" content="💖 Creative Comp 2 — Ultimate Rainbow Progressive Quiz!" />
-  <meta property="og:description" content="Starts super easy & breezy, climbs through 5 dazzling color stages all the way to the Prismatic Final Boss! Made with love 💖🌈" />
+  <title>💖 Creative Comp 2 — Rainbow Quiz by Muhammad Reynard Fawwaz Nuriansyah</title>
+  <meta name="description" content="A super colorful, progressively harder Creative Composition 2 Term 2 quiz game made with love by your boyfriend Muhammad Reynard Fawwaz Nuriansyah!" />
+  <meta property="og:title" content="💖 Creative Comp 2 — Rainbow Quiz (From Muhammad Reynard Fawwaz Nuriansyah)" />
+  <meta property="og:description" content="All Lessons 1–11 covered! Starts super easy & climbs through 5 dazzling color stages. Made with love by your boyfriend Muhammad Reynard Fawwaz Nuriansyah 💖🌈" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#ff2e93" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>" />
@@ -16,17 +16,15 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-stage="start">
-  <!-- Animated Aurora & Sticker Wonderland Background -->
+  <!-- Ultra-Smooth 60fps Colorful Static-Mesh + Lightweight Parallax Background -->
   <div class="bg-stage" aria-hidden="true">
-    <div class="aurora aurora-1"></div>
-    <div class="aurora aurora-2"></div>
-    <div class="aurora aurora-3"></div>
-    <div class="aurora aurora-4"></div>
-    <div class="grid-overlay"></div>
+    <div class="mesh-glow glow-1"></div>
+    <div class="mesh-glow glow-2"></div>
+    <div class="dot-pattern"></div>
     <div id="floating-stickers" class="floating-stickers"></div>
   </div>
 
-  <!-- Full-Screen Confetti & Sparkle Particle Canvas -->
+  <!-- Full-Screen Confetti Particle Canvas (Auto-stops when idle) -->
   <canvas id="fx-canvas" aria-hidden="true"></canvas>
 
   <!-- Floating Score / Combo Popups Layer -->
@@ -39,13 +37,13 @@
     </button>
 
     <div class="brand-chip">
-      <span class="brand-sparkle">✨</span>
+      <span>✨</span>
       <span>Creative Comp 2 • Term 2</span>
     </div>
 
     <div class="top-actions">
       <button id="btn-notes" class="pill-btn pill-notes" type="button" title="Open Study Cheat Sheet">
-        <span>📖</span><span class="pill-label">Notes</span>
+        <span>📖</span><span class="pill-label">All Notes</span>
       </button>
       <button id="btn-sound" class="pill-btn pill-sound" type="button" title="Toggle Sound Effects" aria-pressed="true">
         <span id="sound-icon">🔊</span>
@@ -56,15 +54,17 @@
   <main class="app-shell">
     <!-- ==================== 1. START / HERO SCREEN ==================== -->
     <section id="screen-start" class="screen active">
-      <div class="hero-card rainbow-border">
-        <div class="hero-ribbon">💌 MADE SPECIALLY FOR YOU • GOOD LUCK BABE! 💌</div>
+      <div class="hero-card candy-frame">
+        <div class="love-from-ribbon">
+          💌 From your boyfriend, <strong>Muhammad Reynard Fawwaz Nuriansyah</strong> 💖
+        </div>
 
         <div class="hero-mascot-wrap">
           <div class="hero-mascot">👑</div>
-          <div class="orbit-tag orbit-1">Fiction ✨</div>
-          <div class="orbit-tag orbit-2">Flash ⚡</div>
-          <div class="orbit-tag orbit-3">Bio 📝</div>
-          <div class="orbit-tag orbit-4">Food 🍜</div>
+          <div class="orbit-tag orbit-1">Lesson 1–2 📖</div>
+          <div class="orbit-tag orbit-2">Lesson 3–5 ⚡</div>
+          <div class="orbit-tag orbit-3">Lesson 7–8 ✍️</div>
+          <div class="orbit-tag orbit-4">Lesson 10–11 🍜</div>
         </div>
 
         <h1 class="hero-title">
@@ -74,8 +74,7 @@
 
         <p class="hero-desc">
           Starts <strong>super easy &amp; breezy</strong>, then levels up across
-          <strong>5 dazzling difficulty stages</strong> until you conquer the
-          <strong>Prismatic Final Boss!</strong>
+          <strong>5 dazzling color stages</strong> covering <strong>every single lesson (Lessons 1–11)</strong> from your notes!
         </p>
 
         <!-- Difficulty Ladder Preview -->
@@ -103,12 +102,12 @@
           />
         </div>
 
-        <!-- Mode Buttons -->
+        <!-- Main Mode Buttons -->
         <div class="mode-grid">
           <button id="btn-start-full" class="mega-btn mega-primary" type="button">
-            <span class="mega-badge">RECOMMENDED 🌟</span>
+            <span class="mega-badge">ALL LESSONS 🌟</span>
             <span class="mega-title">🚀 Full Progressive Adventure</span>
-            <span class="mega-sub">All 30 questions • Stage 1 Easy ➜ Stage 5 Boss</span>
+            <span class="mega-sub">All 35 Qs • Stage 1 Easy ➜ Stage 5 Boss</span>
           </button>
 
           <button id="btn-start-sprint" class="mega-btn mega-secondary" type="button">
@@ -118,11 +117,19 @@
           </button>
         </div>
 
+        <!-- ALL LESSONS VISIBLE RIGHT HERE! -->
+        <div class="lessons-section">
+          <div class="lessons-header">
+            <h3>📚 All Lessons Included (Tap any Lesson to Practice or Review!)</h3>
+          </div>
+          <div id="lesson-cards-grid" class="lesson-cards-grid"></div>
+        </div>
+
         <div class="hero-footer-row">
           <button id="btn-open-notes-hero" class="link-pill" type="button">
-            📖 Peek at the Full 8-Page Cheat Sheet First
+            📖 Open Complete 8-Page Cheat Sheet
           </button>
-          <span class="perk-pill">💌 3 Sweet Hints Included</span>
+          <span class="perk-pill">💌 3 Sweet Hints from Reynard</span>
           <span class="perk-pill">🔥 Combo Fever Multiplier</span>
         </div>
       </div>
@@ -148,7 +155,7 @@
             <div class="stat-pill stat-streak" id="hud-streak-pill">
               <span>🔥</span><span id="hud-streak">0</span>
             </div>
-            <button id="btn-hint" class="stat-pill stat-hint" type="button" title="Use a Sweet Hint!">
+            <button id="btn-hint" class="stat-pill stat-hint" type="button" title="Use a Sweet Hint from Reynard!">
               <span>💌</span><span id="hud-hints">3</span><small>Hints</small>
             </button>
           </div>
@@ -168,7 +175,7 @@
             <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
           </div>
           <div class="progress-meta">
-            <span id="hud-q-counter">Question 1 / 30</span>
+            <span id="hud-q-counter">Question 1 / 35</span>
             <span id="hud-fever-label" class="fever-label">Warm-Up Mode 💖</span>
           </div>
         </div>
@@ -177,7 +184,7 @@
       <!-- Main Question Card -->
       <article id="quiz-card" class="quiz-card">
         <div class="q-meta-row">
-          <span id="q-lesson-badge" class="lesson-badge">Lesson 1–2 • Elements of Fiction</span>
+          <span id="q-lesson-badge" class="lesson-badge">📖 Lesson 1–2 • Elements of Fiction</span>
           <span id="q-type-badge" class="type-badge">Multiple Choice</span>
         </div>
 
@@ -187,12 +194,12 @@
         <div id="hint-box" class="hint-box hidden">
           <span class="hint-icon">💌</span>
           <div>
-            <strong>Sweet Hint from Babe:</strong>
+            <strong>Sweet Hint from your boyfriend Muhammad Reynard Fawwaz Nuriansyah:</strong>
             <span id="hint-text"></span>
           </div>
         </div>
 
-        <!-- Interactive Answer Zone (dynamically rendered per type) -->
+        <!-- Interactive Answer Zone -->
         <div id="answer-zone" class="answer-zone"></div>
 
         <!-- Feedback Banner + Next Button -->
@@ -214,7 +221,7 @@
 
     <!-- ==================== 3. STAGE TRANSITION SCREEN ==================== -->
     <section id="screen-stage" class="screen">
-      <div class="stage-banner-card rainbow-border">
+      <div class="stage-banner-card candy-frame">
         <div class="stage-clear-burst" id="stage-clear-emoji">🎀</div>
         <div class="stage-clear-kicker" id="stage-clear-kicker">STAGE 1 COMPLETE!</div>
         <h2 class="stage-clear-title" id="stage-clear-title">Exposition Cleared!</h2>
@@ -255,17 +262,20 @@
 
     <!-- ==================== 4. FINAL RESULTS SCREEN ==================== -->
     <section id="screen-results" class="screen">
-      <div class="results-card rainbow-border">
+      <div class="results-card candy-frame">
         <div class="rank-medal" id="res-medal">
           <span id="res-rank">S+</span>
         </div>
         <div class="res-kicker" id="res-kicker">CREATIVE COMPOSITION QUEEN 👑</div>
         <h2 class="res-title" id="res-title">You Did Amazing, Love!! 💖</h2>
         <p class="res-love-note" id="res-love-note"></p>
+        <div class="boyfriend-sig">
+          💌 Always cheering for you — from your boyfriend, <strong>Muhammad Reynard Fawwaz Nuriansyah</strong> 💖✨
+        </div>
 
         <div class="res-stats-grid">
           <div class="res-stat rs-1">
-            <div class="rs-val" id="res-score-frac">30/30</div>
+            <div class="rs-val" id="res-score-frac">35/35</div>
             <div class="rs-lbl">Correct</div>
           </div>
           <div class="res-stat rs-2">
@@ -297,7 +307,7 @@
 
           <div class="results-btn-row">
             <button id="btn-share-score" class="action-btn ab-pink" type="button">
-              💌 Copy Score Card to Send Him
+              💌 Copy Score Card for Reynard
             </button>
             <button id="btn-play-again" class="action-btn ab-cyan" type="button">
               🔄 Play Again
@@ -313,13 +323,14 @@
     <div class="modal-sheet">
       <div class="modal-header">
         <div>
-          <div class="modal-kicker">ALL 8 PAGES CONDENSED ✨</div>
+          <div class="modal-kicker">ALL 8 PAGES • LESSONS 1–11 ✨</div>
           <h2 id="notes-modal-title">📖 Creative Comp 2 Cheat Sheet</h2>
         </div>
         <button id="btn-close-notes" class="close-btn" type="button" aria-label="Close notes">✕</button>
       </div>
-      <div class="modal-search-wrap">
-        <input id="notes-search" type="search" placeholder="Search any term (e.g. Kishontenketsu, Orwell, Irony, Profile)..." />
+      <div class="modal-controls">
+        <input id="notes-search" type="search" placeholder="Search any term (e.g. Lesson 1-2, Kishontenketsu, Orwell, Irony)..." />
+        <div id="notes-filter-chips" class="notes-filter-chips"></div>
       </div>
       <div id="notes-content" class="notes-content"></div>
     </div>

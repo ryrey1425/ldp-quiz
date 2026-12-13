@@ -1,7 +1,66 @@
 /* ==========================================================================
    Creative Composition 2 — Term 2 Progressive Quiz Data
-   5 Escalating Stages: Exposition -> Rising Action -> Plot Twist -> Climax -> Final Boss
+   All 8 PDF Pages Covered • 7 Lessons • 5 Escalating Stages • 35 Questions
    ========================================================================== */
+
+window.LESSONS = [
+  {
+    key: "l12",
+    code: "Lesson 1–2",
+    title: "Fiction: Definition & Elements",
+    pages: "Pages 1–2",
+    emoji: "📖",
+    color: "#ff2e93"
+  },
+  {
+    key: "l3",
+    code: "Lesson 3",
+    title: "Forms of Fiction (Story Lengths)",
+    pages: "Page 3",
+    emoji: "📏",
+    color: "#ff7b00"
+  },
+  {
+    key: "l35",
+    code: "Lesson 3.5",
+    title: "Types of Fiction",
+    pages: "Page 4",
+    emoji: "🎭",
+    color: "#eab308"
+  },
+  {
+    key: "l45",
+    code: "Lesson 4–5",
+    title: "Flash Fiction & Irony",
+    pages: "Page 5",
+    emoji: "⚡",
+    color: "#9333ea"
+  },
+  {
+    key: "l7",
+    code: "Lesson 7",
+    title: "Biographical Narratives",
+    pages: "Page 6",
+    emoji: "✍️",
+    color: "#06b6d4"
+  },
+  {
+    key: "l8",
+    code: "Lesson 8",
+    title: "Literary Reportage",
+    pages: "Page 7",
+    emoji: "🗞️",
+    color: "#ec4899"
+  },
+  {
+    key: "l10",
+    code: "Lesson 10–11",
+    title: "Food Writing",
+    pages: "Page 8",
+    emoji: "🍜",
+    color: "#10b981"
+  }
+];
 
 window.STAGES = [
   {
@@ -72,7 +131,7 @@ window.PRAISE_LINES = [
   "You're literally unstoppable, love! 🔥",
   "Big brain energy unlocked!! 🧠⚡",
   "Chef's kiss!! Perfect answer 💋✨",
-  "Look at you go!! So proud of you 🌈",
+  "Look at you go!! Reynard is so proud of you 🌈",
   "Not a single hesitation — ICONIC 👑",
   "Main character energy!! 🌟",
   "A+ student vibes right here!! 💯",
@@ -82,16 +141,17 @@ window.PRAISE_LINES = [
 window.COMFORT_LINES = [
   "Aww almost! Now you'll NEVER miss this on the test 💖",
   "Tricky one! Check the quick note below — you've got the next one ✨",
-  "No worries at all, babe! Every miss locks the right answer into memory 🧠",
+  "No worries at all, love! Every miss locks the right answer into memory 🧠",
   "Sneaky question! Good thing you saw it here first 💕",
   "Shake it off! Champions learn fastest from plot twists 🌈"
 ];
 
 window.QUESTIONS = [
-  /* ===================== STAGE 1: EXPOSITION (SUPER EASY) ===================== */
+  /* ===================== STAGE 1: EXPOSITION (SUPER EASY • 7 Qs) ===================== */
   {
     id: 1,
     stage: 1,
+    lessonKey: "l12",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 1–2 • Elements of Fiction",
@@ -109,6 +169,7 @@ window.QUESTIONS = [
   {
     id: 2,
     stage: 1,
+    lessonKey: "l12",
     sprint: true,
     type: "tf",
     lesson: "Lesson 1–2 • Point of View",
@@ -120,6 +181,7 @@ window.QUESTIONS = [
   {
     id: 3,
     stage: 1,
+    lessonKey: "l35",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 3.5 • Types of Fiction",
@@ -137,6 +199,7 @@ window.QUESTIONS = [
   {
     id: 4,
     stage: 1,
+    lessonKey: "l3",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 3 • Forms of Fiction",
@@ -154,6 +217,7 @@ window.QUESTIONS = [
   {
     id: 5,
     stage: 1,
+    lessonKey: "l35",
     sprint: false,
     type: "tf",
     lesson: "Lesson 3.5 • Types of Fiction",
@@ -165,9 +229,10 @@ window.QUESTIONS = [
   {
     id: 6,
     stage: 1,
+    lessonKey: "l10",
     sprint: false,
     type: "mcq",
-    lesson: "Lesson 10 • Food Writing",
+    lesson: "Lesson 10–11 • Food Writing",
     prompt: "Which type of food writing is an <strong>instructional guide</strong> with recipes, ingredient lists, cooking techniques, and step-by-step instructions?",
     options: [
       "Food Criticism",
@@ -179,11 +244,30 @@ window.QUESTIONS = [
     hint: "You literally open this in the kitchen to follow a recipe!",
     explanation: "<strong>Cookbooks</strong> are instructional guides featuring recipes, cooking techniques, ingredient lists, and step-by-step preparation steps."
   },
+  {
+    id: 31,
+    stage: 1,
+    lessonKey: "l3",
+    sprint: false,
+    type: "mcq",
+    lesson: "Lesson 3 • Forms of Fiction",
+    prompt: "Which form of fiction is the <strong>longest of the four main terms</strong> (typically 40,000 – 120,000 words), where genre can influence word count?",
+    options: [
+      "Flash Fiction",
+      "Short Story",
+      "Novella",
+      "Novel"
+    ],
+    answer: 3,
+    hint: "The big full-length book you see on bookstore shelves!",
+    explanation: "A <strong>Novel</strong> is the longest of the four main terms (<strong>40,000 – 120,000 words</strong>), and its length depends on how long the story needs to be."
+  },
 
-  /* ===================== STAGE 2: RISING ACTION (EASY-MED) ===================== */
+  /* ===================== STAGE 2: RISING ACTION (EASY-MED • 7 Qs) ===================== */
   {
     id: 7,
     stage: 2,
+    lessonKey: "l12",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 1–2 • Conflict",
@@ -201,6 +285,7 @@ window.QUESTIONS = [
   {
     id: 8,
     stage: 2,
+    lessonKey: "l12",
     sprint: true,
     type: "order",
     lesson: "Lesson 1–2 • Traditional Plot Structure",
@@ -218,6 +303,7 @@ window.QUESTIONS = [
   {
     id: 9,
     stage: 2,
+    lessonKey: "l12",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 1–2 • Character",
@@ -235,6 +321,7 @@ window.QUESTIONS = [
   {
     id: 10,
     stage: 2,
+    lessonKey: "l35",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 3.5 • Types of Fiction",
@@ -252,6 +339,7 @@ window.QUESTIONS = [
   {
     id: 11,
     stage: 2,
+    lessonKey: "l45",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 4–5 • Flash Fiction",
@@ -267,11 +355,30 @@ window.QUESTIONS = [
     explanation: "The 3 characteristics of Flash Fiction are <strong>Brevity</strong>, <strong>Complete Plot</strong>, and <strong>Surprise</strong>!"
   },
   {
-    id: 12,
+    id: 32,
     stage: 2,
+    lessonKey: "l45",
     sprint: false,
     type: "mcq",
-    lesson: "Lesson 10 • Food Writing",
+    lesson: "Lesson 4–5 • Irony",
+    prompt: "Someone steps out into a freezing thunderstorm and says, <em>\"What a lovely sunny day!\"</em> — a gap between <strong>what is said and what is intended</strong>. What irony is this?",
+    options: [
+      "Verbal Irony",
+      "Dramatic Irony",
+      "Situational Irony",
+      "Plot Irony"
+    ],
+    answer: 0,
+    hint: "'Verbal' = spoken words! Saying one thing while meaning the opposite.",
+    explanation: "<strong>Verbal Irony</strong> is the gap between what is said and what is intended."
+  },
+  {
+    id: 12,
+    stage: 2,
+    lessonKey: "l10",
+    sprint: false,
+    type: "mcq",
+    lesson: "Lesson 10–11 • Food Writing",
     prompt: "A writer visits bustling street-food markets abroad to explore culinary destinations, local cuisines, and dining experiences. Which type of food writing is this?",
     options: [
       "Food Travel Writing",
@@ -284,10 +391,11 @@ window.QUESTIONS = [
     explanation: "<strong>Food Travel Writing</strong> combines travel writing and food writing to explore culinary destinations, local cuisines, food markets, and street food."
   },
 
-  /* ===================== STAGE 3: PLOT TWIST (MEDIUM) ===================== */
+  /* ===================== STAGE 3: PLOT TWIST (MEDIUM • 7 Qs) ===================== */
   {
     id: 13,
     stage: 3,
+    lessonKey: "l45",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 4–5 • Irony",
@@ -305,6 +413,7 @@ window.QUESTIONS = [
   {
     id: 14,
     stage: 3,
+    lessonKey: "l12",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 1–2 • Point of View",
@@ -322,6 +431,7 @@ window.QUESTIONS = [
   {
     id: 15,
     stage: 3,
+    lessonKey: "l3",
     sprint: true,
     type: "match",
     lesson: "Lesson 3 • Story Lengths Summary",
@@ -336,8 +446,27 @@ window.QUESTIONS = [
     explanation: "Summary lengths: <strong>Microfiction (≤100)</strong>, <strong>Flash Fiction (100–1,500)</strong>, <strong>Short Story (1,000–10,000)</strong>, <strong>Novelette (7,500–20,000)</strong>, <strong>Novella (7,000–50,000)</strong>, <strong>Novel (40,000–120,000)</strong>."
   },
   {
+    id: 33,
+    stage: 3,
+    lessonKey: "l3",
+    sprint: false,
+    type: "mcq",
+    lesson: "Lesson 3 • Forms of Fiction",
+    prompt: "Which form is the <strong>second longest</strong> of the main four terms (7,000 – 50,000 words) and is considered a <em>shorter novel</em>?",
+    options: [
+      "Novella",
+      "Short Story",
+      "Microfiction",
+      "Flash Fiction"
+    ],
+    answer: 0,
+    hint: "Right below Novel — and a 'Novelette' is even described as a short version of this!",
+    explanation: "A <strong>Novella</strong> is the second longest of the four main terms (<strong>7,000 – 50,000 words</strong>), considered a shorter novel. (A <strong>Novelette</strong> is a short novella at 7,500 – 20,000 words.)"
+  },
+  {
     id: 16,
     stage: 3,
+    lessonKey: "l7",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 7 • Types of Biographies",
@@ -355,6 +484,7 @@ window.QUESTIONS = [
   {
     id: 17,
     stage: 3,
+    lessonKey: "l12",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 1–2 • Plot Structures",
@@ -372,9 +502,10 @@ window.QUESTIONS = [
   {
     id: 18,
     stage: 3,
+    lessonKey: "l10",
     sprint: false,
     type: "mcq",
-    lesson: "Lesson 10 • Food Writing",
+    lesson: "Lesson 10–11 • Food Writing",
     prompt: "How does <strong>Food Criticism</strong> specifically differ from <strong>Food Journalism</strong> in your notes?",
     options: [
       "Food Criticism shares personal recipes online; Food Journalism writes cookbooks.",
@@ -387,13 +518,14 @@ window.QUESTIONS = [
     explanation: "<strong>Food Criticism</strong> evaluates and critiques restaurants, dishes, taste, presentation, service, and ambiance. <strong>Food Journalism</strong> reports on food-related topics like reviews, trends, culinary events, and industry news."
   },
 
-  /* ===================== STAGE 4: CLIMAX (HARD) ===================== */
+  /* ===================== STAGE 4: CLIMAX (HARD • 7 Qs) ===================== */
   {
     id: 19,
     stage: 4,
+    lessonKey: "l12",
     sprint: true,
     type: "match",
-    lesson: "Term 2 • Focus Texts & Authors",
+    lesson: "Lesson 2, 5, 8 • Focus Texts & Authors",
     prompt: "<strong>Author Showdown!</strong> Match each Term 2 Focus Text to its exact author!",
     pairs: [
       { left: "Dead Stars", right: "Paz Marquez Benitez" },
@@ -407,6 +539,7 @@ window.QUESTIONS = [
   {
     id: 20,
     stage: 4,
+    lessonKey: "l8",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 8 • Literary Reportage",
@@ -424,6 +557,7 @@ window.QUESTIONS = [
   {
     id: 21,
     stage: 4,
+    lessonKey: "l7",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 7 • Biography Etymology",
@@ -441,6 +575,7 @@ window.QUESTIONS = [
   {
     id: 22,
     stage: 4,
+    lessonKey: "l7",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 7 • Types of Profiles",
@@ -456,8 +591,27 @@ window.QUESTIONS = [
     explanation: "A <strong>Niche Profile</strong> is 1,000 words or less with important background info. (<strong>Cradle-to-Current</strong> = life up to present; <strong>Paragraph Profile</strong> = 1–2 brief paragraphs.)"
   },
   {
+    id: 34,
+    stage: 4,
+    lessonKey: "l7",
+    sprint: false,
+    type: "mcq",
+    lesson: "Lesson 7 • Profile Arrangement",
+    prompt: "Which <strong>Profile Arrangement</strong> works especially well with an <em>interview format</em>—starting from childhood and moving through various sections of the person's life?",
+    options: [
+      "Chronological",
+      "Thematic",
+      "Episodic",
+      "Montage"
+    ],
+    answer: 0,
+    hint: "'Chrono' means time order — childhood to later life sections!",
+    explanation: "<strong>Chronological</strong> arrangement works well with the interview format (childhood then various sections of life), while <strong>Thematic</strong> revolves around a single theme culled from life details."
+  },
+  {
     id: 23,
     stage: 4,
+    lessonKey: "l8",
     sprint: false,
     type: "multi",
     lesson: "Lesson 8 • Immersion Journalism",
@@ -477,6 +631,7 @@ window.QUESTIONS = [
   {
     id: 24,
     stage: 4,
+    lessonKey: "l35",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 3.5 • Types of Fiction",
@@ -492,10 +647,11 @@ window.QUESTIONS = [
     explanation: "<strong>Action/Adventure Fiction (Man Lit)</strong> includes tough-as-nails heroes, high-stakes conflicts, exotic locales, and an explosive climax."
   },
 
-  /* ===================== STAGE 5: DENOUEMENT FINAL BOSS (EXTREME) ===================== */
+  /* ===================== STAGE 5: DENOUEMENT FINAL BOSS (EXTREME • 7 Qs) ===================== */
   {
     id: 25,
     stage: 5,
+    lessonKey: "l12",
     sprint: true,
     type: "match",
     lesson: "Lesson 1–2 • Advanced Plot Structures",
@@ -512,6 +668,7 @@ window.QUESTIONS = [
   {
     id: 26,
     stage: 5,
+    lessonKey: "l7",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 7 & 11 • Focus Texts Boss Check",
@@ -529,6 +686,7 @@ window.QUESTIONS = [
   {
     id: 27,
     stage: 5,
+    lessonKey: "l45",
     sprint: false,
     type: "multi",
     lesson: "Lesson 4–5 • Flash Fiction Aliases",
@@ -548,6 +706,7 @@ window.QUESTIONS = [
   {
     id: 28,
     stage: 5,
+    lessonKey: "l7",
     sprint: false,
     type: "mcq",
     lesson: "Lesson 7 • Biographical Narratives",
@@ -565,6 +724,7 @@ window.QUESTIONS = [
   {
     id: 29,
     stage: 5,
+    lessonKey: "l8",
     sprint: true,
     type: "mcq",
     lesson: "Lesson 8 • Setting & Purposes of Time",
@@ -580,11 +740,30 @@ window.QUESTIONS = [
     explanation: "Purposes of Time: (1) <strong>Time shapes the types of lives characters can lead and what choices they can make</strong>, and (2) <strong>Determines what kind of technology is available</strong>."
   },
   {
+    id: 35,
+    stage: 5,
+    lessonKey: "l10",
+    sprint: false,
+    type: "mcq",
+    lesson: "Lesson 10–11 • Important Aspects of Food Writing",
+    prompt: "Under Important Aspects of Food Writing, which aspect asks <em>\"What stories can we tell about food aside from how it tastes\"</em> (history, cultural significance, people who prepare it)?",
+    options: [
+      "Subject Matter",
+      "Purpose",
+      "Language",
+      "Audience"
+    ],
+    answer: 0,
+    hint: "Not 'who reads it' (Audience) or 'sensory words' (Language) — it's WHAT the food story is actually about!",
+    explanation: "<strong>Subject Matter</strong> goes beyond recipes to explore the history of a dish, its cultural significance, the people who prepare it, and experiences associated with it."
+  },
+  {
     id: 30,
     stage: 5,
+    lessonKey: "l10",
     sprint: false,
     type: "multi",
-    lesson: "Lesson 10 • Food Writing FINAL CROWN",
+    lesson: "Lesson 10–11 • Food Writing FINAL CROWN",
     prompt: "<strong>FINAL BOSS QUESTION!! 👑</strong> Pick ALL <strong>5 sensory details</strong> explicitly listed under <em>Using Sensory Details</em> in Food Writing Techniques!",
     options: [
       "Appearance",
@@ -600,85 +779,106 @@ window.QUESTIONS = [
   }
 ];
 
-/* Quick-Glance Cheat Sheet for the Built-In Reviewer Drawer */
+/* Quick-Glance Cheat Sheet — All 7 Lessons from Pages 1–8 */
 window.STUDY_NOTES = [
   {
-    title: "Lesson 1–2: Fiction & Elements",
+    key: "l12",
+    title: "Lesson 1–2: Fiction: Definition & Elements",
     badge: "Pages 1–2",
-    color: "#FF3E9D",
+    color: "#ff2e93",
     bullets: [
-      "<strong>Fiction:</strong> Prose narrative from writer's imagination; reshapes experiences to explore truths.",
-      "<strong>Character:</strong> Protagonist (main), Antagonist (adversary), Round (rich/complex), Flat (lacks depth/static).",
-      "<strong>POV:</strong> 1st Person ('I', most personal), 2nd Person (reader as hero), 3rd Limited (1 character), 3rd Omniscient (multiple minds).",
-      "<strong>Setting:</strong> Time period & location; shapes plot, characters, theme.",
+      "<strong>Fiction:</strong> Prose narrative from writer's imagination; reshapes experiences to explore truths about people and the world.",
+      "<strong>Character:</strong> Protagonist (main), Antagonist (adversary), Round (rich/complex/interesting), Flat (lacks depth/static).",
+      "<strong>POV:</strong> 1st Person ('I', most personal), 2nd Person (reader as main character), 3rd Limited (1 character's perspective), 3rd Omniscient (thoughts of multiple characters at once).",
+      "<strong>Setting:</strong> Time period and location; influences plot, characters, and theme.",
       "<strong>Traditional 5-Part Plot:</strong> Exposition → Rising Action → Climax → Falling Action → Denouement/Resolution.",
-      "<strong>Other Plots:</strong> Hero's Journey, Episodic, Kishontenketsu (4-part: Intro, Dev, Twist, Conclusion), Flat, Hanging-End, Montage.",
-      "<strong>Conflict:</strong> Person vs Nature, Person, Society, or Self (internal turmoil).",
-      "<strong>Theme:</strong> Recurring main message (often implicit/hidden). Focus Texts: <em>Dead Stars</em> (Paz Marquez Benitez), <em>Araby</em> (James Joyce)."
+      "<strong>Other Plots:</strong> Hero's Journey, Episodic Plot, Kishontenketsu (4-part: Intro, Development, Twist, Conclusion), Flat, Hanging-End, Montage.",
+      "<strong>Conflict:</strong> Person vs Nature, Person vs Person, Person vs Society, Person vs Self (internal turmoil).",
+      "<strong>Theme:</strong> Recurring idea/main message (implicit/hidden). Examples: Power of Nature, Traumatic Effects of War, Man's Inner Struggle, Serving Justice, Survival of the Fittest.",
+      "<strong>Focus Texts (Lesson 2):</strong> <em>Dead Stars</em> by Paz Marquez Benitez &amp; <em>Araby</em> by James Joyce."
     ]
   },
   {
-    title: "Lesson 3 & 3.5: Forms & Types of Fiction",
-    badge: "Pages 3–4",
-    color: "#FF8A00",
+    key: "l3",
+    title: "Lesson 3: Forms of Fiction (Story Lengths)",
+    badge: "Page 3",
+    color: "#ff7b00",
     bullets: [
-      "<strong>Microfiction:</strong> ≤100 words (subset of Flash Fiction).",
-      "<strong>Flash Fiction:</strong> 100–1,500 words (shortest & most debated of main 4).",
-      "<strong>Short Story:</strong> 1,000–10,000 words (2nd shortest of main 4).",
-      "<strong>Novelette:</strong> 7,500–20,000 words (short novella).",
-      "<strong>Novella:</strong> 7,000–50,000 words (2nd longest of main 4).",
-      "<strong>Novel:</strong> 40,000–120,000 words (longest; genre influences length).",
-      "<strong>Types:</strong> Literary (realistic, slice-of-life), Action/Adventure ('Man Lit', high-stakes, explosive climax), Speculative (not of our world), Horror (scares reader), Crime (criminal acts/investigation), Romance (desire to be loved, satisfying ending)."
+      "<strong>Microfiction:</strong> 100 words or less (subset of Flash Fiction).",
+      "<strong>Flash Fiction:</strong> 100 – 1,500 words (shortest &amp; most debated of the main four terms; ranges 100–500 / 750 / 1,000 / 1,500).",
+      "<strong>Short Story:</strong> 1,000 – 10,000 words (second shortest of the main four terms).",
+      "<strong>Novelette:</strong> 7,500 – 20,000 words (short novella).",
+      "<strong>Novella:</strong> 7,000 – 50,000 words (second longest of the main four terms; shorter novel).",
+      "<strong>Novel:</strong> 40,000 – 120,000 words (longest of the four main terms; genre influences word count)."
     ]
   },
   {
+    key: "l35",
+    title: "Lesson 3.5: Types of Fiction",
+    badge: "Page 4",
+    color: "#eab308",
+    bullets: [
+      "<strong>Literary Fiction:</strong> World we know; mostly modern day with 'slice-of-life' storytelling; realistic, down-to-earth, relatable characters.",
+      "<strong>Action/Adventure Fiction (Man Lit):</strong> Tough-as-nails heroes, high-stakes conflicts, exotic locales, explosive climax.",
+      "<strong>Speculative Fiction:</strong> Includes elements which are not of the world we know.",
+      "<strong>Horror:</strong> Main objective is to scare the reader through unsettling elements.",
+      "<strong>Crime Fiction:</strong> Centres on criminal acts and especially on the investigation.",
+      "<strong>Romance:</strong> Taps into the basic human desire to be loved; characterized by an emotionally satisfying ending."
+    ]
+  },
+  {
+    key: "l45",
     title: "Lesson 4–5: Flash Fiction & Irony",
     badge: "Page 5",
-    color: "#A855F7",
+    color: "#9333ea",
     bullets: [
-      "<strong>Aliases:</strong> Sudden fiction, short-short stories, microfiction, microstories.",
-      "<strong>3 Characteristics:</strong> Brevity (6–1,000 words), Complete Plot (beg/mid/end), Surprise (twist ending).",
-      "<strong>Interesting Characters:</strong> Play against stereotypes, give a secret, lower inhibitions, make proactive, choose different MC.",
+      "<strong>Flash Fiction Aliases:</strong> Sudden fiction, short-short stories, microfiction, or microstories.",
+      "<strong>3 Characteristics:</strong> Brevity (6 to ~1,000 words), Complete Plot (beginning, middle, end), Surprise (twist ending or unexpected last line).",
+      "<strong>How to Write Flash Fiction:</strong> Strong imagery, stick to one moment, 1–2 characters, 1st-person POV, surprise reader, good use of title.",
+      "<strong>Interesting Characters:</strong> Play against stereotypes, give a secret, lower inhibitions, make proactive, choose a different main character.",
       "<strong>Irony:</strong> Verbal (said vs intended), Dramatic (character believes vs others know), Situational (expected vs actual).",
-      "<strong>How to Write:</strong> 'What If?' moment → vivid snapshot → condense arc → every word impacts → refine.",
-      "<strong>Focus Text:</strong> <em>A Good Man is Hard to Find</em> by Flannery O'Connor."
+      "<strong>How to Write Fiction (5 Steps):</strong> 'What If?' moment → brief vivid snapshot → condense full arc → every word has impact → refine.",
+      "<strong>Focus Text (Lesson 5):</strong> <em>A Good Man is Hard to Find</em> by Flannery O'Connor."
     ]
   },
   {
-    title: "Lesson 7: Biographical Narratives",
+    key: "l7",
+    title: "Lesson 7: Types of Biographical Narratives",
     badge: "Page 6",
-    color: "#06B6D4",
+    color: "#06b6d4",
     bullets: [
-      "<strong>Biography:</strong> <em>Bios</em> (Life) + <em>Gràphein</em> (Writing) — whole life story written by someone else.",
-      "<strong>Full-Length:</strong> Popular (controversies, to entertain) vs Historical/Literary (poetic truths).",
-      "<strong>Profile:</strong> Concentrates on a single aspect of a person's life (magazines/newspapers).",
-      "<strong>Types of Profiles (Banaszynski / Sabanpan-Yu, 2016):</strong> Cradle-to-Current (life up to present), Niche (≤1,000 words + background), Paragraph (1–2 brief paragraphs).",
-      "<strong>Arrangements:</strong> Chronological (works well with interviews) vs Thematic (centered on a theme).",
-      "<strong>Character Sketch:</strong> Dimension/singular trait. <strong>Interview Story:</strong> Article-length from 1 meeting (vivid descriptions, dialogue, telling details).",
+      "<strong>Biography Etymology:</strong> <em>Bios</em> (Life) + <em>Gràphein</em> (Writing) — accurate whole life story written by someone else.",
+      "<strong>Full-Length Biography:</strong> Entirety of existence (family tree &amp; milestones). Subtypes: <strong>Popular Biographies</strong> (controversies, to entertain) vs <strong>Historical/Literary</strong> (poetic truths).",
+      "<strong>Profile:</strong> Concentrates on a single aspect of a person's life (few pages, magazines/newspapers).",
+      "<strong>Types of Profiles (Jacqi Banaszynski / Sabanpan-Yu, 2016):</strong> <strong>Cradle-to-Current</strong> (up to present), <strong>Niche Profile</strong> (≤1,000 words + background), <strong>Paragraph Profile</strong> (1–2 paragraphs, essential details).",
+      "<strong>Profile Arrangement:</strong> <strong>Chronological</strong> (interview format, childhood onward) vs <strong>Thematic</strong> (revolves around a theme).",
+      "<strong>Character Sketch:</strong> Dimension to character, afar or singular trait. <strong>Interview Story:</strong> Article-length from 1 meeting (vivid descriptions, dialogue, telling details).",
       "<strong>Focus Text:</strong> <em>Chay Ko</em> by Michael Tan."
     ]
   },
   {
+    key: "l8",
     title: "Lesson 8: Literary Reportage",
     badge: "Page 7",
-    color: "#EC4899",
+    color: "#ec4899",
     bullets: [
-      "<strong>Bystander Narrator:</strong> 1st-person narrator not openly involved; self-aware, conflicted with values, sees others' struggle.",
-      "<strong>Setting:</strong> Mood & tone, restrictions/possibilities, evolution shows changing circumstances. Can act as the <strong>antagonist</strong> (Setting as Character)!",
-      "<strong>Purposes of Time:</strong> Shapes lives/choices characters can make; determines available technology.",
+      "<strong>Bystander Narrator:</strong> 1st-person narrator not openly involved; self-aware, conflicted with values, sees struggle in others' situations.",
+      "<strong>Setting Importance:</strong> Mood &amp; tone, places restrictions/possibilities, evolution shows changing circumstances. Can act as the <strong>antagonist</strong> (Setting as a Character)!",
+      "<strong>Purposes of Time:</strong> Shapes types of lives/choices characters can lead; determines what kind of technology is available.",
       "<strong>Literary Reportage / Immersion Journalism (Tom Wolfe):</strong> More than 'news' — accurate events using fictional/poetic elements. Writers participate directly; includes <strong>scenes, POV, dialogue, and details</strong>.",
       "<strong>Focus Text:</strong> <em>A Hanging</em> by George Orwell."
     ]
   },
   {
+    key: "l10",
     title: "Lesson 10–11: Food Writing",
     badge: "Page 8",
-    color: "#10B981",
+    color: "#10b981",
     bullets: [
-      "<strong>5 Types:</strong> Food Journalism (trends/events/news), Food Criticism (evaluates taste/presentation/service/ambiance), Cookbooks (instructional recipes), Food Blogs (online recipes/reviews/stories), Food Travel Writing (culinary destinations/street food).",
-      "<strong>4 Important Aspects:</strong> Subject Matter (history/culture/people beyond taste), Purpose, Language (appeals to senses), Audience.",
-      "<strong>Techniques:</strong> Finding a Story, Establishing a Focus, Using Sensory Details (<strong>appearance, aroma, taste, texture, sound</strong>), Storytelling, Gathering Info, Considering Audience, Establishing Significance.",
-      "<strong>Focus Text:</strong> <em>Chef Whites Sinarapan</em> by Assad Baunto."
+      "<strong>5 Types:</strong> <strong>Food Journalism</strong> (trends/events/industry news), <strong>Food Criticism</strong> (evaluates taste/presentation/service/ambiance), <strong>Cookbooks</strong> (instructional recipes), <strong>Food Blogs</strong> (online recipes/reviews/stories), <strong>Food Travel Writing</strong> (culinary destinations/street food).",
+      "<strong>4 Important Aspects:</strong> <strong>Subject Matter</strong> (history/culture/people beyond taste), <strong>Purpose</strong>, <strong>Language</strong> (appeals to senses), <strong>Audience</strong>.",
+      "<strong>Writing Techniques:</strong> Finding a Story, Establishing a Focus, Using Sensory Details (<strong>appearance, aroma, taste, texture, and sound</strong>), Incorporating Storytelling, Gathering Info, Considering Audience, Establishing Significance.",
+      "<strong>Focus Text (Lesson 11):</strong> <em>Chef Whites Sinarapan</em> by Assad Baunto."
     ]
   }
 ];
