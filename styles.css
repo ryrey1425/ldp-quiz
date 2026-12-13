@@ -72,12 +72,22 @@ body[data-stage="stage-5"] {
   -webkit-tap-highlight-color: transparent;
 }
 
-html, body {
+html {
+  min-height: 100%;
+  overflow-y: auto;
+  overflow-x: clip;
+}
+
+body {
   min-height: 100%;
   font-family: var(--font-body);
   color: var(--card-ink);
-  overflow-x: hidden;
+  overflow-x: clip;
   background: #241042;
+}
+
+body.modal-open {
+  overflow: hidden;
 }
 
 /* ====== ZERO-LAG HYPER-COLORFUL BACKGROUND ====== */
@@ -1417,7 +1427,7 @@ html, body {
 .ab-pink { background: linear-gradient(135deg, #ff2e93, #a855f7); }
 .ab-cyan { background: linear-gradient(135deg, #06b6d4, #10b981); }
 
-/* ====== CHEAT SHEET MODAL (NO BLUR LAG!) ====== */
+/* ====== CHEAT SHEET MODAL (GUARANTEED SMOOTH SCROLL!) ====== */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1432,7 +1442,9 @@ html, body {
 .modal-sheet {
   width: 100%;
   max-width: 740px;
-  max-height: 88vh;
+  height: 86vh;
+  height: 86dvh;
+  max-height: 86dvh;
   background: #fff;
   border: 4px solid var(--border-ink);
   border-radius: 28px;
@@ -1443,6 +1455,7 @@ html, body {
 }
 
 .modal-header {
+  flex: 0 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1456,6 +1469,7 @@ html, body {
 .modal-header h2 { font-family: var(--font-display); font-size: 1.25rem; }
 
 .close-btn {
+  flex-shrink: 0;
   width: 38px;
   height: 38px;
   border-radius: 50%;
@@ -1469,6 +1483,7 @@ html, body {
 }
 
 .modal-controls {
+  flex: 0 0 auto;
   padding: 11px 16px;
   background: #faf5ff;
   border-bottom: 2.5px solid #e9d5ff;
@@ -1512,19 +1527,40 @@ html, body {
 }
 
 .notes-content {
+  flex: 1 1 0%;
+  min-height: 0;
   padding: 16px;
   overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  display: block;
+}
+
+.notes-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.notes-content::-webkit-scrollbar-track {
+  background: #f3e8ff;
+}
+
+.notes-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ff2e93, #8b5cf6);
+  border-radius: 999px;
+  border: 2px solid #f3e8ff;
 }
 
 .note-card {
   border: 3px solid var(--border-ink);
   border-radius: 20px;
-  overflow: hidden;
   box-shadow: 0 5px 0 var(--border-ink);
   background: #fff;
+  margin-bottom: 16px;
+}
+
+.note-card:last-child {
+  margin-bottom: 4px;
 }
 
 .note-card-head {
@@ -1538,6 +1574,7 @@ html, body {
   font-weight: 700;
   font-size: 0.98rem;
   border-bottom: 2.5px solid var(--border-ink);
+  border-radius: 17px 17px 0 0;
 }
 
 .note-page-badge {

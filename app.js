@@ -1015,11 +1015,14 @@
     renderNotesFilterChips();
     renderNotes("");
     $("notes-modal").classList.remove("hidden");
+    document.body.classList.add("modal-open");
+    $("notes-content").scrollTop = 0;
   }
 
   function closeNotes() {
     sound.tap();
     $("notes-modal").classList.add("hidden");
+    document.body.classList.remove("modal-open");
   }
 
   /* ==================== EVENT WIRING ==================== */
