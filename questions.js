@@ -1396,22 +1396,385 @@ window.NIGHTMARE_QUESTIONS = [
 ];
 
 /* ==========================================================================
-   COMPLETE TERM 2 STUDY GUIDE (ALL 8 TOPICS • STRICTLY TERM 2 ONLY)
+   🌍 SOCIETY APPLICATION EXAM MODE (20 SCENARIO Qs — MAIN PART OF THE EXAM!)
+   Tailored to ALL 4 LDP Exam Tips:
+   ① Definitions • ② 2 Theological References (Biblical + Encyclical)
+   ③ Underlying Principles • ④ Application of Theological Concepts to Society
+   IDs 201–220 • Stage 5 • Also included in per-lesson quizzes (95 Qs Total!)
+   ========================================================================== */
+window.APPLICATION_QUESTIONS = [
+  {
+    id: 201,
+    stage: 5,
+    lessonKey: "t2_family",
+    lesson: "🌍 EXAM APP • Lesson 6 (Family & Subsidiarity)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A national agency abruptly shuts down a well-functioning barangay nutrition committee run by local parents and takes total control of deciding what families receive — WITHOUT consulting parents or vulnerable households. Which exact combination of Lesson 6 principles is being violated?",
+    options: [
+      "Subsidiarity (higher authority taking over a capable smaller group) + Exclusion (decisions made FOR people instead of WITH them) + Special Concern for the Vulnerable",
+      "Subsidiarity (abandoning a weak group) + Apathy + Religious Challenge",
+      "Anthropological Challenge (consumerism) + Objective Dimension of Work + Fatalistic Avoidance",
+      "Dialogue of Everyday Life + Technocratic Paradigm + Just Wages"
+    ],
+    answer: 0,
+    hint: "Higher authority took OVER a capable local body AND made decisions FOR people instead of WITH them!",
+    explanation: "<strong>Application:</strong> Subsidiarity fails here in Mode #1 (higher authority <strong>taking over</strong> a capable smaller institution), while making decisions <em>for</em> rather than <em>with</em> families is <strong>Exclusion</strong> (one of the 4 blockers of participation) and violates <strong>Special Concern for the Poor & Vulnerable</strong> ('decisions made without the vulnerable fail them')."
+  },
+  {
+    id: 202,
+    stage: 5,
+    lessonKey: "t2_family",
+    lesson: "🌍 EXAM APP • Lesson 6 (Family & OFWs)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> Because local wages cannot sustain basic needs, thousands of Filipino parents leave as <strong>OFWs</strong>, straining marital unity and leaving children raised via screens, while some wealthy couples stay child-free purely to guard luxury lifestyles. How does CST classify BOTH social realities — and which Church documents ground the family's defense?",
+    options: [
+      "OFWs = Conflicts & Social Tension (Economic/Geographic Strain); luxury child-free = Anthropological Challenge (Commitment & Consumerism) — grounded in Gaudium et Spes, Evangelium Vitae & Evangelii Nuntiandi (EN 41)",
+      "Both fall under the Technology Challenge — grounded exclusively in Compendium No. 235",
+      "OFWs = Religious Challenge; luxury child-free = Apathy — grounded in Rerum Novarum 51 & Isaiah 1:17",
+      "Both are inevitable economic trends that CST accepts as graced social structures under Laborem Exercens"
+    ],
+    answer: 0,
+    hint: "Pair the two exact Modern Challenges from Lesson 6 with Lesson 6's Magisterial documents!",
+    explanation: "<strong>Exam Link (Principles + Encyclicals + Society):</strong> Lesson 6 classifies OFW migration under <strong>Conflicts & Social Tension (Economic/Geographic Strain)</strong> and child-free materialism under the <strong>Anthropological Challenge (Commitment & Consumerism)</strong>. Church anchors: <strong>Gaudium et Spes</strong> (healthy family/marriage = healthy society), <strong>Evangelium Vitae</strong> (Temple for the Flame of Life), and <strong>Evangelii Nuntiandi (EN 41)</strong> (witnesses over teachers)."
+  },
+  {
+    id: 203,
+    stage: 5,
+    lessonKey: "t2_family",
+    lesson: "🌍 EXAM APP • Lesson 6 (Family & Biomedical Ethics)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A commercial fertility clinic markets 'custom-selected designer embryos' as luxury lifestyle products while discarding unselected embryos. Applying Lesson 6, which exact CST challenge and Church citation directly critique this practice?",
+    options: [
+      "Technology Challenge (Unnatural Procedures of Life & Death) — Compendium No. 235 (children must not become the result of an act of technology) & Compendium No. 231 (protect right to life from conception to natural death)",
+      "Cultural Challenge (Individualism) — CCC 1909 (legitimate collective defence)",
+      "Religious Challenge (Ritualism) — Gaudium et Spes 67 (right to work)",
+      "Conflicts & Social Tension — Fratelli Tutti No. 198 (dialogue)"
+    ],
+    answer: 0,
+    hint: "Two specific Compendium paragraph numbers in Lesson 6 address children as 'acts of technology' and life from conception to natural death!",
+    explanation: "<strong>Application:</strong> Treating children as engineered products exemplifies the <strong>Technology Challenge</strong>, directly condemned by <strong>Compendium No. 235</strong> (children risk becoming the result of an act of technology) and <strong>Compendium No. 231</strong> (right to life from conception to natural death must be protected), rooted in <em>Evangelium Vitae</em>'s 'genealogy of the person.'"
+  },
+  {
+    id: 204,
+    stage: 5,
+    lessonKey: "t2_commongood",
+    lesson: "🌍 EXAM APP • Lesson 7 (2 References + Society)",
+    type: "mcq",
+    prompt: "<strong>2 THEOLOGICAL REFERENCES + APPLICATION:</strong> In the Common Good Session 4 scenario, local officials divert funds meant for a public health center and roads to relatives' projects, leaving poor families unable to afford medical care. Which PAIR of <strong>Biblical + Encyclical/Magisterial</strong> references BEST grounds the Christian call to correct this oppression and safeguard basic needs?",
+    options: [
+      "Biblical: Isaiah 1:17 ('seek justice, correct oppression') & Matthew 25:35–40 (Jesus in the poor/sick) + Magisterial: CCC 1907–1909 (respect rights & make health/basic needs accessible to all) & Fratelli Tutti",
+      "Biblical: Mark 6:3 (Jesus the carpenter) + Magisterial: Compendium No. 235 (biomedical technology)",
+      "Biblical: Genesis 2:15 ('till and keep') + Magisterial: Evangelii Nuntiandi 41 (witnesses over teachers)",
+      "Biblical: Luke 2:14 (angels' song) + Magisterial: Laborem Exercens (subjective dimension of labor)"
+    ],
+    answer: 0,
+    hint: "Match the Common Good deck's EXACT Biblical verses on justice & the sick/poor with CCC 1907–1909!",
+    explanation: "<strong>2-Reference Exam Formula:</strong> For Common Good injustice (corrupt health-center funds): <strong>Biblical</strong> = <em>Isaiah 1:17</em> ('correct oppression'), <em>Matthew 25:35–40</em> (Christ in the sick/poor), plus <em>Philippians 2:4</em> & <em>Jeremiah 29:7</em>; <strong>Magisterial</strong> = <em>CCC 1906–1909</em> (authority must arbitrate for the common good and make health/basic needs accessible) & <em>Fratelli Tutti</em>."
+  },
+  {
+    id: 205,
+    stage: 5,
+    lessonKey: "t2_commongood",
+    lesson: "🌍 EXAM APP • Lesson 7 (River Pollution Scenario)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> In the Session 4 <em>Polluted River</em> scenario, factories dump wastewater to save money, residents throw trash into the river, neighbors stay silent to avoid conflict, and later everyone blames local officials while refusing to join a clean-up. Applying <strong>GS 74</strong>, <strong>MH 12</strong>, and <strong>Fratelli Tutti</strong>, what is the root diagnosis and authentic CST application?",
+    options: [
+      "Diagnosis: Excessive personal interest, indifference, and evasion of shared responsibility; Application: Daily contribution by every sector (GS 74), holding polluters accountable, and collective clean-up guided by Pastoral Circle (See-Judge-Think/Pray-Act)",
+      "Diagnosis: Failure of technology alone; Application: Wait passively for government officials to buy expensive river filters without changing resident habits",
+      "Diagnosis: Over-involvement by citizens; Application: Ban neighborhood complaints so peace and quiet are maintained",
+      "Diagnosis: Natural disaster with no moral fault; Application: Relocate river-dependent fishing families so businesses can keep saving money"
+    ],
+    answer: 0,
+    hint: "GS 74 says each person must make a specific daily contribution; 'Silence Is a Choice' rejects blaming officials while refusing shared responsibility!",
+    explanation: "<strong>Application:</strong> The Polluted River exposes <em>Fratelli Tutti</em>'s obstacles (individualism, excessive personal interest, indifference to river-dependent families) and violates <strong>Gaudium et Spes 74</strong> (every individual/group must contribute daily to the common good) and <strong>Jeremiah 29:7</strong> ('in its welfare you will find your welfare')."
+  },
+  {
+    id: 206,
+    stage: 5,
+    lessonKey: "t2_commongood",
+    lesson: "🌍 EXAM APP • Lesson 7 (AI/Tech & Common Good)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A Grade 12 student secretly uses AI to finish the entire group research paper overnight, boasting <em>\"Why waste time with slower classmates when technology eliminates human weakness and gets us a fast A?\"</em> Which exact Lesson 7 teaching directly refutes this mindset?",
+    options: [
+      "MH 12 (accepting human limits/weakness without treating them as an error; warning against deceitful tech promising to erase weakness) + Philippians 2:4 (look to others' interests) + Group 1 Drama (use tech for fair collaboration & shared learning)",
+      "CCC 1909 (legitimate collective defence) + RN 51 (setting up a commonwealth)",
+      "Genesis 1:28 (dominion means efficiency overrides fairness) + Aristotelian competition",
+      "Dialogue of Theological Exchange + Johan Galtung's direct violence"
+    ],
+    answer: 0,
+    hint: "Connect Session 1's MH 12 warning about deceitful technology erasing weakness with Session 4's Group 1 ('Technology for Me or for the Common Good?')!",
+    explanation: "<strong>Exam Synthesis:</strong> This blends Session 1 (<strong>MH 12</strong> — true fulfillment is harmonious growth, not tech erasing human limits, + <strong>2 Cor 12:9</strong> 'all are given their own section of the wall') with Session 4's <strong>Group 1 Dramatization</strong> and <strong>Philippians 2:4</strong> — technology must serve fairness, academic honesty, and everyone's learning, not solo convenience."
+  },
+  {
+    id: 207,
+    stage: 5,
+    lessonKey: "t2_commongood",
+    lesson: "🌍 EXAM APP • Lesson 7 (Human Limits & Inclusion)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A city adopts an 'efficiency-first' smart-city housing plan that displaces elderly and low-income families to distant wastelands because they slow down commercial growth. Applying <strong>St. Thomas Aquinas</strong>, <strong>Pope Francis</strong>, and <strong>CCC 1906–1909</strong>, why does this policy FAIL the Common Good?",
+    options: [
+      "Progress must be measured by the dignity of EACH person and the good of ALL peoples (MH 12); the common good requires integral development (Pope Francis) and never excludes the poor/vulnerable (CCC 1906–1908)",
+      "Because Aristotle taught that the state exists solely to maximize private commercial profits for developers",
+      "Because St. Augustine taught that communities are united strictly by shared real-estate investments",
+      "Because the Common Good applies only to spiritual prayer and never to housing or urban development"
+    ],
+    answer: 0,
+    hint: "Remember Lesson 7's 5 Dignity Principles: the poor/vulnerable must NOT be excluded, and development must benefit the WHOLE community!",
+    explanation: "<strong>Application:</strong> Leaving entire populations behind violates <strong>CCC 1906</strong> (fulfillment for groups & individuals), <strong>Pope Francis</strong> (inalienable rights ordered to integral development), <strong>MH 12</strong> (rejecting wellbeing models that leave populations behind), and the 5 Dignity Principles ('development should benefit the whole community')."
+  },
+  {
+    id: 208,
+    stage: 5,
+    lessonKey: "t2_work",
+    lesson: "🌍 EXAM APP • Lesson 8 (2 References + Society)",
+    type: "mcq",
+    prompt: "<strong>2 THEOLOGICAL REFERENCES + APPLICATION:</strong> A garment factory pays below-survival wages, forces 14-hour shifts, and fires anyone who tries to organize a union — claiming <em>\"Workers are just cost inputs; profit comes first!\"</em> Which exact PAIR of <strong>Biblical + Encyclical/Magisterial</strong> references AND CST principle directly dismantles this claim?",
+    options: [
+      "Biblical: Genesis 1:26–28 & 2:15 / Mark 6:3 & Matt 13:55 (Jesus the carpenter) / 2 Thess 3:7–12 + Encyclical/CCC: Laborem Exercens (1981) ('Work exists for the human person'), CCC 2426–2428 (Primacy of Person over Profit) & CCC 2434 (Just Wages) + Vital Role of Unions",
+      "Biblical: Jeremiah 29:7 + Encyclical: Laudato Si' 66 (three intertwined relationships)",
+      "Biblical: Luke 2:14 + Encyclical: Gaudium et Spes 78 (initiative of justice)",
+      "Biblical: John 10:10 + Encyclical: Evangelii Nuntiandi 41 (witnesses over teachers)"
+    ],
+    answer: 0,
+    hint: "Match ALL Lesson 8 Work references: Genesis/Mark 6:3/2 Thess + Laborem Exercens + CCC 2426–2428 & CCC 2434!",
+    explanation: "<strong>2-Reference Exam Formula (Work):</strong> <strong>Biblical</strong> = <em>Gen 1:26–28 & 2:15</em> (co-creation), <em>Mk 6:3 & Mt 13:55</em> (Jesus the carpenter), <em>2 Thess 3:7–12</em>; <strong>Encyclical/CCC</strong> = <em>Laborem Exercens (1981)</em>, <em>CCC 2426–2428</em> (Primacy of Person over Profit & Subjective value), <em>GS 67</em> (Right to Work), and <em>CCC 2434</em> (Just Wages). Workers are NEVER expendable resources, and <strong>unions</strong> are vital!"
+  },
+  {
+    id: 209,
+    stage: 5,
+    lessonKey: "t2_work",
+    lesson: "🌍 EXAM APP • Lesson 8 (Objective vs. Subjective in Society)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A tech company replaces human customer-care staff with harsh algorithmic quotas that triple output while crushing employees' mental health, dignity, and family time. Using <strong>CCC 2427–2428</strong> and <strong>Lesson 8's 4 Dimensions of Work</strong>, what exact mistake has management made?",
+    options: [
+      "It idolizes the Objective dimension (output produced) while violating the Subjective dimension (worker's dignity, agency, and development) — collapsing work's Personal, Social, and Moral/Spiritual dimensions into pure profit",
+      "It prioritizes the Subjective dimension too much over the Objective dimension",
+      "It fulfills Gaudium et Spes 67 because high output proves society provided employment",
+      "It applies 2 Thessalonians 3:7–12 faithfully because Paul demanded unlimited overwork"
+    ],
+    answer: 0,
+    hint: "Output = Objective; Worker's dignity & flourishing = Subjective! Which one must always have primacy?",
+    explanation: "<strong>Application:</strong> Treating output as king inverts <em>Laborem Exercens</em> ('Work exists for the human person'): management elevated the <strong>Objective dimension</strong> (what is produced) over the <strong>Subjective dimension</strong> (the human person's dignity, agency, and holistic growth across Personal, Economic, Social, and Moral/Spiritual dimensions)."
+  },
+  {
+    id: 210,
+    stage: 5,
+    lessonKey: "t2_stewardship",
+    lesson: "🌍 EXAM APP • Lesson 9 (2 References + Society)",
+    type: "mcq",
+    prompt: "<strong>2 THEOLOGICAL REFERENCES + APPLICATION:</strong> A developer argues: <em>\"Genesis 1:28 gave humans dominion, so we can clear any forest or river we want to maximize profit — and future tech will clean up the mess!\"</em> Which exact <strong>Biblical + Encyclical</strong> counter-argument from Lesson 9 completely refutes BOTH halves of this claim?",
+    options: [
+      "Biblical: Genesis 2:15 clarifies dominion as 'till' (cultivate) and 'keep' (protect/preserve) + Matthew 25:14–30 (Parable of Talents = accountability) + Encyclical: Laudato Si' (Earth is a 'gift' not 'profit'; LS 66 relationship with earth; Critique of Technocratic Paradigm & Throwaway Culture)",
+      "Biblical: 2 Thessalonians 3:7–12 + Encyclical: Rerum Novarum 51 (public society)",
+      "Biblical: Philippians 2:4 + Encyclical: Evangelium Vitae (genealogy of the person)",
+      "Biblical: Mark 6:3 + Encyclical: Sollicitudo Rei Socialis 38 (Polish background)"
+    ],
+    answer: 0,
+    hint: "Pair OT Genesis 2:15 + NT Parable of Talents with Pope Francis's Laudato Si' critique of the Technocratic Paradigm!",
+    explanation: "<strong>2-Reference Exam Formula (Stewardship):</strong> <strong>Biblical</strong> = <em>Genesis 2:15</em> ('till' & 'keep' corrects abusive readings of <em>Gen 1:28</em>) + <em>Matthew 25:14–30</em> (Parable of the Talents = accountable stewardship); <strong>Encyclical</strong> = <em>Laudato Si' (2015)</em> — Earth is a <strong>'gift,'</strong> not a <strong>'profit,'</strong> grounded in <strong>LS 66</strong> (God, neighbor, earth) and critiquing the <strong>Technocratic Paradigm</strong>."
+  },
+  {
+    id: 211,
+    stage: 5,
+    lessonKey: "t2_stewardship",
+    lesson: "🌍 EXAM APP • Lesson 9 (Ecological Conversion)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> A school installs solar panels (technical fix), yet students and staff keep buying single-use plastics daily, throwing away edible food, and mocking climate-displaced Indigenous communities. Applying <strong>Laudato Si'</strong>, why is this response still incomplete?",
+    options: [
+      "Technical solutions alone are insufficient without Ecological Conversion (a change of heart breaking free from throwaway culture — moving from 'consumers' to active 'stewards') and recognizing the cry of the earth and the poor are one",
+      "Because solar panels violate the God-Centered Environmental Ecology dimension",
+      "Because Laudato Si' teaches that individuals have zero personal duty once institutional tech is installed",
+      "Because throwaway culture only applies to heavy open-pit mining, not everyday student consumption"
+    ],
+    answer: 0,
+    hint: "Theme 4 says technical fixes are NOT enough without a change of heart from consumers ➜ stewards!",
+    explanation: "<strong>Application:</strong> <em>Laudato Si'</em> insists that technology alone cannot heal creation (Critique of Technocratic Paradigm). Society needs <strong>Ecological Conversion</strong> — a genuine change of heart moving from <strong>'consumers'</strong> to active <strong>'stewards'</strong> who link daily habits to the poor (<em>No Human is an Island</em>)."
+  },
+  {
+    id: 212,
+    stage: 5,
+    lessonKey: "t2_mindanao",
+    lesson: "🌍 EXAM APP • Week 4 S2 (Mindanao Integral Ecology)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION (MINDANAO):</strong> In Surigao del Sur (Caraga), open-pit nickel mines turn coastal waters brown and silty, slashing fishers' catch and causing skin/respiratory disease — while upland Bukidnon Manobo forests shrink, drying springs and causing landslides. Which <strong>Laudato Si'</strong> principle AND <strong>Group 7 Parish</strong> action best apply here?",
+    options: [
+      "Principle: 'Cry of the earth and cry of the poor are one' + Integral Ecology (environmental, economic, political, cultural angles); Action: Move beyond short-term relief goods toward long-term structural advocacy standing with affected communities",
+      "Principle: Pure Profit Primacy; Action: Hand out one-time food packs without questioning destructive mining or illegal logging",
+      "Principle: Fatalistic Avoidance; Action: Tell coastal fishers and Manobo elders that ecological damage cannot be changed",
+      "Principle: Technocratic Paradigm; Action: Clear remaining Dinagat mangroves to build more commercial fishponds"
+    ],
+    answer: 0,
+    hint: "Connect Theme 2 (Cry of Earth & Poor are One) + Integral Ecology with Group 7's parish discernment!",
+    explanation: "<strong>Mindanao Exam Application:</strong> Caraga (Group 1) and Bukidnon Manobo (Group 2) prove that those who contribute least to ecological collapse suffer worst (<strong>Cry of the Earth & Cry of the Poor are One</strong>). Like <strong>Group 7 (Parish Response)</strong>, CST calls us beyond temporary relief goods toward <strong>Integral Ecology</strong> and structural solidarity."
+  },
+  {
+    id: 213,
+    stage: 5,
+    lessonKey: "t2_mindanao",
+    lesson: "🌍 EXAM APP • Week 4 S2 (Teduray-Lambangian & Dinagat)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION (MINDANAO):</strong> A mining firm tells <strong>Teduray-Lambangian</strong> youth (Group 4) to trade ancestral sacred sites for short-term mining wages, just as clearing coastal mangroves in <strong>Dinagat Islands</strong> (Group 3) traded natural storm protection for short-term mining/fishpond gains before Super Typhoon Odette. Which Integral Dimension of Ecological Responsibility specifically protects Indigenous peoples' equitable progress and limits material growth?",
+    options: [
+      "Option for the Poor (Cultural Ecology) — universal purpose of created things, equitable use, and authentic progress respecting human dignity and limits of material growth",
+      "Technocratic Growth Ecology — prioritizing cash jobs regardless of sacred cultural heritage",
+      "Individualist Ecology — letting outside corporations privatize ancestral domains without consent",
+      "Fatalistic Ecology — accepting storm surges and cultural loss as unavoidable fate"
+    ],
+    answer: 0,
+    hint: "Check the 4th Integral Dimension in Stewardship Slides 18–19 & Notes p. 15!",
+    explanation: "<strong>Application:</strong> <strong>Option for the Poor (Cultural Ecology)</strong> insists on the universal purpose of created goods, equitable use of earth's resources, and <strong>authentic development that respects human dignity, Indigenous heritage, and the limits of material growth</strong>."
+  },
+  {
+    id: 214,
+    stage: 5,
+    lessonKey: "t2_solidarity",
+    lesson: "🌍 EXAM APP • Lesson 10 (2 References + Society)",
+    type: "mcq",
+    prompt: "<strong>2 THEOLOGICAL REFERENCES + APPLICATION:</strong> A public school system receives huge budgets yet graduates students who cannot read because officials pocket funds through 'ghost projects,' while citizens shrug <em>\"It will always be corrupt\"</em> or defend it saying <em>\"Poor kids don't study anyway.\"</em> Diagnose EVERY social reality using <strong>Sollicitudo Rei Socialis (1987)</strong> & <strong>Fratelli Tutti</strong>!",
+    options: [
+      "A graced structure turned sinful via unintended/corrupt ill effects + Creators/Exploiters (ghost projects) + Fatalistic Avoidance ('always be corrupt') + Acceptance of Status Quo (blaming poor via stereotypes) — countered by SRS 38 (firm commitment/structural reform) & Fratelli Tutti 116/198/106–107",
+      "A permanently graced structure because schools are built with good intentions — countered solely by private emotional pity",
+      "Strictly a natural disaster unrelated to individual choices — countered by avoiding public assemblies",
+      "An example of healthy Subsidiarity — countered by eliminating public education completely"
+    ],
+    answer: 0,
+    hint: "Look how ALL 4 pieces from LC 9 appear in that single Philippine scenario: graced-turned-sinful school + Exploiters + Fatalistic Avoidance + Status Quo stereotypes!",
+    explanation: "<strong>Master Diagnosis (Lesson 10):</strong> LC 9 explicitly cites <em>schools that do not teach</em> as graced institutions turned sinful, <em>politicians with ghost projects</em> as Creators/Exploiters, <em>'it will always be like that'</em> as Fatalistic Avoidance, and justifying evil via stereotypes as Acceptance of Status Quo — answered by <strong>Sollicitudo Rei Socialis (1987, No. 38)</strong> (structural + personal solidarity) and <strong>Fratelli Tutti (116, 198, 106–107)</strong>."
+  },
+  {
+    id: 215,
+    stage: 5,
+    lessonKey: "t2_solidarity",
+    lesson: "🌍 EXAM APP • Lesson 10 (Charity vs. Structural Justice)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> Every Christmas, a youth group posts emotional videos giving bread to street families, yet refuses to support fair-wage policies, transparent local budgets, or peaceful advocacy for affordable housing — calling systemic reform 'too political.' Applying <strong>SRS 38</strong> and <strong>Lesson 10's 3 Dimensions of Solidarity</strong>, what is missing?",
+    options: [
+      "They reduce solidarity to 'vague compassion/shallow distress' instead of pairing charity WITH justice — neglecting Social Transformation (reforming existing institutions, strengthening graced ones, and developing new structures)",
+      "They should stop giving bread completely because charity contradicts Catholic Social Teaching",
+      "They already fulfilled SRS 38 completely because emotional videos prove vague compassion",
+      "They should use violence instead of dialogue to force immediate policy changes"
+    ],
+    answer: 0,
+    hint: "LC 9 insists: 'We must do JUSTICE as well as CHARITY — our faith response must be STRUCTURAL as well as personal!'",
+    explanation: "<strong>Application:</strong> St. John Paul II (<em>SRS 38</em>) rejects 'vague compassion or shallow distress.' Authentic solidarity pairs <strong>charity WITH justice</strong> across all 3 dimensions — Shared Responsibility, Collective Action, and <strong>Social Transformation</strong> (reforming existing, strengthening graced, and developing new institutions)."
+  },
+  {
+    id: 216,
+    stage: 5,
+    lessonKey: "t2_conflict",
+    lesson: "🌍 EXAM APP • Lesson 11A (Unpacking Mindanao Stories)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION (MINDANAO):</strong> During a Davao forum on Mindanao peace, one participant insists <em>\"Only titled legal deeds matter for land, and armed Muslim groups were purely political rebels,\"</em> while another counters <em>\"Historical ancestral occupancy matters, and Marcos-era events like the Jabidah Massacre proved systemic political oppression.\"</em> Applying LC 5, what is the FIRST constructive peacebuilding step?",
+    options: [
+      "Unpack and listen to BOTH competing Christian and Muslim narratives across Land, Politics, Armed Struggle, and Ideology without stereotyping either group, recognizing that injustice/exclusion itself is a form of violence",
+      "Declare one side's entire historical memory invalid and silence minority grievances to keep order",
+      "Label every devout Muslim observing Islamic fundamentals as a violent Marawi-style extremist",
+      "Claim Mindanao has achieved complete peace simply because open military battles have paused"
+    ],
+    answer: 0,
+    hint: "LC 5's section I is literally titled 'Unpacking Stories of Conflict as Pathways to Peacebuilding' (Inzon & Ulanghutan)!",
+    explanation: "<strong>Application:</strong> Unpacking the 4 themes (Land, Politics, Armed Struggle, Ideology) reveals how Christians and Muslims narrate different lived truths — and prevents conflating devout Muslims with 'religious-minded' selective extremists like the <strong>Maute</strong> group in Marawi."
+  },
+  {
+    id: 217,
+    stage: 5,
+    lessonKey: "t2_peace",
+    lesson: "🌍 EXAM APP • Lesson 11B (2 References + Society)",
+    type: "mcq",
+    prompt: "<strong>2 THEOLOGICAL REFERENCES + APPLICATION:</strong> A Mindanao town has had zero gunfights for 5 years, yet minority Indigenous and Muslim families endure extreme hunger, job discrimination, and unsafe housing. Which exact combination of <strong>Sociological + Biblical + Encyclical</strong> concepts proves this town is NOT yet truly at peace?",
+    options: [
+      "Sociological: Johan Galtung (absence of BOTH direct AND structural/indirect violence) + Biblical: Hebrew 'Shalom' ('completeness' / fullness of life, Luke 2:14) + Magisterial: Gaudium et Spes 78 ('initiative of justice' & 'fruit of love') & Pope Paul VI ('If you want peace, work for justice')",
+      "Sociological: Aristotle's balance of power + Biblical: Genesis 1:28 + Magisterial: Compendium No. 235",
+      "Sociological: Fatalistic Avoidance + Biblical: Matthew 25:14–30 + Magisterial: Laborem Exercens",
+      "Sociological: Technocratic Paradigm + Biblical: 2 Thessalonians 3:7–12 + Magisterial: Rerum Novarum 51"
+    ],
+    answer: 0,
+    hint: "Pair Johan Galtung (structural violence) + Hebrew Shalom / Luke 2:14 + Gaudium et Spes 78 & Pope Paul VI!",
+    explanation: "<strong>2-Reference Exam Formula (Peace):</strong> Even without gunfire, extreme poverty and discrimination constitute <strong>structural/indirect violence</strong> (<strong>Johan Galtung</strong>) and violate CST's Culture of Violence definition ('injustice itself is a form of violence'). Grounded in <strong>Biblical</strong> <em>Shalom</em> ('completeness') / <em>Luke 2:14</em> and <strong>Magisterial</strong> <em>Gaudium et Spes 78</em> & <strong>Pope Paul VI</strong> ('If you want peace, work for justice')."
+  },
+  {
+    id: 218,
+    stage: 5,
+    lessonKey: "t2_peace",
+    lesson: "🌍 EXAM APP • Lesson 11B (Jesus' Transforming Initiatives)",
+    type: "mcq",
+    prompt: "<strong>SOCIETY APPLICATION:</strong> After extremist violence sparks anti-Muslim hate speech online and calls for violent retaliation against innocent neighbors, Christian youth organize a joint public solidarity vigil protecting Muslim classmates and countering fake rumors with verified stories of friendship. Which element of <strong>Jesus' Approach to Peace (George, 1987)</strong> does this embody?",
+    options: [
+      "All 3 Elements in action — Rejection of violence (condemning terrorism/reprisal), Love & Reconciliation over Retaliation, and Transforming Initiatives (unexpected positive acts that 'neutralize' violence and injustice)",
+      "Acceptance of the Status Quo — staying silent so extremists remain unchallenged",
+      "Dialogue of Theological Exchange — debating which scripture is superior online",
+      "Balance of Power — matching hate speech with equal threats of retaliation"
+    ],
+    answer: 0,
+    hint: "Unexpected, surprising positive acts that 'neutralize' hatred and break the cycle of reprisal!",
+    explanation: "<strong>Application:</strong> Refusing revenge and taking unexpected, courageous positive steps to protect targeted neighbors is a classic <strong>Transforming Initiative</strong> (<em>George, 1987</em> — 'Blessed are the peacemakers'; turning the other cheek to <strong>'neutralize'</strong> violence so God's love takes root)."
+  },
+  {
+    id: 219,
+    stage: 5,
+    lessonKey: "t2_peace",
+    lesson: "🌍 EXAM APP • Lesson 11B (Applying 4 Ways of Dialogue)",
+    type: "match",
+    prompt: "<strong>EXAM APPLICATION MATCH (ZERO MISTAKES!):</strong> Match each real-life Mindanao youth scenario to the EXACT Way of Interreligious Dialogue it demonstrates!",
+    pairs: [
+      { left: "Christian & Muslim neighbors warmly greet each other daily in their subdivision without protesting each other's worship", right: "Dialogue of Everyday Life (simplest peaceful coexistence)" },
+      { left: "Catholic & Muslim SHS students team up to rebuild typhoon-damaged homes together, placing humanity before religion", right: "Dialogue of Action (concrete deed of shared humanity)" },
+      { left: "A Catholic student respectfully attends a Muslim friend's Eid meal, deeply appreciating its spiritual goodness with NO conversion", right: "Dialogue of Religious Experience (toughest; builds trust, no conversion)" },
+      { left: "Youth leaders from both faiths meet humbly to listen, appreciate differences (divergence) & find shared values (convergence) without claiming superiority", right: "Dialogue of Theological Exchange (mutual appreciation without superiority)" }
+    ],
+    hint: "Coexisting neighbors = Everyday Life; rebuilding homes together = Action; experiencing Eid goodness without conversion = Religious Experience; humble study of divergence/convergence = Theological Exchange!",
+    explanation: "<strong>Exam Gold:</strong> Expect scenario questions just like this! Know how to spot <strong>Everyday Life</strong> (coexistence), <strong>Action</strong> (humanity before religion), <strong>Religious Experience</strong> (experiencing goodness, NO conversion), and <strong>Theological Exchange</strong> (no superiority, divergence + convergence)."
+  },
+  {
+    id: 220,
+    stage: 5,
+    lessonKey: "t2_solidarity",
+    lesson: "🌍 EXAM APP • MASTER 2-REFERENCE CROSSFIRE",
+    type: "match",
+    prompt: "<strong>ULTIMATE EXAM TIP #2 CHECK (ZERO MISTAKES!):</strong> Match each Term 2 CST Topic to its EXACT <strong>Biblical + Encyclical/Magisterial</strong> theological reference pair!",
+    pairs: [
+      { left: "Lesson 7 • The Common Good", right: "Biblical: Phil 2:4, Jer 29:7, Isa 1:17, Mt 25:35–40 | Church: CCC 1906–1909, GS 74, RN 51, MH 11–12, Fratelli Tutti" },
+      { left: "Lesson 8 • Dignity of Work", right: "Biblical: Gen 1:26–28 & 2:15, Mk 6:3 & Mt 13:55, 2 Thess 3:7–12 | Church: Laborem Exercens, CCC 2426–2428 & 2434, GS 67" },
+      { left: "Lesson 9 • Stewardship of Creation", right: "Biblical: Gen 1:28 & 2:15 ('till & keep'), Mt 25:14–30 (Talents) | Church: Laudato Si' (June 18, 2015; LS 66)" },
+      { left: "Lesson 11 • Peace & Dialogue", right: "Biblical: Luke 2:14, Hebrew Shalom, Beatitudes ('peacemakers') | Church: Gaudium et Spes 78 & Pope Paul VI" }
+    ],
+    hint: "Common Good = Phil/Jer/CCC 1906; Work = Mk 6:3/2 Thess/Laborem Exercens; Stewardship = Gen 2:15/Talents/Laudato Si'; Peace = Luke 2:14/Shalom/GS 78!",
+    explanation: "<strong>EXAM BLUEPRINT LOCKED IN!!</strong> Memorizing this exact <strong>2-Reference (Biblical + Encyclical)</strong> pairing for every Term 2 topic guarantees you crush Tip #2 AND seamlessly cite them in Tip #4 Society Application essays/MCQs!"
+  }
+];
+
+/* ==========================================================================
+   COMPLETE TERM 2 STUDY GUIDE — 4-PILLAR LDP EXAM BLUEPRINT EDITION
+   ① Definition • ② 2 Theological References (Biblical + Encyclical)
+   ③ Underlying Principles • ④ Application to Society (MAIN EXAM FOCUS!)
+   STRICTLY TERM 2 ONLY (Lessons 6–11 + Term 2 Slides & Handouts)
    ========================================================================== */
 window.STUDY_NOTES = [
+  {
+    key: "exam_matrix",
+    title: "🎯 LDP 3 EXAM BLUEPRINT — 4-PILLAR MASTER CHEAT SHEET",
+    badge: "MUST-KNOW EXAM TIPS!",
+    color: "#ff2e93",
+    bullets: [
+      "<strong>THE 4 EXAM PILLARS:</strong> For EVERY Term 2 topic, lock in: <strong>① Definition</strong> ➜ <strong>② 2 Theological References (Biblical + Encyclical/Magisterial)</strong> ➜ <strong>③ Underlying Principles</strong> ➜ <strong>④ Application to Society (MAIN EXAM PART!)</strong>.",
+      "<strong>🏠 Lesson 6 (Family):</strong> <strong>①</strong> Domestic Church / first & vital cell of society; Participation (Right & Duty); Subsidiarity. <strong>②</strong> <em>Scriptural root:</em> 'genealogy of the person' from God; <em>Magisterium:</em> <strong>Evangelium Vitae</strong>, <strong>Gaudium et Spes</strong>, <strong>Evangelii Nuntiandi (EN 41)</strong>, <strong>Compendium 231 & 235</strong>. <strong>③</strong> 4 Family Notions, 4 Participation Blockers, Subsidiarity's 2 failure modes. <strong>④</strong> 5 Modern Challenges (OFWs, consumerism, biomedical tech) + civic participation (Family/School/Barangay/Nation).",
+      "<strong>🌍 Lesson 7 (Common Good):</strong> <strong>①</strong> <strong>CCC 1906</strong> ('sum total of social conditions...'). <strong>②</strong> <em>Biblical:</em> <strong>Phil 2:4</strong>, <strong>Jer 29:7</strong>, <strong>Isa 1:17</strong>, <strong>Mt 25:35–40</strong>, <strong>Jn 10:10</strong>, <strong>2 Cor 12:9</strong>; <em>Church:</em> <strong>CCC 1906–1909</strong>, <strong>GS 74</strong>, <strong>RN 51</strong>, <strong>MH 11–12</strong>, <strong>Fratelli Tutti §§115–117</strong>. <strong>③</strong> 3 Elements, 5 Thinkers, 5 Obstacles, accepting limits/weakness. <strong>④</strong> Silence Is a Choice, Polluted River, Corrupt Officials, 4 Dramatizations (AI/Tech, Vacant-Lot Garbage, Elderly Grandparent, No One Left Behind).",
+      "<strong>⚒️ Lesson 8 (Work):</strong> <strong>①</strong> Dignity of work rooted in the human person ('Work exists for the human person'). <strong>②</strong> <em>Biblical:</em> <strong>Gen 1:26–28 & 2:15</strong>, <strong>Mk 6:3 & Mt 13:55</strong> (Jesus the carpenter), <strong>2 Thess 3:7–12</strong>; <em>Church:</em> <strong>Laborem Exercens (1981)</strong>, <strong>CCC 2426–2428 & 2434</strong>, <strong>GS 67</strong>. <strong>③</strong> Objective vs. Subjective work, 4 Dimensions, 5 Major Labor Principles. <strong>④</strong> Fighting poverty wages, protecting worker unions, prioritizing human dignity over profit.",
+      "<strong>🌿 Lesson 9 (Stewardship & Mindanao):</strong> <strong>①</strong> Responsible care for entrusted creation; Earth = 'gift,' not 'profit.' <strong>②</strong> <em>Biblical:</em> <strong>Gen 1:28 & 2:15</strong> ('till & keep'), <strong>Mt 25:14–30</strong> (Parable of Talents); <em>Church:</em> <strong>Laudato Si' (June 18, 2015; LS 66)</strong>. <strong>③</strong> 3 Relationships (God, neighbor, earth — NOT self!), 5 Themes, 4 Integral Dimensions, Throwaway Culture/Technocratic Paradigm. <strong>④</strong> 7 Mindanao Cases (Caraga, Bukidnon Manobo, Dinagat Odette, Teduray-Lambangian, runoff, youth, parish) + Pastoral Circle.",
+      "<strong>🤝 Lesson 10 (Social Structures & Solidarity):</strong> <strong>①</strong> Social structure = interdependent societal units (organic body); Solidarity = firm, persevering commitment to common good because all are responsible for all. <strong>②</strong> <em>Scriptural root:</em> Gospel love demanding structural justice / one human family; <em>Church:</em> <strong>Sollicitudo Rei Socialis (1987, No. 38)</strong>, <strong>Fratelli Tutti (106–107, 116, 198)</strong>. <strong>③</strong> Sinful vs. Graced (well-intentioned turning sinful), 4 Contributions, Justice + Charity, 3 Dimensions & 2 Practices. <strong>④</strong> Exposing ghost projects, overcoming fatalistic avoidance & status-quo myths, reforming/building institutions, public demonstrations by the poor.",
+      "<strong>🕊️ Lesson 11 (Conflict, Peace & Dialogue):</strong> <strong>①</strong> Violence = any harm to life/dignity (injustice = violence); Peace = fullness of life / <strong>Shalom</strong> ('completeness') + <strong>Johan Galtung</strong> (absence of direct & structural violence). <strong>②</strong> <em>Biblical:</em> <strong>Luke 2:14</strong>, Hebrew <strong>Shalom</strong>, Beatitudes ('peacemakers'), love enemies/turn other cheek; <em>Church:</em> <strong>Gaudium et Spes 78</strong>, <strong>Pope Paul VI</strong> ('If you want peace, work for justice'). <strong>③</strong> 4 Mindanao Conflict Themes, Fundamentalism's Christian origin, Jesus' 3 Elements, Pluralism vs. 4 Ways of Dialogue. <strong>④</strong> Unpacking Christian/Muslim stories (Jabidah, Ilaga, MNLF/MILF, Maute/Marawi), confronting structural poverty, practicing all 4 Dialogue ways."
+    ]
+  },
   {
     key: "t2_family",
     title: "🏠 Lesson 6 — The Family, Participation & Subsidiarity",
     badge: "Term 2 • Wk 1 (pp. 10–11)",
     color: "#ec4899",
     bullets: [
-      "<strong>4 CST Notions of the Family:</strong> (1) <em>Cradle of Life and Love</em> — primary community, 'first and vital cell of society'; (2) <em>Born from the Communion of Persons</em> — bridge between individual identity & social participation; (3) <em>Temple for the Flame of Life</em> — serves St. John Paul II's <strong>Gospel of Life (Evangelium Vitae)</strong>, passing a <strong>'genealogy of the person'</strong> beginning & ending with God; (4) <em>Sacred and Social</em> — central institution shaping dignity and growth.",
-      "<strong>The Domestic Church:</strong> Where we learn to relate, sacrifice, love unconditionally, and build justice/civic life (<em>Gaudium et Spes</em>). As a <strong>Mission Team</strong>: <em>Pray, Serve, Love, and Witness Together</em>; transmits the Gospel (<em>Evangelii Nuntiandi</em>, Pope Paul VI).",
-      "<strong>5 Modern Challenges to the Family:</strong> (1) <em>Cultural</em> — Rise of Individualism; (2) <em>Religious</em> — Relegating Faith to the Background (private/ritualistic gap); (3) <em>Anthropological</em> — Commitment & Consumerism ('live-in' arrangements, declining marriage, child-free for material comfort); (4) <em>Conflicts & Social Tension</em> — Economic/Geographic Strain, forced migration, <strong>rise of OFWs</strong>; (5) <em>Technology</em> — Unnatural biomedical procedures reducing children to an 'act of technology' (<strong>Compendium No. 235</strong>); protect life from conception to natural death (<strong>Compendium No. 231</strong>).",
-      "<strong>Participation (Right & Duty):</strong> A <strong>Right</strong> (exclusion violates dignity) and a <strong>Duty</strong> (community survives only when members contribute). <strong>4 Arenas:</strong> <em>Family</em> (household decisions, caring for grandparents), <em>School</em> (orgs, speaking respectfully on policies), <em>Barangay & Parish</em> (SK, outreach, assemblies), <em>Nation</em> (informed voting, responsible social media, honest taxes, care of public goods).",
-      "<strong>4 Blockers of Participation:</strong> <strong>Poverty</strong> (survival leaves no time), <strong>Discrimination</strong>, <strong>Apathy</strong> ('Nothing will change'), and <strong>Exclusion</strong> (decisions made <em>for</em> people instead of <em>with</em> them).",
-      "<strong>Subsidiarity:</strong> Handle decisions at the <strong>lowest level capable</strong>; larger institutions help, never replace smaller ones. <strong>Fails in 2 ways:</strong> (1) higher authorities <em>take over</em> a smaller group, OR (2) they <em>abandon / refuse to help</em> it.",
-      "<strong>Evangelizing Culture Quote (EN 41):</strong> <em>\"Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses.\"</em>"
+      "<strong>① DEFINITION:</strong> The family is the <strong>Cradle of Life and Love</strong> ('first and vital cell of society'), the <strong>Domestic Church</strong> (where we learn to relate, sacrifice, love unconditionally & build justice/civic participation), and a <strong>Mission Team</strong> (<em>Pray, Serve, Love, and Witness Together</em>). <strong>Participation</strong> = both a <strong>Right</strong> (exclusion violates dignity) and a <strong>Duty</strong> (community survives only when members contribute). <strong>Subsidiarity</strong> = handle decisions at the lowest level capable; larger institutions assist, never replace smaller ones.",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical / Scriptural Root:</em> Through parents and children passes a sacred <strong>'genealogy of the person'</strong> beginning and ending with God, transmitting the Gospel in the home. <em>Encyclicals / Magisterium:</em> <strong>Evangelium Vitae</strong> (St. John Paul II — Gospel of Life), <strong>Gaudium et Spes</strong> (well-being of person & society tied to healthy family/marriage), <strong>Evangelii Nuntiandi (EN 41, Pope Paul VI)</strong> (<em>\"Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses\"</em>), and <strong>Compendium Nos. 231 & 235</strong>.",
+      "<strong>③ UNDERLYING PRINCIPLES:</strong> <strong>4 CST Family Notions</strong> (Cradle of Life & Love; Born from Communion of Persons; Temple for the Flame of Life; Sacred & Social). <strong>4 Participation Blockers:</strong> Poverty, Discrimination, Apathy ('Nothing will change'), Exclusion (decisions made <em>for</em> people instead of <em>with</em> them). <strong>Subsidiarity fails in 2 ways:</strong> higher authority <em>takes over</em> a smaller group OR <em>abandons/refuses to help</em> it. <strong>Special Concern for Poor & Vulnerable:</strong> decisions made without them fail them.",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> Address the <strong>5 Modern Challenges</strong> — (1) <em>Cultural</em> (Individualism), (2) <em>Religious</em> (Faith relegated to private/ritualistic background), (3) <em>Anthropological</em> ('live-in' arrangements, declining marriage, child-free consumerism), (4) <em>Conflicts & Social Tension</em> (economic injustice, forced migration, <strong>rise of OFWs</strong> straining parenting/marriage), (5) <em>Technology</em> (unnatural biomedical procedures turning children into an 'act of technology' [<strong>Compendium 235</strong>]; protect life conception to natural death [<strong>Compendium 231</strong>]). Practice participation across <strong>Family</strong> (caring for grandparents), <strong>School</strong> (orgs, respectful policy voice), <strong>Barangay/Parish</strong> (SK, outreach, assemblies), and <strong>Nation</strong> (informed voting, honest taxes, responsible social media, public goods)."
     ]
   },
   {
@@ -1420,14 +1783,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • Wk 2 (84-Slide Deck)",
     color: "#06b6d4",
     bullets: [
-      "<strong>Core Definition (CCC 1906):</strong> <em>\"The sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.\"</em> Covers <strong>4 dimensions</strong>: material, spiritual, cultural, and social.",
-      "<strong>5 Thinkers & Popes:</strong> <strong>Aristotle</strong> (virtuous/flourishing 'good life for all'); <strong>St. Augustine</strong> (rooted in justice, peace, love of God — united by shared love of the good, not merely shared interests); <strong>St. Thomas Aquinas</strong> (good of whole community > private interests); <strong>Pope Francis</strong> (respect for person with basic, inalienable rights ordered to integral development); <strong>Pope John Paul II</strong> (human dignity, protection of rights, solidarity).",
-      "<strong>3 Essential Elements (CCC):</strong> (1) <em>CCC 1907</em> — <strong>Respect for the person</strong> & fundamental inalienable rights; (2) <em>CCC 1908/1909</em> — <strong>Social well-being & development</strong> ('epitome of all social duties': food, clothing, health, work, education, information, right to family); (3) <em>CCC 1909</em> — <strong>Peace</strong> (stability/security of a just order ensured by morally acceptable means; basis of legitimate personal & collective defence).",
-      "<strong>Social Solidarity & Civil Society:</strong> <strong>GS 74</strong> — need wider community where each makes a specific daily contribution. <strong>RN 51</strong> (quoting Aquinas) — civil society is a 'public society' existing for the common good: <em>\"Men establish relations in common with one another in the setting up of a commonwealth.\"</em>",
-      "<strong>3 Pillars of Building for the Common Good:</strong> (1) <strong>MH 11</strong> — Firm relationship with God; life 'in all its fullness' (<em>Jn 10:10</em>) & Augustine's restless heart; (2) <strong>MH 12</strong> — Accept human limits/weakness <em>without considering them an error to be corrected</em>; beware deceitful tech promising to erase all weakness; harmonious growth measured by dignity of each & good of all; (3) <strong>Slide 24</strong> — Shared responsibility & courage; <em>\"power is made perfect in weakness\" (2 Cor 12:9)</em>; <em>\"All are given their own section of the wall\"</em> = <strong>logic of subsidiarity</strong>.",
-      "<strong>Biblical Underpinnings:</strong> <strong>Philippians 2:4</strong> (look to others' interests); <strong>Jeremiah 29:7</strong> (seek the welfare of the city in exile); <strong>Isaiah 1:17</strong> (learn to do good, seek justice, correct oppression); <strong>Matthew 25:35–40</strong> (Jesus identifies with the hungry, thirsty, poor, sick).",
-      "<strong>Fratelli Tutti & Practice:</strong> Overcome <strong>5 obstacles</strong>: Individualism, Social exclusion, Indifference toward the poor, Violence & discrimination, Excessive concern for personal interests. Outreach Plan Part 2: <em>Project Name & Objective</em>, <em>Action Plan</em> (timeline/resources/budget/roles), <em>Safety & Ethics Checklist</em>.",
-      "<strong>Session 4 Cases & Dramatizations (Fratelli Tutti §§115–117):</strong> <em>Silence Is a Choice</em> (staying quiet on misleading viral posts still carries moral responsibility); Pastoral Circle Scenarios (Polluted River & Corrupt Officials); 4 Dramatizations: <strong>G1</strong> Tech/AI for Me or Common Good; <strong>G2</strong> Garbage Nobody Owns; <strong>G3</strong> Caring for Elderly Grandparent; <strong>G4</strong> No One Left Behind (true fairness adapts roles beyond cash)."
+      "<strong>① DEFINITION:</strong> <strong>CCC 1906</strong> — <em>\"The sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.\"</em> Spans <strong>4 dimensions</strong>: material, spiritual, cultural, and social. <em>5 Thinkers:</em> <strong>Aristotle</strong> (virtuous 'good life for all'), <strong>St. Augustine</strong> (justice, peace, love of God; united by shared love of the good, not merely interests), <strong>St. Thomas Aquinas</strong> (good of whole community > private interests), <strong>Pope Francis</strong> (basic, inalienable rights ordered to integral development), <strong>Pope John Paul II</strong> (dignity, rights, solidarity).",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical:</em> <strong>Philippians 2:4</strong> (look also to others' interests), <strong>Jeremiah 29:7</strong> (seek the welfare of the city in exile), <strong>Isaiah 1:17</strong> (learn to do good, seek justice, correct oppression), <strong>Matthew 25:35–40</strong> (Jesus identifies with hungry, thirsty, poor, sick), <strong>John 10:10</strong> (life 'in all its fullness'), <strong>2 Corinthians 12:9</strong> ('power is made perfect in weakness'). <em>Encyclicals / Magisterium:</em> <strong>CCC 1906–1909</strong>, <strong>Gaudium et Spes 74</strong> (each makes daily contribution), <strong>Rerum Novarum 51</strong> (civil society as 'public society' setting up a commonwealth, quoting Aquinas), <strong>MH 11–12</strong>, and <strong>Fratelli Tutti (§§115–117)</strong>.",
+      "<strong>③ UNDERLYING PRINCIPLES:</strong> <strong>3 Essential Elements:</strong> (1) Respect for person & inalienable rights (<em>CCC 1907</em>), (2) Social well-being & development — 'epitome of all social duties': food, clothing, health, work, education, information, family (<em>CCC 1908/1909</em>), (3) Peace — stability/security of just order by morally acceptable means & basis of legitimate personal/collective defence (<em>CCC 1909</em>). <strong>3 Pillars of Building Common Good:</strong> Firm relationship with God (<em>MH 11</em>), Accepting human limits/weakness <em>without considering them an error</em> & rejecting deceitful tech erasing weakness (<em>MH 12</em>), Shared responsibility & courage ('own section of the wall' = <strong>logic of subsidiarity</strong>). <strong>5 Obstacles (Fratelli Tutti):</strong> Individualism, Social exclusion, Indifference toward poor, Violence & discrimination, Excessive personal interests.",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> <strong>Silence Is a Choice:</strong> staying silent on viral social media misinformation still carries moral responsibility. <strong>Session 4 Pastoral Circle Cases:</strong> <em>Polluted River</em> (factories dumping waste, residents littering & blaming officials) & <em>Corrupt Officials</em> (diverting health center/road funds to relatives). <strong>Outreach Plan Part 2:</strong> Project Name & Objective, Action Plan (timeline/resources/budget/roles), Safety & Ethics Checklist. <strong>4 Fratelli Tutti Dramatizations:</strong> G1 AI/Tech convenience vs. collaboration; G2 Vacant-Lot Garbage Nobody Owns; G3 Shared Care for Elderly Grandparent; G4 No One Left Behind (true fairness adapts roles beyond cash)."
     ]
   },
   {
@@ -1436,11 +1795,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • Wk 3 (p. 14)",
     color: "#f59e0b",
     bullets: [
-      "<strong>Core Principle:</strong> Dignity of work comes from the <strong>human person who performs it</strong>. <strong>Laborem Exercens (1981)</strong> by St. John Paul II: <em>\"Work exists for the human person.\"</em>",
-      "<strong>4 Dimensions of Labor & Work:</strong> (1) <em>Personal</em> — abilities, discipline, responsibility; (2) <em>Economic</em> — supporting self & family; (3) <em>Social</em> — cooperation & service; (4) <em>Moral & Spiritual</em> — stewardship, vocation, service.",
-      "<strong>Biblical Foundations:</strong> <strong>Genesis 1:26–28 & 2:15</strong> (participation in God's creation; cultivate & care for Eden); <strong>Mark 6:3 & Matthew 13:55</strong> (Jesus is a carpenter and carpenter's son); <strong>2 Thessalonians 3:7–12</strong> (St. Paul encourages proactive, responsible work supporting self and others).",
-      "<strong>CCC 2427–2428 — Objective vs. Subjective:</strong> <strong>Objective dimension</strong> = what is done and produced; <strong>Subjective dimension</strong> = the worker's dignity, agency, abilities, responsibility, and personal development.",
-      "<strong>5 Major Labor Principles:</strong> (1) <em>Primacy of Human Person over Profit</em> (<strong>CCC 2426–2428</strong>); (2) <em>Right to Work & Meaningful Employment</em> (<strong>Gaudium et Spes 67</strong>); (3) <em>Just Wages</em> consistent with human dignity (<strong>CCC 2434</strong>); (4) <em>Worker's Rights & Participation</em> — workers are not expendable; <strong>worker unions</strong> are vital to defend rights; (5) <em>Solidarity & Common Good</em>."
+      "<strong>① DEFINITION:</strong> Human work expresses creativity, responsibility, participation, and service; its dignity comes strictly from the <strong>human person who performs it</strong> — <em>\"Work exists for the human person.\"</em> <strong>Objective dimension</strong> = what is done and produced; <strong>Subjective dimension</strong> = the worker's dignity, agency, abilities, responsibility, and development.",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical:</em> <strong>Genesis 1:26–28 & 2:15</strong> (participation in God's creation; cultivate & care for Eden), <strong>Mark 6:3 & Matthew 13:55</strong> (Jesus is a carpenter and carpenter's son — proves work fits human dignity), <strong>2 Thessalonians 3:7–12</strong> (St. Paul urges proactive, responsible work supporting oneself and others). <em>Encyclicals / Magisterium:</em> <strong>Laborem Exercens (1981, St. John Paul II)</strong>, <strong>CCC 2426–2428</strong> (economic life serves people; objective/subjective work), <strong>Gaudium et Spes 67</strong> (right to work & society's duty for employment), <strong>CCC 2434</strong> (just wages).",
+      "<strong>③ UNDERLYING PRINCIPLES:</strong> <strong>4 Dimensions of Work:</strong> Personal (abilities/discipline), Economic (supporting self & family), Social (cooperation & service), Moral & Spiritual (stewardship & vocation). <strong>5 Major Labor Principles:</strong> (1) Primacy of Human Person over Profit (<em>CCC 2426–2428</em>), (2) Right to Work & Meaningful Employment (<em>GS 67</em>), (3) Just Wages consistent with dignity (<em>CCC 2434</em>), (4) Worker's Rights & Participation (workers are NOT expendable; <strong>worker unions</strong> are vital), (5) Solidarity & Common Good.",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> Rejecting exploitative wages, unsafe quotas, and union-busting that treat workers as disposable cost inputs; defending labor unions and fair employment access; ensuring corporate profit models honor the <strong>Subjective</strong> flourishing of workers and their families over mere <strong>Objective</strong> output."
     ]
   },
   {
@@ -1449,11 +1807,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • Wk 4 S1 (Slides + p. 15)",
     color: "#10b981",
     bullets: [
-      "<strong>Stewardship & Motivation Riddle:</strong> Responsible care for creation entrusted to us. The <strong>Chicken, Fox, and Grain</strong> riddle illustrates balancing resources, nature, and people using <strong>wisdom, patience, and careful planning</strong>. (QILT video: CAFOD <em>Laudato Si' Animation</em>.)",
-      "<strong>Biblical Foundations:</strong> <strong>OT:</strong> <em>Genesis 1:28</em> ('dominion') clarified by <em>Genesis 2:15</em> — to <strong>'till'</strong> (cultivate, work, develop) and <strong>'keep'</strong> (protect, preserve, care for). <strong>NT:</strong> <em>Matthew 25:14–30</em> (<strong>Parable of the Talents</strong>) — accountable for using God-given gifts wisely for the common good.",
-      "<strong>Laudato Si' (Pope Francis, June 18, 2015) — 3 Fundamental Relationships (LS 66):</strong> (1) With <strong>God</strong>, (2) with our <strong>neighbor</strong>, (3) with <strong>the earth itself</strong> (TRAP: NOT 'with the self'!). Earth must be seen as a <strong>'gift,'</strong> NOT a <strong>'profit.'</strong>",
-      "<strong>5 Central Themes of Laudato Si' ('Praise Be to You'):</strong> (1) <em>Everything is connected</em> (<strong>Web of Life</strong>, <strong>Global Domino Effect</strong>, <strong>No Human is an Island</strong>); (2) <em>Cry of the earth & cry of the poor are one</em> (poor & Indigenous suffer worst though contributing least); (3) <em>Integral Ecology</em> (environmental, economic, political, cultural); (4) <em>Ecological Conversion</em> (change of heart moving from <strong>'consumers'</strong> to active <strong>'stewards'</strong>); (5) <em>Critique of Technocratic Paradigm</em> (tech/growth without moral limits creates <strong>throwaway culture</strong>).",
-      "<strong>4 Integral Dimensions of Ecological Responsibility (Slides 18–19 / Notes p. 15):</strong> (1) <em>God-Centered (Environmental)</em> — sacramental view grounding accountability; (2) <em>Consistent Respect (Economic)</em> — respect for human life extending to all creation; (3) <em>Ethics of Solidarity (Social)</em> — global interdependence & just sharing; (4) <em>Option for the Poor (Cultural)</em> — universal purpose of created goods, equitable use & limits of material growth."
+      "<strong>① DEFINITION:</strong> <strong>Stewardship</strong> is responsible care for something entrusted to us — our accountability to care for and protect God's creation (environment, resources, all living beings) wisely and justly for the common good. Pope Francis: Earth must be seen as a <strong>'gift,'</strong> NOT a <strong>'profit.'</strong> (Mirrored by the <em>Chicken, Fox, and Grain</em> riddle: wisdom, patience, careful planning.)",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical:</em> <strong>OT:</strong> <strong>Genesis 1:28</strong> ('dominion') clarified by <strong>Genesis 2:15</strong> — to <strong>'till'</strong> (cultivate, work, develop) and <strong>'keep'</strong> (protect, preserve, care for). <strong>NT:</strong> <strong>Matthew 25:14–30</strong> (<strong>Parable of the Talents</strong> — accountability for using God-given gifts/resources wisely). <em>Encyclical:</em> <strong>Laudato Si'</strong> ('Praise Be to You', Pope Francis, <strong>June 18, 2015</strong>; <strong>LS 66</strong> 3 intertwined relationships).",
+      "<strong>③ UNDERLYING PRINCIPLES:</strong> <strong>3 Fundamental Relationships (LS 66):</strong> with <strong>God</strong>, with our <strong>neighbor</strong>, and with <strong>the earth itself</strong> (EXAM TRAP: NOT 'with the self'!). <strong>5 Central Themes:</strong> (1) <em>Everything is connected</em> (Web of Life, Global Domino Effect, No Human is an Island); (2) <em>Cry of earth & cry of poor are one</em>; (3) <em>Integral Ecology</em> (environmental, economic, political, cultural); (4) <em>Ecological Conversion</em> ('consumers' ➜ active 'stewards'); (5) <em>Critique of Technocratic Paradigm</em> & <strong>Throwaway Culture</strong>. <strong>4 Integral Dimensions:</strong> God-Centered (Environmental), Consistent Respect (Economic), Ethics of Solidarity (Social), Option for the Poor (Cultural).",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> Moving beyond tech-only fixes toward personal & communal lifestyle conversion (breaking throwaway culture), evaluating policies through all 4 Integral Dimensions, and defending the poor/Indigenous who suffer worst from climate collapse despite contributing least."
     ]
   },
   {
@@ -1462,13 +1819,10 @@ window.STUDY_NOTES = [
     badge: "7 Case Studies + Empathy Map",
     color: "#14b8a6",
     bullets: [
-      "<strong>Mindanao Visual Contrasts & Empathy Map:</strong> Rich biodiversity (<strong>Mossy Forest in Mt. Kitanglad</strong>, <strong>Enchanted River</strong>) contrasted with <strong>Illegal Logging</strong> & <strong>Lumad Displacement</strong>. <strong>Empathy Map 4 Quadrants:</strong> <em>Know, Think, Feel, Do</em>.",
-      "<strong>Pastoral Circle Applied to Mindanao:</strong> (1) <strong>Experience</strong> (What is happening?) ➜ (2) <strong>Social Analysis</strong> (Why is it happening?) ➜ (3) <strong>Theological Reflection</strong> (What does it mean in light of faith?) ➜ (4) <strong>Action</strong> (What should we do about it?).",
-      "<strong>Group 1 — Nickel Mining in Caraga (Surigao del Sur):</strong> Open-pit nickel mines turn clear water brown/silty; fishers burn more fuel for smaller catch; dust & water trigger skin/respiratory problems.",
-      "<strong>Group 2 — Deforestation in Bukidnon Highlands:</strong> Indigenous <strong>Manobo</strong> community's ancestral forest shrinks from commercial agriculture & logging; year-round springs dry up in hot months; frequent landslides during heavy rain.",
-      "<strong>Group 3 — Loss of Mangroves (Dinagat Islands):</strong> Clearing protective coastal mangroves for mining-related activities & fishponds worsened devastating storm surges and flooding during <strong>Super Typhoon Odette</strong>.",
-      "<strong>Group 4 — Ancestral Domain & Mining Conflict:</strong> <strong>Teduray-Lambangian</strong> community faces mining application on ancestral domain; promised jobs vs. loss of sacred sites, hunting grounds & traditional life; youth torn between income and ancestral duty.",
-      "<strong>Groups 5, 6 & 7:</strong> <strong>G5</strong> Lowland rice farmland flooded with muddy mining runoff (declining soil, abandoning generational farms); <strong>G6</strong> Mindanao SHS youth torn between modern online lifestyle vs. defending province's land; <strong>G7</strong> Local parish priest & youth ministry moving beyond short-term relief goods toward long-term structural action."
+      "<strong>① CONTEXT & METHOD:</strong> Mindanao's biodiversity (<strong>Mossy Forest in Mt. Kitanglad</strong>, <strong>Enchanted River</strong>) contrasts with <strong>Illegal Logging</strong> & <strong>Lumad Displacement</strong>. <strong>Empathy Map (4 Quadrants):</strong> <em>Know, Think, Feel, Do</em>. <strong>Pastoral Circle Applied:</strong> Experience (What is happening?) ➜ Social Analysis (Why?) ➜ Theological Reflection (Meaning in light of faith?) ➜ Action (What should we do?).",
+      "<strong>② 2 THEOLOGICAL REFERENCES APPLIED:</strong> <em>Biblical:</em> <strong>Genesis 2:15</strong> ('till and keep' violated by extraction) & <strong>Matthew 25:14–30</strong> (accountable stewardship). <em>Encyclical:</em> <strong>Laudato Si'</strong> — Theme 2 (<em>Cry of the earth & cry of the poor are one</em>), Theme 3 (<em>Integral Ecology</em>), and <em>Option for the Poor (Cultural Ecology)</em>.",
+      "<strong>③ UNDERLYING PATTERNS ACROSS CASES:</strong> Ecological destruction directly destroys livelihoods, health, flood protection, and Indigenous sacred culture — proving you cannot solve environmental crises without fixing economic, political, and cultural injustice.",
+      "<strong>④ APPLICATION TO SOCIETY (ALL 7 MINDANAO CASES):</strong> <strong>G1 Caraga (Surigao del Sur):</strong> open-pit nickel mining silting waters, hurting fishers & causing skin/respiratory illness; <strong>G2 Bukidnon Highlands:</strong> <strong>Manobo</strong> forest shrinking from logging/agribusiness, drying springs & landslides; <strong>G3 Dinagat Islands:</strong> cleared mangroves worsening <strong>Super Typhoon Odette</strong> storm surges; <strong>G4 Teduray-Lambangian:</strong> mining application threatening sacred ancestral domain vs. job promises; <strong>G5 Lowland Rice Farms:</strong> muddy mining runoff forcing farmers off land; <strong>G6 Mindanao Youth:</strong> modern online lifestyle vs. defending provincial land; <strong>G7 Parish Response:</strong> discerning structural action beyond short-term relief goods."
     ]
   },
   {
@@ -1477,12 +1831,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • LC 9 + p. 16",
     color: "#8b5cf6",
     bullets: [
-      "<strong>Social Structure & Organic Body Analogy:</strong> How units of society (groups, institutions, organizations) interrelate like hands, legs, and mouth in one body (families, schools, hospitals, police, markets).",
-      "<strong>Sinful vs. Graced Social Structures:</strong> <em>Sinful</em> dehumanizes, devalues life, escalates violence/poverty (child prostitution, syndicates, slavery, illegal drugs, corruption). <em>Graced</em> promotes life, dignity & care. <strong>Key Nuance:</strong> Well-intentioned institutions can <em>become sinful</em> when producing unintended ill effects (schools that don't teach, prisons that don't rehabilitate, unresponsive gov'ts, brutalizing immigration, polarizing economies).",
-      "<strong>Sollicitudo Rei Socialis (1987, St. John Paul II) — 'Structures of Sin':</strong> Tied tightly to human persons who introduce, consolidate, and sustain them. <strong>4 Contributions:</strong> (1) <em>Creators, Supporters, Exploiters</em> (e.g., politicians with ghost projects); (2) <em>Indifference</em> (silent, passive apathy); (3) <em>Fatalistic Avoidance</em> (believes it cannot change, feels powerless/resigned); (4) <em>Acceptance of the Status Quo</em> (defends/justifies evil via myths, stereotypes, or ideologies).",
-      "<strong>Structural & Personal Faith Response:</strong> Must do <strong>justice as well as charity</strong>: (1) <em>reform existing institutions</em>, (2) <em>strengthen graced institutions</em>, (3) <em>develop new institutions/structures</em>.",
-      "<strong>Solidarity Defined (SRS 38, Polish Background):</strong> Blunt assertion: <em>\"Solidarity is undoubtedly a Christian virtue.\"</em> NOT vague compassion or shallow distress, but <strong>\"a firm and persevering determination to commit oneself to the common good... because we are all really responsible for all.\"</strong> Concrete forms include personal/gov/economic decisions, <strong>public demonstrations by the poor</strong>, and <strong>sacrifice of all forms of imperialism</strong>. Quote: <em>\"We are all one family in the world.\"</em>",
-      "<strong>Fratelli Tutti Dimensions & Practices:</strong> <em>FT 116</em> (thinking/acting with responsibility for one another). <strong>3 Dimensions:</strong> <em>Shared Responsibility</em>, <em>Collective Action</em>, <em>Social Transformation</em>. <strong>2 Practices:</strong> <strong>Dialogue (FT 198)</strong> — approaching, speaking, listening, finding common ground; <strong>Social Friendship (FT 106–107)</strong> — recognizing dignity, overcoming exclusion, universal fraternity."
+      "<strong>① DEFINITION:</strong> <strong>Social Structure</strong> = way units of society (groups, institutions, organizations) relate like interdependent parts of an <strong>organic body</strong>. <strong>Solidarity (SRS 38)</strong> = NOT vague compassion or shallow distress, but <em>\"a firm and persevering determination to commit oneself to the common good, that is to say, to the good of all and of each individual because we are all really responsible for all.\"</em>",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical / Scriptural Root:</em> Structural response demanded by <strong>Gospel love</strong> & organic interdependence (<em>\"We are all one family in the world\"</em>; love and service to neighbors). <em>Encyclicals:</em> <strong>Sollicitudo Rei Socialis (1987, St. John Paul II)</strong> ('structures of sin' + <strong>No. 38</strong> 'Solidarity is undoubtedly a Christian virtue', reflecting his Polish background) & <strong>Fratelli Tutti (Pope Francis)</strong> (<strong>No. 116</strong> solidarity; <strong>No. 198</strong> Dialogue; <strong>Nos. 106–107</strong> Social Friendship).",
+      "<strong>③ UNDERLYING PRINCIPLES:</strong> <strong>Sinful vs. Graced Structures:</strong> Well-intentioned institutions <em>become sinful</em> via unintended ill effects (schools that don't teach, prisons that don't rehabilitate, unresponsive gov'ts, brutalizing immigration, polarizing economies). <strong>4 Ways Individuals Contribute:</strong> (1) <em>Creators/Supporters/Exploiters</em> (politicians with ghost projects), (2) <em>Indifference</em> (silent apathy), (3) <em>Fatalistic Avoidance</em> ('cannot be changed'), (4) <em>Acceptance of Status Quo</em> (justifying evil via myths/stereotypes/ideologies). <strong>3 Dimensions:</strong> Shared Responsibility, Collective Action, Social Transformation. <strong>2 Practices:</strong> Dialogue (<em>FT 198</em>) & Social Friendship (<em>FT 106–107</em>).",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> Faith must do <strong>justice as well as charity</strong> (structural + personal): (1) <strong>reform existing institutions</strong>, (2) <strong>strengthen graced institutions</strong>, (3) <strong>develop new structures</strong>. Concrete expressions in LC 9: personal, government & economic decisions, <strong>public demonstrations by the poor</strong>, and <strong>sacrifice of all forms of imperialism</strong>."
     ]
   },
   {
@@ -1491,12 +1843,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • LC 5A + p. 17",
     color: "#ef4444",
     bullets: [
-      "<strong>4 Themes of Mindanao Conflict (Christians vs. Muslims as Storytellers):</strong>",
-      "<strong>1. Land:</strong> Christians emphasize <strong>Legal ownership</strong> (documents, land given & developed by settlers) vs. Muslims emphasize <strong>Historical ownership</strong> (original inhabitants questioning government-backed titling).",
-      "<strong>2. Politics:</strong> Christians cite <strong>Politicization</strong> (Muslim leaders in key posts) vs. Muslims cite <strong>Political oppression</strong> by Christian-dominated gov't — e.g., <strong>Jabidah (Jabbidah) Massacre</strong> under <strong>President Marcos</strong> (Muslim military trainees killed by gov't forces).",
-      "<strong>3. Armed Struggle:</strong> Christians view Muslim groups as rebels & <strong>Ilaga</strong> as Christian defenders (Muslims saw Ilaga facilitating land grabbing) vs. Muslims view <strong>MNLF & MILF</strong> as Bangsamoro freedom fighters & Christian groups as aggressors (Christians saw MNLF/MILF as vested political interests).",
-      "<strong>4. Ideology — Fundamentalism:</strong> Term originated in the <strong>Christian world</strong> (<strong>Anglo-Saxon Protestant movement</strong> stressing Bible fundamentals). Extremist IS-linked Mindanao example: <strong>Maute</strong> group in <strong>Marawi City</strong>. Seek puritanical <strong>Sharia</strong> (banning music, alcohol, women's rights; bigoted/reactionary). Described as <strong>'religious-minded' without true 'religiosity'</strong> — cherry-picking scripture selectively.",
-      "<strong>Culture of Violence (CST Definition):</strong> <strong>Any human action that causes harm to the life and dignity of another person</strong> — including psychological, social, or spiritual harm. Therefore, <strong>injustice itself is a form of violence</strong>."
+      "<strong>① DEFINITION:</strong> <strong>Culture of Violence (CST):</strong> <em>Any human action that causes harm to the life and dignity of another person</em> — including psychological, social, or spiritual harm. Therefore, <strong>injustice itself is a form of violence</strong>. <strong>Fundamentalism:</strong> An <strong>Anglo-Saxon Christian term</strong> originally meaning 'a Protestant movement emphasizing Christian life on the fundamentals of the Bible'; modern violent extremists are <strong>'religious-minded' without true 'religiosity'</strong> (cherry-picking scripture selectively).",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical:</em> Any harm to human dignity violates God's call to <strong>Shalom</strong> ('completeness') and Jesus' breaking down the dividing wall of hostility. <em>Magisterium:</em> Catholic Social Teaching (Compendium & <strong>Gaudium et Spes</strong>) defines injustice itself as violence against human dignity.",
+      "<strong>③ UNDERLYING PRINCIPLES (4 MINDANAO CONFLICT THEMES — CHRISTIANS vs. MUSLIMS):</strong> (1) <strong>Land:</strong> Christian <em>Legal ownership</em> (documents) vs. Muslim <em>Historical ownership</em> (original inhabitants); (2) <strong>Politics:</strong> Christian <em>Politicization</em> (Muslim leaders in posts) vs. Muslim <em>Political oppression</em> (e.g., <strong>Jabidah/Jabbidah Massacre</strong> under <strong>Pres. Marcos</strong>); (3) <strong>Armed Struggle:</strong> Christian view (Muslim groups = rebels; <strong>Ilaga</strong> = defenders) vs. Muslim view (<strong>MNLF/MILF</strong> = Bangsamoro freedom fighters; Ilaga = land grabbing); (4) <strong>Ideology/Fundamentalism:</strong> IS-linked <strong>Maute</strong> group in <strong>Marawi City</strong> pushing puritanical Sharia (banning music, alcohol, women's rights; bigoted/reactionary).",
+      "<strong>④ APPLICATION TO SOCIETY (MAIN EXAM FOCUS):</strong> Refusing to collapse all devout Muslims into violent fundamentalists; unpacking competing historical narratives empathetically; confronting structural injustices (land, political marginalization, stereotyping) as real violence that fuels conflict."
     ]
   },
   {
@@ -1505,12 +1855,10 @@ window.STUDY_NOTES = [
     badge: "Term 2 • LC 5B + p. 18",
     color: "#6366f1",
     bullets: [
-      "<strong>Theology of Peace (Gaudium et Spes):</strong> More than absence of war — represents <strong>fullness of life</strong>, order of justice and charity. Hebrew <strong>'shalom'</strong> = <strong>'completeness'</strong> (fulfilled in Jesus breaking down hostility).",
-      "<strong>Sociological Definition (Johan Galtung):</strong> Absence of BOTH <strong>personal/direct violence</strong> AND <strong>structural/indirect violence</strong> (extreme poverty, starvation, discrimination, denial of rights). No war ≠ peace if deplorable poverty persists.",
-      "<strong>Way A — Peace: Fruit of Justice & Love:</strong> <strong>Pope Paul VI</strong>: <em>\"If you want peace, work for justice.\"</em> <strong>Gaudium et Spes 78</strong>: NOT mere absence of war, balance of power, or dictatorship — an <strong>'initiative of justice'</strong> AND the <strong>'fruit of love, which goes beyond what justice alone can provide.'</strong>",
-      "<strong>Way B — 3 Elements in Jesus' Approach to Peace (George, 1987; Luke 2:14):</strong> (1) <strong>Rejection of violence</strong> (condemning <strong>terrorism</strong> as one of the most brutal forms sowing hatred & reprisal); (2) <strong>Love and Reconciliation rather than Retaliation</strong> (do good to haters, bless cursers, pray for persecutors); (3) <strong>Use of Transforming Initiatives</strong> (turning the other cheek = unexpected positive actions to <strong>'neutralize'</strong> violence & injustice so God's love takes root).",
-      "<strong>Way C — Interreligious Dialogue:</strong> <em>Religious pluralism</em> = healthy respectful attitude toward other faiths; <em>Interreligious dialogue</em> = being ready to <strong>profess</strong> that openly.",
-      "<strong>4 Ways of Interreligious Dialogue:</strong> (1) <em>Dialogue of Everyday Life</em> — simplest, peaceful coexistence with neighbors; (2) <em>Dialogue of Action</em> — tougher, concrete deeds <strong>placing humanity before religion</strong>; (3) <em>Dialogue of Religious Experience</em> — <strong>toughest</strong>, experiencing goodness of another faith with <strong>NO conversion</strong>; (4) <em>Dialogue of Theological Exchange</em> — listening without claiming superiority, appreciating <strong>divergence</strong> & finding <strong>convergence</strong> (also noting <em>intra-religious</em> differences within a single religion)."
+      "<strong>① DEFINITION:</strong> <strong>Theology of Peace (Gaudium et Spes):</strong> More than absence of war — represents <strong>fullness of life</strong>, order of justice & charity; Hebrew <strong>'Shalom'</strong> = <strong>'completeness.'</strong> <strong>Sociological Peace (Johan Galtung):</strong> Absence of BOTH <strong>personal/direct violence</strong> AND <strong>structural/indirect violence</strong> (extreme poverty, starvation, minority discrimination, rights denial). No war ≠ peace if poverty persists.",
+      "<strong>② 2 THEOLOGICAL REFERENCES:</strong> <em>Biblical:</em> <strong>Luke 2:14</strong> (angels' song: <em>\"Glory to God in the highest and upon the earth peace\"</em>), Hebrew <strong>Shalom</strong> fulfilled in Jesus breaking down hostility, Beatitudes (<em>\"Blessed are the peacemakers\"</em>), Jesus' love of enemies & turning the other cheek (<em>George, 1987</em>). <em>Encyclicals / Magisterium:</em> <strong>Gaudium et Spes No. 78</strong> (not mere absence of war, balance of power, or dictatorship — an <strong>'initiative of justice'</strong> & <strong>'fruit of love, which goes beyond what justice alone can provide'</strong>) + <strong>Pope Paul VI</strong> (<em>\"If you want peace, work for justice\"</em>).",
+      "<strong>③ UNDERLYING PRINCIPLES (3 WAYS TO PEACE BUILDING):</strong> <strong>A. Fruit of Justice & Love</strong> (<em>GS 78</em>, Paul VI). <strong>B. Jesus' 3 Elements (George, 1987):</strong> (1) <em>Rejection of violence</em> (condemning <strong>terrorism</strong>), (2) <em>Love & Reconciliation over Retaliation</em>, (3) <em>Transforming Initiatives</em> (unexpected positive acts to <strong>'neutralize'</strong> violence & injustice). <strong>C. Interreligious Dialogue:</strong> <em>Religious Pluralism</em> (respectful attitude) vs. <em>Interreligious Dialogue</em> (ready to <strong>profess</strong> it openly).",
+      "<strong>④ APPLICATION TO SOCIETY (4 WAYS OF INTERRELIGIOUS DIALOGUE):</strong> (1) <strong>Everyday Life</strong> (simplest; peaceful daily coexistence with neighbors of another faith); (2) <strong>Action</strong> (tougher; concrete deeds <strong>placing humanity before religion</strong>); (3) <strong>Religious Experience</strong> (<strong>toughest</strong>; experiencing the goodness of another faith with <strong>NO conversion</strong>); (4) <strong>Theological Exchange</strong> (gathering to listen without claiming superiority, appreciating <strong>divergence</strong> & finding <strong>convergence</strong> — noting <em>intra-religious</em> differences too)."
     ]
   }
 ];

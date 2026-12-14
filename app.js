@@ -181,9 +181,10 @@
   /* ==================== RENDER VISIBLE ALL-LESSONS & FULL-TEXT PICKER CARDS ==================== */
   function getAllQuestionsForLesson(lessonKey) {
     const main = window.QUESTIONS.filter(q => q.lessonKey === lessonKey);
+    const appQs = (window.APPLICATION_QUESTIONS || []).filter(q => q.lessonKey === lessonKey);
     const nightmare = window.NIGHTMARE_QUESTIONS.filter(q => q.lessonKey === lessonKey);
     const seen = new Set();
-    return [...main, ...nightmare]
+    return [...main, ...appQs, ...nightmare]
       .filter(q => {
         if (seen.has(q.id)) return false;
         seen.add(q.id);
@@ -287,6 +288,8 @@
       document.body.setAttribute("data-stage", "start");
     } else if (stageId === "nightmare") {
       document.body.setAttribute("data-stage", "nightmare");
+    } else if (stageId === "application") {
+      document.body.setAttribute("data-stage", "application");
     } else {
       document.body.setAttribute("data-stage", `stage-${stageId}`);
     }
@@ -305,6 +308,8 @@
 
     if (customQueue) {
       state.queue = customQueue.slice();
+    } else if (mode === "application") {
+      state.queue = (window.APPLICATION_QUESTIONS || []).slice();
     } else if (mode === "nightmare") {
       state.queue = window.NIGHTMARE_QUESTIONS.slice();
     } else if (mode === "sprint") {
@@ -317,7 +322,7 @@
     state.score = 0;
     state.streak = 0;
     state.bestStreak = 0;
-    state.hintsLeft = mode === "full" ? 5 : 3;
+    state.hintsLeft = mode === "full" ? 5 : mode === "application" ? 4 : 3;
     state.isRedoing = false;
     state.repeatCountOnCurrent = 0;
     state.gradedIndices = new Set();
@@ -338,15 +343,18 @@
   function updateHUD(q) {
     const st = getStageObj(q.stage);
     const isNightmare = state.mode === "nightmare";
-    setStageTheme(isNightmare ? "nightmare" : q.stage);
+    const isApp = state.mode === "application";
+    setStageTheme(isNightmare ? "nightmare" : isApp ? "application" : q.stage);
 
-    $("hud-stage-emoji").textContent = isNightmare ? "💀" : st.emoji;
+    $("hud-stage-emoji").textContent = isNightmare ? "💀" : isApp ? "🌍" : st.emoji;
     $("hud-stage-code").textContent = isNightmare
       ? "NIGHTMARE • GENIUS"
-      : state.mode === "lesson"
-        ? `${state.modeTitle.split(":")[0]} • ${st.difficulty}`
-        : `${st.code} • ${st.difficulty}`;
-    $("hud-stage-name").textContent = isNightmare ? "Genius Gauntlet" : st.name;
+      : isApp
+        ? "EXAM MAIN PART • 4 PILLARS"
+        : state.mode === "lesson"
+          ? `${state.modeTitle.split(":")[0]} • ${st.difficulty}`
+          : `${st.code} • ${st.difficulty}`;
+    $("hud-stage-name").textContent = isNightmare ? "Genius Gauntlet" : isApp ? "Society Application" : st.name;
 
     $("hud-score").textContent = state.score;
     $("hud-streak").textContent = state.streak;
@@ -387,7 +395,7 @@
 
     updateHUD(q);
 
-    $("q-lesson-badge").textContent = state.mode === "nightmare" ? q.lesson : `📘 ${q.lesson}`;
+    $("q-lesson-badge").textContent = (state.mode === "nightmare" || state.mode === "application") ? q.lesson : `📘 ${q.lesson}`;
     const typeLabels = {
       mcq: "🎯 Multiple Choice",
       tf: "⚡ True or False",
@@ -819,7 +827,7 @@
         if (state.streak > state.bestStreak) state.bestStreak = state.streak;
 
         const mult = state.streak >= 5 ? 3 : state.streak >= 3 ? 2 : 1;
-        const baseXP = (state.mode === "nightmare" ? 220 : 120) + (q.stage - 1) * 40;
+        const baseXP = (state.mode === "nightmare" ? 220 : state.mode === "application" ? 200 : 120) + (q.stage - 1) * 40;
         const earned = baseXP * mult;
         state.score += earned;
 
@@ -976,7 +984,7 @@
   }
 
   function showResults() {
-    setStageTheme(state.mode === "nightmare" ? "nightmare" : 5);
+    setStageTheme(state.mode === "nightmare" ? "nightmare" : state.mode === "application" ? "application" : 5);
     sound.fanfare();
     fx.fireworks();
 
@@ -994,7 +1002,12 @@
       ? ` Plus you immediately repeated and mastered ${redeemed} tricky miss${redeemed > 1 ? "es" : ""}!! 🧠✨`
       : "";
 
-    if (state.mode === "nightmare" && acc >= 90) {
+    if (state.mode === "application" && acc >= 90) {
+      rank = "S++";
+      kicker = "🌍 SOCIETY APPLICATION EXAM QUEEN 👑🎯";
+      title = `EXAM-READY ROYALTY, ${name.toUpperCase()}!! 🏆`;
+      loveNote = `WHOA — ${acc}% ON THE 20-SCENARIO SOCIETY APPLICATION EXAM MODE?! You paired Definitions, Biblical + Encyclical references, Underlying Principles, AND Philippine/Mindanao societal applications flawlessly!${redeemSuffix} You are 100% READY to ace LDP 3!! 💖✨`;
+    } else if (state.mode === "nightmare" && acc >= 90) {
       rank = "S++";
       kicker = "💎 MYTHIC LDP 3 CST GODDESS 👑💀";
       title = `OKAY FINE ${name.toUpperCase()}, YOU'RE TOO SMART!! 😭🏆`;
@@ -1105,6 +1118,17 @@
     });
     wrap.appendChild(allChip);
 
+    const matrixChip = document.createElement("button");
+    matrixChip.type = "button";
+    matrixChip.className = "nf-chip" + (activeLessonFilter === "exam_matrix" ? " active" : "");
+    matrixChip.textContent = "🎯 4-Pillar Exam Tips";
+    matrixChip.addEventListener("click", () => {
+      activeLessonFilter = "exam_matrix";
+      renderNotesFilterChips();
+      renderNotes($("notes-search").value);
+    });
+    wrap.appendChild(matrixChip);
+
     window.LESSONS.forEach(l => {
       const chip = document.createElement("button");
       chip.type = "button";
@@ -1178,7 +1202,9 @@
   /* ==================== EVENT WIRING ==================== */
   $("btn-start-full").addEventListener("click", () => startQuiz("full"));
   $("btn-start-sprint").addEventListener("click", () => startQuiz("sprint"));
+  $("btn-start-application").addEventListener("click", () => startQuiz("application"));
   $("btn-start-nightmare").addEventListener("click", () => startQuiz("nightmare"));
+  $("btn-open-matrix-hero").addEventListener("click", () => openNotes("exam_matrix"));
   $("btn-redo").addEventListener("click", handleRedo);
   $("btn-next").addEventListener("click", handleNext);
   $("btn-hint").addEventListener("click", useSweetHint);
