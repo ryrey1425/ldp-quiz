@@ -1,89 +1,75 @@
 /* ==========================================================================
-   Creative Composition 2 — Term 2 ALL-HARD Progressive Quiz Data (v5)
-   10 Lessons & Full Focus Texts • 5 Brutal Escalating Stages • 50 Main Qs
-   + 25 Ultra-Sadistic Nightmare Genius Gauntlet Qs • Full Reference Notes
+   LEADERSHIP DEVELOPMENT PROGRAM 3 (LDP 3 — CATHOLIC SOCIAL TEACHINGS)
+   TERM 2 ONLY — PROGRESSIVE HARD QUIZ BANK & FULL STUDY GUIDE
+   Made with love by Muhammad Reynard Fawwaz Nuriansyah
+   Strict Term 2 Scope: Lessons 6–11 + Term 2 Slide Decks & Handouts ONLY
+   (Zero Term 1 Lessons 1–5)
    ========================================================================== */
 
 window.LESSONS = [
   {
-    key: "l12",
-    code: "Lesson 1–2",
-    title: "Fiction: Definition & Elements",
-    pages: "Notes P. 1–2",
-    emoji: "📖",
-    color: "#ff2e93"
+    key: "t2_family",
+    code: "Lesson 6 • Wk 1",
+    title: "The Family, Participation & Subsidiarity",
+    pages: "CST Notes pp. 10–11",
+    emoji: "🏠",
+    color: "#ec4899"
   },
   {
-    key: "l3",
-    code: "Lesson 3",
-    title: "Forms of Fiction (Story Lengths)",
-    pages: "Notes P. 3",
-    emoji: "📏",
-    color: "#ff7b00"
+    key: "t2_commongood",
+    code: "Lesson 7 • Wk 2",
+    title: "The Common Good (Theory & Practice)",
+    pages: "84-Slide Deck + Notes",
+    emoji: "🌍",
+    color: "#06b6d4"
   },
   {
-    key: "l35",
-    code: "Lesson 3.5",
-    title: "Types of Fiction",
-    pages: "Notes P. 4",
-    emoji: "🎭",
-    color: "#ca8a04"
+    key: "t2_work",
+    code: "Lesson 8 • Wk 3",
+    title: "Dignity of Work & Workers' Rights",
+    pages: "CST Notes p. 14",
+    emoji: "⚒️",
+    color: "#f59e0b"
   },
   {
-    key: "l45",
-    code: "Lesson 4–5",
-    title: "Flash Fiction & Irony",
-    pages: "Notes P. 5",
-    emoji: "⚡",
-    color: "#9333ea"
+    key: "t2_stewardship",
+    code: "Lesson 9 • Wk 4 S1",
+    title: "Stewardship of Creation & Laudato Si'",
+    pages: "Stewardship Deck + p. 15",
+    emoji: "🌿",
+    color: "#10b981"
   },
   {
-    key: "f_goodman",
-    code: "Full Text • L5",
-    title: "A Good Man Is Hard to Find",
-    pages: "Flannery O'Connor",
-    emoji: "🚗",
-    color: "#dc2626"
+    key: "t2_mindanao",
+    code: "Week 4 • S2 Cases",
+    title: "Cry of the Earth & Poor in Mindanao",
+    pages: "7 Mindanao Case Studies",
+    emoji: "⛰️",
+    color: "#14b8a6"
   },
   {
-    key: "l7",
-    code: "Topic 7",
-    title: "Biographical Narratives & Profiles",
-    pages: "Full Handout",
-    emoji: "✍️",
-    color: "#0284c7"
+    key: "t2_solidarity",
+    code: "Lesson 10 • LC 9",
+    title: "Social Structures & Solidarity",
+    pages: "LC 9 Handout + p. 16",
+    emoji: "🤝",
+    color: "#8b5cf6"
   },
   {
-    key: "f_chayko",
-    code: "Full Text • T7",
-    title: "Chay Ko (Full Essay)",
-    pages: "Michael Tan",
-    emoji: "🪷",
-    color: "#db2777"
+    key: "t2_conflict",
+    code: "Lesson 11 • LC 5A",
+    title: "Mindanao Conflict & Fundamentalism",
+    pages: "LC 5 Handout + p. 17",
+    emoji: "⚖️",
+    color: "#ef4444"
   },
   {
-    key: "l8",
-    code: "Lesson 8",
-    title: "Literary Reportage",
-    pages: "Notes P. 7",
-    emoji: "🗞️",
-    color: "#7c3aed"
-  },
-  {
-    key: "l10",
-    code: "Topic 10",
-    title: "Specialized CNF: Food Writing",
-    pages: "Full Handout",
-    emoji: "🍜",
-    color: "#059669"
-  },
-  {
-    key: "f_sinarapan",
-    code: "Full Text • T11",
-    title: "Chef Whites Sinarapan",
-    pages: "Assad Baunto",
-    emoji: "🐟",
-    color: "#0d9488"
+    key: "t2_peace",
+    code: "Lesson 11 • LC 5B",
+    title: "Peace Building & Interreligious Dialogue",
+    pages: "LC 5 Handout + p. 18",
+    emoji: "🕊️",
+    color: "#6366f1"
   }
 ];
 
@@ -91,1559 +77,1440 @@ window.STAGES = [
   {
     id: 1,
     code: "STAGE 1",
-    name: "Sharp Exposition",
-    subtitle: "NO FREEBIES — Starts HARD Right Away",
+    name: "Sharp Foundations",
     difficulty: "HARD",
     emoji: "🌶️",
-    theme: "stage-1",
-    cheer: "Oh, you said it was too easy?! Bet!! ZERO giveaway questions — even Stage 1 tests real distinctions and full-text details! 🌶️🔥",
-    clearTitle: "Stage 1 Survived!! 🌶️",
-    clearMsg: "Okay okay, you handled the HARD opener! Now the full texts and handouts really bare their teeth in Stage 2! ⚡"
+    subtitle: "No Warm-Ups — Real CST Distinctions",
+    clearTitle: "Stage 1 Crushed! 🌶️💖",
+    clearMsg: "Even Stage 1 wasn't playing around, and you STILL handled those core Term 2 CST principles like a pro!",
+    cheer: "Get ready — Stage 2 cranks up encyclicals, exact scripture citations, and classic philosophers! 🔥"
   },
   {
     id: 2,
     code: "STAGE 2",
-    name: "Rising Pressure",
-    subtitle: "Deep Text & Craft Traps",
+    name: "Encyclical Crossfire",
     difficulty: "VERY HARD",
     emoji: "🔥",
-    theme: "stage-2",
-    cheer: "Close-reading traps, exact handout mechanics, regional terminology, and plot-ordering tests — stay locked in! 🔥",
-    clearTitle: "Rising Pressure Crushed! 🔥",
-    clearMsg: "Seriously sharp!! Brace yourself — Stage 3 hits you with brutal ironies, symbols, and fine-print sniper traps! 💀"
+    subtitle: "Popes, Philosophers & Biblical Foundations",
+    clearTitle: "Stage 2 Conquered! 🔥✨",
+    clearMsg: "Aristotle, Augustine, Aquinas, Pope Francis, St. John Paul II, AND exact Bible verses?! You're locked IN, love!",
+    cheer: "Next up: Stage 3 dives deep into Mindanao case studies, conflict narratives, and structural traps! ⚡"
   },
   {
     id: 3,
     code: "STAGE 3",
-    name: "Plot Twist Gauntlet",
-    subtitle: "Irony, Symbols & Fine Print",
+    name: "Mindanao & Structures",
     difficulty: "BRUTAL",
     emoji: "⚡",
-    theme: "stage-3",
-    cheer: "Now we're deep inside O'Connor's symbols, Michael Tan's family history, Banaszynski's profiles, and Baunto's economics! ⚡💀",
-    clearTitle: "Brutal Gauntlet Cleared! ⚡",
-    clearMsg: "You actually READ the full texts!! Next up: Stage 4 INSANE — micro-details, exact citations, and multi-select minefields! 🌋"
+    subtitle: "7 Case Studies, Conflict Frames & Sinful Structures",
+    clearTitle: "Stage 3 Survived! ⚡👑",
+    clearMsg: "You dissected Caraga, Bukidnon, Dinagat, Teduray-Lambangian, Jabidah, and structures of sin without flinching!",
+    cheer: "Warning: Stage 4 unleashes zero-mistake Matching Boards, Multi-Select Boss Combos, and fine-print traps! 🌋"
   },
   {
     id: 4,
     code: "STAGE 4",
-    name: "Climax Overdrive",
-    subtitle: "Micro-Details & Exact Citations",
+    name: "Precision & Nuance",
     difficulty: "INSANE",
     emoji: "🌋",
-    theme: "stage-4",
-    cheer: "Economists, exact years, Minnan/Mëranaw terms, recipe steps, and sneaky multi-select combos — zero mercy! 🌋💥",
-    clearTitle: "INSANE Climax Conquered!! 🌋",
-    clearMsg: "UNREAL!! Only ONE arena stands between you and total Creative Comp immortality: the GOD-TIER FINAL BOSS! 👑🌈"
+    subtitle: "Zero-Mistake Matches, Combos & Subtle Traps",
+    clearTitle: "Stage 4 Dominated! 🌋💎",
+    clearMsg: "Seriously, how are you this sharp?! Those zero-mistake matches and subtle encyclical traps didn't stand a chance!",
+    cheer: "FINAL BOSS UNLOCKED — Stage 5 tests supreme Term 2 CST mastery across every single deck & handout! 👑"
   },
   {
     id: 5,
     code: "STAGE 5",
-    name: "God-Tier Final Boss",
-    subtitle: "ZERO-MERCY MASTER ARENA",
+    name: "LDP 3 Final Boss",
     difficulty: "GOD-TIER",
     emoji: "👑",
-    theme: "stage-5",
-    cheer: "FINAL BOSS ARENA! No-choice Type-It Recall, exact multi-step sequences, 4-way matches, and full-text synthesis! 👑💀",
-    clearTitle: "YOU BEAT GOD-TIER BOSS MODE!! 🏆👑",
-    clearMsg: "Officially untouchable on BOTH the notes AND every single full text & handout! Reynard is speechless!! 💖✨"
+    subtitle: "Ultimate Term 2 Catholic Social Teachings Mastery",
+    clearTitle: "GOD-TIER CST QUEEN!! 👑🌈",
+    clearMsg: "You literally beat all 5 escalating hard stages of Leadership Development Program 3 (Term 2)!",
+    cheer: "Ready to test the 25-Question Nightmare Genius Gauntlet next? 💀💖"
   }
 ];
 
 window.PRAISE_LINES = [
-  "OKAY GENIUS!! Even HARD mode can't touch you 💖🔥",
-  "BOOM! Full-text mastery right there ✨👑",
-  "Not a single trap worked on you!! 🧠⚡",
-  "Chef's kiss!! You ACTUALLY read the whole thing 💋✨",
-  "Reynard is literally flexing how smart you are 🌈💖",
-  "ZERO hesitation on a brutal question — ICONIC 👑",
-  "Main character scholar energy!! 🌟🔥",
-  "Clean sniper shot!! Keep that streak roaring 💥",
-  "Too smart for these traps!! 💯⚡",
-  "Certified Creative Comp Final Boss slayer!! 🏆"
+  "SLAY!! Big-brain CST Queen!! 👑💖",
+  "Too sharp!! Reynard is literally cheering for you! 🎉✨",
+  "UNSTOPPABLE!! That was exam-level precision! 🔥🧠",
+  "GENIUS!! Even the fine print couldn't trick you! 💎🌈",
+  "PERFECTION!! Leadership Development Program royalty! 👑⚡",
+  "BOOM!! Locked in and flawless, love!! 💕🚀",
+  "INSANE RECALL!! You actually know the whole thing!! 🌟🔥",
+  "ICONIC!! Keep that streak burning!! 💖🏆"
 ];
 
 window.COMFORT_LINES = [
-  "Oof, nasty trap! Hit 'Repeat This Question' right now to lock it in 🧠💖",
-  "That one was straight from the fine print! Read the note & repeat it to own it ✨",
-  "Gotcha!! Repeat it once right now and you'll NEVER miss it on the real exam 💪",
-  "Brutal detail! Check the explanation below and tap Repeat so it sticks forever 💕",
-  "Evil question, right?! Smash Repeat right now and turn that miss into mastery 🔥"
+  "Ooh, sneaky CST trap! Read the breakdown & tap Repeat! 🧠💕",
+  "So close, love! Hit Repeat right now so it sticks forever! 🔄✨",
+  "Tricky distinction — lock it in on Repeat and own it! 💪💖",
+  "Almost had it! Every miss now saves you on the real exam! 🌟",
+  "Don't sweat it, babe — tap Repeat (choices reshuffle!) & crush it! 🔥"
 ];
 
+/* ==========================================================================
+   MAIN 50 PROGRESSIVELY HARD QUESTIONS (10 PER STAGE • STAGES 1 ➜ 5)
+   Sprint Mode = 15 Qs (3 per stage marked `sprint: true`)
+   ========================================================================== */
 window.QUESTIONS = [
-  /* ========================================================================
-     STAGE 1: SHARP EXPOSITION — HARD (10 Qs • NO EASY GIVEAWAYS!)
-     ======================================================================== */
+  /* ==================== STAGE 1: HARD (1–10) ==================== */
   {
     id: 1,
     stage: 1,
-    lessonKey: "f_chayko",
     sprint: true,
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • The Family & Subsidiarity",
     type: "mcq",
-    lesson: "Full Text • Chay Ko (Michael Tan)",
-    prompt: "Michael Tan grew up boasting that his Ahma was a Buddhist nun, only to realize in his early 20s she was actually a <strong><em>chay ko</em></strong>. What does <em>chay ko</em> literally mean, and what was her true religious status?",
+    prompt: "Under the CST principle of <strong>Subsidiarity</strong>, higher institutions fail the community in TWO opposite ways. Which pair accurately states BOTH ways Subsidiarity fails?",
     options: [
-      "Literally \"vegetarian woman\" — a very devout lay Buddhist, not an ordained nun, yet she ran Po Lian Temple alone with no monks or superiors",
-      "Literally \"temple mother\" — an ordained Mahayana abbess trained in southern Fujian before moving to Davao",
-      "Literally \"lotus keeper\" — a Taoist priestess who performed feng shui rituals alongside Buddhist sutras",
-      "Literally \"mercy sister\" — a lay Catholic-Buddhist convert officially licensed by Manila's Che Wan Temple"
+      "When higher authorities take over what smaller groups can handle, OR when they abandon/refuse to help a smaller group that truly needs support",
+      "When families delegate education to schools, OR when citizens pay taxes to the national government",
+      "When local barangays pass ordinances independently, OR when parishes hold outreach programs without national funding",
+      "When higher authorities enforce written laws strictly, OR when citizens disagree respectfully with school policies"
     ],
     answer: 0,
-    hint: "It literally refers to her strict diet — and stresses that she was a LAY Buddhist running the temple completely alone!",
-    explanation: "In <em>Chay Ko</em>, <strong>chay ko</strong> literally means <strong>\"a vegetarian woman\"</strong> — referring to very devout, <strong>lay</strong> Buddhists (not ordained nuns). Remarkably, Ahma ran <strong>Po Lian (Treasured Lotus) Temple</strong> alone with no monks or superiors."
+    hint: "Subsidiarity balances non-interference with genuine help: neither crushing a smaller group nor leaving it stranded.",
+    explanation: "<strong>Subsidiarity</strong> holds that decisions should be made at the lowest level capable of handling them, while larger institutions assist rather than replace smaller ones. It fails in <strong>two ways</strong>: (1) when higher authorities <strong>take over</strong> a smaller institution, OR (2) when they <strong>abandon / refuse to help</strong> it when help is genuinely needed."
   },
   {
     id: 2,
     stage: 1,
-    lessonKey: "f_goodman",
-    sprint: true,
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • The Family",
     type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find",
-    prompt: "In Flannery O'Connor's <em>A Good Man Is Hard to Find</em>, what is the <strong>exact, brutally ironic reason</strong> the grandmother dresses so meticulously in a navy straw sailor hat with white violets, white organdy lace cuffs, and a purple cloth violet sachet?",
+    prompt: "In CST's four notions of the family, which notion describes the family as passing on a <strong>'genealogy of the person'</strong> that begins and ends with God, ordered to serve St. John Paul II's <em>Gospel of Life (Evangelium Vitae)</em>?",
     options: [
-      "So that in case of an accident, anyone seeing her dead on the highway would know at once that she was a lady",
-      "To impress her old suitor Mr. Edgar Atkins Teagarden in case they passed through Jasper, Georgia",
-      "Because Bailey insisted she look respectable when arriving at Red Sammy Butts' dance hall",
-      "To disguise the basket hiding Pitty Sing the cat beneath her navy dress"
+      "Temple for the Flame of Life",
+      "The Cradle of Life and Love",
+      "Born from the Communion of Persons",
+      "Sacred and Social"
     ],
     answer: 0,
-    hint: "Her obsession with looking like a 'lady' anticipates a dark fate right on the road!",
-    explanation: "O'Connor writes with razor-sharp foreshadowing and situational irony: <strong>\"In case of an accident, anyone seeing her dead on the highway would know at once that she was a lady.\"</strong> Yet her superficial vanity ends up in a dusty ditch in a puddle of blood."
+    hint: "Think of the sacred image connecting 'Life' and 'Temple' — preserving the flame of human life.",
+    explanation: "<strong>Temple for the Flame of Life</strong> explains that the family is ordered to serve the <em>Gospel of Life</em> (<em>Evangelium Vitae</em>, St. John Paul II), and through parents and children passes a <strong>'genealogy of the person'</strong> that begins and ends with God. (By contrast, <em>The Cradle of Life and Love</em> calls the family 'the first and vital cell of society.')"
   },
   {
     id: 3,
     stage: 1,
-    lessonKey: "f_sinarapan",
     sprint: true,
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • The Common Good",
     type: "mcq",
-    lesson: "Full Text • Chef Whites Sinarapan",
-    prompt: "In Assad Baunto's <em>Chef Whites Sinarapan</em>, what comical domestic blunder opens the essay — and what <strong>pop-culture simile</strong> does he use to describe the pain?",
+    prompt: "According to <strong>CCC 1906</strong>, what is the exact Catholic Church definition of the <strong>Common Good</strong>?",
     options: [
-      "Frying his favorite galunggong (round scad / GG fish) shirtless in the heat; hot oil drops felt like \"a thousand stabs of basilisk fang in Harry Potter lore\"",
-      "Boiling a jar to sterilize pusän barefoot; steam felt like \"Smaug's dragon breath from The Hobbit\"",
-      "Slicing julienned ginger without an apron; the sting felt like \"a swarm of Ursula's sea eels\"",
-      "Grilling bakas (smoked fish) indoors; the smoke felt like \"a thousand daggers from Macbeth\""
+      "\"The sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.\"",
+      "\"The maximum economic output of a nation distributed by majority vote so that private competition drives innovation.\"",
+      "\"The absence of armed rebellion within a state achieved by subordinating individual rights to political order.\"",
+      "\"A feeling of compassion toward the poor that motivates voluntary charity without altering social institutions.\""
     ],
     answer: 0,
-    hint: "Think shirtless + frying a classic Filipino fish (GG) + a venomous monster from Harry Potter!",
-    explanation: "Baunto admits he was \"unbelievably stupid\" for frying his favorite <strong>GG fish / galunggong (round scad)</strong> shirtless in sweltering heat, comparing each splattering oil drop to <strong>\"a thousand stabs of basilisk fang in Harry Potter lore.\"</strong>"
+    hint: "Look for the classic phrase 'sum total of social conditions' allowing both groups and individuals to reach fulfillment.",
+    explanation: "<strong>CCC 1906</strong> defines the common good as <em>\"the sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.\"</em> It encompasses material, spiritual, cultural, and social dimensions."
   },
   {
     id: 4,
     stage: 1,
-    lessonKey: "l7",
-    sprint: false,
+    lessonKey: "t2_work",
+    lesson: "Lesson 8 • Dignity of Work",
     type: "mcq",
-    lesson: "Topic 7 • Biographical Narratives (Full Handout)",
-    prompt: "According to the Topic 7 handout, how does a <strong>Profile</strong> fundamentally differ from both a biography and an autobiography, and what is its primary focal lens?",
+    prompt: "In <em>CCC 2427–2428</em> and St. John Paul II's <em>Laborem Exercens</em>, how do the <strong>objective</strong> and <strong>subjective</strong> dimensions of work differ?",
     options: [
-      "It is neither a biography nor an autobiography because it focuses specifically on the achievements and a single defining aspect of a person's life rather than womb-to-tomb chronology",
-      "It must always be written about a deceased public figure using only diaries, journals, and correspondence",
-      "It always covers controversies purely to entertain readers, like a popular biography of Kris Aquino",
-      "It can only be written from personal memory by a writer who already knows the subject intimately"
+      "Objective = what is done and produced; Subjective = the worker's dignity, agency, abilities, responsibility, and personal development",
+      "Objective = manual physical labor; Subjective = intellectual or creative office work",
+      "Objective = wages paid by an employer; Subjective = taxes and union dues paid by workers",
+      "Objective = work performed for profit; Subjective = unpaid volunteer work for the parish"
     ],
     answer: 0,
-    hint: "Check 'A Profile in Depth': it focuses on a single aspect / achievements rather than a whole life history!",
-    explanation: "The Topic 7 handout states a profile <strong>\"is neither a biography or an autobiography since it is focused on the achievements of the person's life\"</strong> and concentrates on a single aspect/circumstances that made the subject remarkable — most often about a stranger through research, observation, and interviews."
+    hint: "Object = the thing/output made; Subject = the human person doing the work!",
+    explanation: "The <strong>objective dimension</strong> of work refers to <strong>what is done and produced</strong> (the external product/output), whereas the <strong>subjective dimension</strong> refers to the <strong>person's dignity, agency, abilities, responsibility, and development</strong>. Because 'work exists for the human person,' the subjective dimension gives work its true moral value."
   },
   {
     id: 5,
     stage: 1,
-    lessonKey: "l10",
-    sprint: false,
-    type: "mcq",
-    lesson: "Topic 10 • Specialized CNF: Food Writing",
-    prompt: "In Topic 10, which statement about <strong>Cookbooks</strong> is an easy trap to miss if you only skim the notes?",
-    options: [
-      "Beyond recipes, ingredient lists, and step-by-step instructions, cookbooks may also include personal anecdotes, culinary tips, food histories, and cultural insights",
-      "Cookbooks strictly exclude personal stories or cultural commentary so they stay purely technical",
-      "Cookbooks are defined primarily by restaurant critiques covering ambiance, service, and presentation",
-      "Cookbooks belong exclusively to online platforms combining photography and video logs"
-    ],
-    answer: 0,
-    hint: "Read the second sentence of Cookbooks in the Topic 10 handout — they aren't JUST dry instruction lists!",
-    explanation: "Topic 10 explicitly adds that <strong>Cookbooks</strong> \"may also include <strong>personal anecdotes, culinary tips, food histories, and cultural insights</strong> related to the recipes\" — connecting food to broader human experiences."
+    sprint: true,
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • Stewardship & Laudato Si'",
+    type: "tf",
+    prompt: "TRUE or FALSE (Official Class Drill!): According to <strong>Laudato Si' no. 66</strong>, human life is grounded in three fundamental and closely intertwined relationships: <strong>with God, with our neighbor, and with the SELF</strong>.",
+    answer: false,
+    hint: "Check the THIRD relationship carefully — this is a famous trap straight from Slide 22 of the Stewardship deck!",
+    explanation: "<strong>FALSE!</strong> In <em>Laudato Si' 66</em>, the three fundamental and closely intertwined relationships are: (1) with <strong>God</strong>, (2) with our <strong>neighbor</strong>, and (3) with <strong>the earth itself</strong> — NOT 'with the self'! (Slide 22 True/False Drill #1 specifically tested this trap.)"
   },
   {
     id: 6,
     stage: 1,
-    lessonKey: "l3",
-    sprint: false,
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • Stewardship & Laudato Si'",
     type: "mcq",
-    lesson: "Lesson 3 • Forms of Fiction (Word-Count Trap)",
-    prompt: "<strong>WORD-COUNT TRAP!</strong> Based strictly on your Lesson 3 notes, which of the four main forms of fiction is explicitly labeled the <strong>\"Most debated of the terms\"</strong> — and why?",
+    prompt: "In the Old Testament foundation for Stewardship, <strong>Genesis 1:28</strong> grants humans 'dominion,' but <strong>Genesis 2:15</strong> clarifies its true meaning with TWO specific verbs. What are those verbs and their meanings?",
     options: [
-      "Flash Fiction — because sources debate its cap across 500, 750, 1,000, or 1,500 words (summary range: 100–1,500 words)",
-      "Novella — because its 7,000–50,000 range completely swallows the Novelette range",
-      "Short Story — because it overlaps both Flash Fiction at 1,000 words and Novella at 7,000 words",
-      "Novel — because genre heavily shifts its length anywhere from 40,000 to 120,000 words"
+      "\"Till\" (cultivate, work, develop) and \"Keep\" (protect, preserve, care for)",
+      "\"Subdue\" (conquer by force) and \"Consume\" (extract resources for unlimited profit)",
+      "\"Rule\" (command nature) and \"Divide\" (privatize land among owners)",
+      "\"Build\" (industrialize cities) and \"Harvest\" (maximize yield regardless of limits)"
     ],
     answer: 0,
-    hint: "It's the shortest of the main four terms and has four competing upper word-count limits!",
-    explanation: "Lesson 3 labels <strong>Flash Fiction</strong> the <strong>\"Shortest of the main four terms. Most debated of the terms,\"</strong> citing disputed ceilings of 500, 750, 1,000, and 1,500 words (summary: <strong>100 – 1,500 words</strong>)."
+    hint: "God placed humanity in the Garden of Eden to work it AND guard/preserve it.",
+    explanation: "<strong>Genesis 2:15</strong> clarifies that 'dominion' (<em>Gen 1:28</em>) is NOT abusive exploitation: God placed humans in Eden to <strong>'till'</strong> (cultivate, work, develop) and <strong>'keep'</strong> (protect, preserve, care for). Pope Francis adds that the Earth must be seen as a <strong>'gift,'</strong> not as a <strong>'profit.'</strong>"
   },
   {
     id: 7,
     stage: 1,
-    lessonKey: "l35",
-    sprint: false,
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Social Structures & Solidarity",
     type: "mcq",
-    lesson: "Lesson 3.5 • Types of Fiction",
-    prompt: "Which pairing of Lesson 3.5 definitions is <strong>100% EXACT</strong> without swapping or distorting a single key phrase?",
+    prompt: "Which statement accurately captures a crucial nuance about <strong>Graced Social Structures</strong> vs. <strong>Sinful Social Structures</strong> in Learning Content 9?",
     options: [
-      "Literary Fiction = world we know, modern \"slice-of-life\" & relatable characters; Speculative Fiction = elements NOT of the world we know; Crime Fiction = criminal acts & especially the investigation",
-      "Literary Fiction = poetic truths of historical figures; Speculative Fiction = scaring readers with unsettling elements; Crime Fiction = tough-as-nails heroes in exotic locales",
-      "Literary Fiction = elements not of the world we know; Action/Adventure = slice-of-life storytelling; Romance = investigation of emotional crimes",
-      "Speculative Fiction = modern down-to-earth characters; Horror = explosive climax in exotic locales; Crime Fiction = emotionally satisfying ending"
+      "Well-intentioned institutions can become sinful when they produce unintended ill effects or fail their purpose (e.g., schools that don't teach or prisons that don't rehabilitate)",
+      "Once an institution is founded with Christian or civic ideals, it permanently remains a graced structure regardless of its outcomes",
+      "Sinful social structures exist completely independently of individuals, so no person bears responsibility for sustaining them",
+      "Only illegal groups like criminal syndicates qualify as sinful structures; legal economic systems can never become sinful"
     ],
     answer: 0,
-    hint: "Watch carefully for 'especially on the investigation' (Crime) and 'world we know' vs 'NOT of the world we know'!",
-    explanation: "Lesson 3.5 defines <strong>Literary Fiction</strong> (world we know, slice-of-life, relatable characters), <strong>Speculative Fiction</strong> (elements NOT of the world we know), and <strong>Crime Fiction</strong> (centres on criminal acts and <strong>especially on the investigation</strong>)."
+    hint: "Think of the examples in the handout: schools that don't teach, prisons that don't rehabilitate, unresponsive governments.",
+    explanation: "Even <strong>well-intentioned institutions can become sinful social structures</strong> when they become destructive or produce unintended ill effects — such as schools that fail to teach, prisons that fail to rehabilitate, unresponsive governments, brutalizing immigration systems, or economic systems that enrich a few while impoverishing billions."
   },
   {
     id: 8,
     stage: 1,
-    lessonKey: "l12",
-    sprint: false,
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Social Structures & Solidarity",
     type: "mcq",
-    lesson: "Lesson 1–2 • Point of View & Bystander Trap",
-    prompt: "Compare <strong>Second Person POV</strong>, <strong>Third Person Limited</strong>, and <strong>Third Person Omniscient</strong>. Which analysis is completely accurate?",
+    prompt: "In <strong>Sollicitudo Rei Socialis no. 38 (1987)</strong>, St. John Paul II insists solidarity is NOT 'a feeling of vague compassion or shallow distress.' What IS solidarity?",
     options: [
-      "Second Person casts the reader as the main character; 3rd Limited restricts narration to one character's perspective; 3rd Omniscient reveals thoughts and perspectives of multiple characters simultaneously",
-      "Second Person is the most personal POV using 'I'; 3rd Limited is an uninvolved bystander narrator; 3rd Omniscient only describes external actions without thoughts",
-      "Second Person shows multiple minds at once; 3rd Limited casts the reader as protagonist; 3rd Omniscient sticks to one character's mind",
-      "Third Person Limited and First Person both hide all internal thoughts so setting becomes the antagonist"
+      "A firm and persevering determination to commit oneself to the common good — to the good of all and of each individual, because we are all really responsible for all",
+      "A temporary emotional sympathy expressed through one-time charity donations after a natural disaster",
+      "A strictly economic policy managed solely by governments without requiring personal conversion",
+      "A polite agreement to avoid controversial public topics so communities stay quiet"
     ],
     answer: 0,
-    hint: "1st = 'I' (most personal); 2nd = reader IS the main character; 3rd Limited = 1 perspective; 3rd Omniscient = multiple at once!",
-    explanation: "In Lesson 1–2: <strong>1st Person</strong> ('I', most personal), <strong>2nd Person</strong> (reader as main character), <strong>3rd Person Limited</strong> (one character's perspective), and <strong>3rd Person Omniscient</strong> (thoughts/perspectives of multiple characters at the same time)."
+    hint: "Look for 'firm and persevering determination' and 'we are all really responsible for all.'",
+    explanation: "<strong>Sollicitudo Rei Socialis (1987), No. 38</strong> defines solidarity as <em>\"not a feeling of vague compassion or shallow distress... On the contrary, it is a <strong>firm and persevering determination</strong> to commit oneself to the common good, that is to say, to the good of all and of each individual <strong>because we are all really responsible for all</strong>.\"</em>"
   },
   {
     id: 9,
     stage: 1,
-    lessonKey: "l45",
-    sprint: false,
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • Peace & Interreligious Dialogue",
     type: "mcq",
-    lesson: "Lesson 4–5 • Irony Applied to Full Text",
-    prompt: "In <em>A Good Man Is Hard to Find</em>, the grandmother manipulates Bailey onto a dirt road to see a Georgia plantation with a \"secret panel\" — only for that very lie to trigger the crash that delivers her family straight to <strong>The Misfit</strong>, whom she had tried to avoid by arguing against Florida. Which type of irony dominates this outcome?",
+    prompt: "According to sociologist <strong>Johan Galtung</strong>, why can a country with zero active war still NOT be considered truly peaceful?",
     options: [
-      "Situational Irony — a stark gap between what is expected (escaping The Misfit / visiting a nostalgic house) and what actually happens",
-      "Verbal Irony — because she spoke sarcastically while meaning the literal opposite",
-      "Dramatic Irony — solely because Bailey knew the house was in Tennessee the whole time",
-      "Comic Irony — because June Star laughed about the broken car"
+      "Because true peace requires the absence of BOTH personal/direct violence AND structural/indirect violence (such as extreme poverty, starvation, discrimination, and denial of rights)",
+      "Because peace only exists when every citizen shares the exact same religion and political party",
+      "Because peace depends solely on maintaining a stronger military balance of power than rival states",
+      "Because Galtung defined peace strictly as an inner personal feeling unrelated to socioeconomic conditions"
     ],
     answer: 0,
-    hint: "Expected outcome vs actual outcome! (Remember: Verbal = said vs intended; Dramatic = character believes vs audience knows.)",
-    explanation: "<strong>Situational Irony</strong> is the gap between <strong>what is expected and what actually happens</strong>. By trying to steer the family away from The Misfit and toward her imaginary plantation, she literally steers them into The Misfit's hands."
+    hint: "Galtung distinguishes TWO types of violence: direct/personal and indirect/structural.",
+    explanation: "<strong>Johan Galtung</strong> defines peace as the absence of violence — meaning BOTH <strong>personal/direct violence</strong> AND <strong>structural/indirect violence</strong>. Even without war, extreme poverty, starvation, discrimination against minorities, and denial of human rights constitute structural violence that destroys true peace."
   },
   {
     id: 10,
     stage: 1,
-    lessonKey: "l8",
-    sprint: false,
-    type: "mcq",
-    lesson: "Lesson 8 • Literary Reportage",
-    prompt: "Why is a <strong>Bystander Narrator</strong> (as seen in George Orwell's <em>A Hanging</em>) far more than just a passive eyewitness?",
-    options: [
-      "It is a first-person narrator not openly involved in the storyline who is self-aware, in conflict with their own values, and perceives the struggle in others' situations",
-      "It is an omniscient third-person journalist who never appears in the scene and suppresses all moral reflection",
-      "It is a second-person reporter who forces the interviewee to read back every quote verbatim",
-      "It is an antagonist narrator who actively triggers the climax while refusing to show setting or dialogue"
-    ],
-    answer: 0,
-    hint: "Three exact psychological traits in your notes: self-aware + in conflict with their values + sees the struggle in others!",
-    explanation: "Lesson 8 defines a <strong>Bystander Narrator</strong> as a <strong>first-person narrator not openly involved in the storyline</strong> who is <strong>self-aware, in conflict with their values, and sees the struggle in others' situations</strong>."
+    lessonKey: "t2_conflict",
+    lesson: "Lesson 11 • Culture of Violence",
+    type: "tf",
+    prompt: "TRUE or FALSE: Under Catholic Social Teaching's definition of the <strong>Culture of Violence</strong>, only physical bloodshed or armed combat counts as violence; systemic injustice without physical blows is not considered violence.",
+    answer: false,
+    hint: "Check how CST defines violence — does it include psychological, social, and spiritual harm?",
+    explanation: "<strong>FALSE!</strong> CST defines violence as <strong>any human action that causes harm to the life and dignity of another person</strong> — including <strong>psychological, social, or spiritual harm</strong>. Therefore, <strong>injustice itself is a form of violence</strong>."
   },
 
-  /* ========================================================================
-     STAGE 2: RISING PRESSURE — VERY HARD (10 Qs • DEEP TEXT & HANDOUTS)
-     ======================================================================== */
+  /* ==================== STAGE 2: VERY HARD (11–20) ==================== */
   {
     id: 11,
     stage: 2,
-    lessonKey: "f_chayko",
     sprint: true,
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Thinkers on the Common Good",
     type: "mcq",
-    lesson: "Full Text • Chay Ko (Places & History)",
-    prompt: "In <em>Chay Ko</em>, Michael Tan tracks how Davao transformed around <strong>Po Lian (Treasured Lotus) Temple</strong>. Which set of exact location details from the essay is <strong>100% accurate</strong>?",
+    prompt: "Which thinker argued that a true community is united <strong>not merely by shared interests, but by a shared love of what is good</strong>, and achieves the common good when ordered toward justice and ultimately toward <strong>God, the highest good</strong>?",
     options: [
-      "Located on Quirino Avenue (formerly Jacinto Extension); taxi drivers' old landmark was \"the Chinese school\" (Davao Central High School), later replaced by Gaisano Mall",
-      "Located in Uyanguren (formerly Quirino Avenue); taxi drivers' old landmark was Aldevinco Shopping Center, later replaced by Davao Insular Hotel",
-      "Located on Jacinto Extension (now Uyanguren Boulevard); taxi drivers' old landmark was Merco Ice Cream, later replaced by Pearl Farm",
-      "Located in Cubao, Quezon City; taxi drivers' old landmark was Che Wan Temple, later replaced by Po Chong Temple"
+      "St. Augustine",
+      "Aristotle",
+      "St. Thomas Aquinas",
+      "Pope John Paul II"
     ],
     answer: 0,
-    hint: "Current street starts with Q, childhood street started with J, old landmark = 'Chinese school', modern landmark = a mall!",
-    explanation: "Po Lian Temple stands on <strong>Quirino Avenue</strong> (called <strong>Jacinto Extension</strong> during Michael's childhood). Its old taxi landmark was the <strong>\"Chinese school\" (Davao Central High School)</strong>; today the landmark is <strong>Gaisano Mall</strong>. (Uyanguren was where Ahma lived in a small wooden house <em>before</em> the temple was built in 1959!)"
+    hint: "He is also quoted in MH 11: 'Our heart is restless until it rests in you.'",
+    explanation: "<strong>St. Augustine</strong> taught that the common good is a social order rooted in <strong>justice, peace, and the love of God</strong> — uniting a community not merely by shared interests, but by a <strong>shared love of what is good</strong>, ordered ultimately toward God as the highest good."
   },
   {
     id: 12,
     stage: 2,
-    lessonKey: "f_goodman",
-    sprint: true,
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Common Good Biblical Foundations",
     type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find",
-    prompt: "What <strong>exact chain reaction</strong> causes the family's car to flip into the gulch on the dirt road outside Toombsboro?",
+    prompt: "Which Scripture verse from the Common Good deck explicitly commands exiles: <em>\"But seek the welfare of the city where I have sent you into exile, and pray to the Lord on its behalf, for in its welfare you will find your welfare\"</em>?",
     options: [
-      "The grandmother realizes in horror the plantation she remembered was in Tennessee—not Georgia—causing her feet to jump up, upset her valise, and unleash Pitty Sing onto Bailey's shoulder/neck",
-      "John Wesley kicks the back of Bailey's seat so hard in anger over the secret panel that Bailey swerves into a pine tree",
-      "The Misfit's battered black hearse-like car runs them off the embankment as Hiram fires a warning shot",
-      "A tire blows out at 55 mph right after Bailey refuses to stop at the fenced cotton-field graveyard"
+      "Jeremiah 29:7",
+      "Philippians 2:4",
+      "Isaiah 1:17",
+      "Matthew 25:35–40"
     ],
     answer: 0,
-    hint: "An embarrassing geographical realization + hidden basket under her hippopotamus-head valise + a panicked cat!",
-    explanation: "The grandmother suffers the horrifying realization that <strong>the house was in Tennessee, not Georgia</strong>. Her embarrassed jolt upsets the valise, freeing <strong>Pitty Sing</strong> to leap onto Bailey's neck \"like a caterpillar,\" flipping the car <strong>once</strong> into the gulch."
+    hint: "An Old Testament prophet writing to the exiles in Babylon about seeking the city's welfare.",
+    explanation: "<strong>Jeremiah 29:7</strong> teaches that our own flourishing is tied to the welfare of the whole city. By contrast: <em>Philippians 2:4</em> says look also to the interests of others; <em>Isaiah 1:17</em> says 'seek justice, correct oppression'; and <em>Matthew 25:35–40</em> shows Jesus identifying with the hungry, poor, and sick."
   },
   {
     id: 13,
     stage: 2,
-    lessonKey: "f_sinarapan",
-    sprint: true,
-    type: "match",
-    lesson: "Full Text • Chef Whites Sinarapan (Regional Terms)",
-    prompt: "<strong>REGIONAL NAMES SNIPER!</strong> Match each Philippine group/place in Assad Baunto's essay to its exact local name for the tiny <em>sinarapan</em> goby (zero mistakes allowed!):",
-    pairs: [
-      { left: "Mëranaw", right: "pusän (live, fresh, or fermented)" },
-      { left: "Maguindanaon", right: "uyap" },
-      { left: "Bicolano", right: "tabyos" },
-      { left: "Misamis Oriental locals", right: "gobi" }
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • Five Modern Challenges to the Family",
+    type: "mcq",
+    prompt: "In Lesson 6, the rise of <strong>'live-in' arrangements</strong>, declining marriage rates, and couples choosing to be child-free solely to protect material comfort fall under which of the FIVE modern challenges to the family?",
+    options: [
+      "Anthropological Challenge — Commitment and Consumerism",
+      "Cultural Challenge — Rise of Individualism",
+      "Religious Challenge — Relegating Faith to the Background",
+      "Conflicts & Social Tension — Economic and Geographic Strain"
     ],
-    hint: "Mëranaw = pusän (homograph!), Bicolano = tabyos, Misamis Oriental = literally sounds like 'goby'!",
-    explanation: "Baunto lists all four regional names: <strong>Mëranaw = pusän</strong> (both live and fermented), <strong>Maguindanaon = uyap</strong>, <strong>Bicolano = tabyos</strong>, and <strong>Misamis Oriental = gobi</strong> (\"how creative!\")."
+    answer: 0,
+    hint: "This challenge centers on resistance to lifelong commitment and valuing lifestyle over self-giving love.",
+    explanation: "The <strong>Anthropological Challenge (Commitment and Consumerism)</strong> points to resistance to lifelong commitment and consumerism prioritizing lifestyle over self-giving love — seen in 'live-in' arrangements, declining marriage, and choosing to be child-free to safeguard material comfort. (OFWs fall under <em>Conflicts & Social Tension</em>.)"
   },
   {
     id: 14,
     stage: 2,
-    lessonKey: "l7",
-    sprint: false,
-    type: "match",
-    lesson: "Topic 7 • Biographical Narratives & Examples",
-    prompt: "Match each Topic 7 biographical form/subtype to the <strong>exact literary example</strong> given in the full handout (zero mistakes allowed!):",
-    pairs: [
-      { left: "Historical & Literary Biography", right: "Nick Joaquin's A Question of Heroes (basis of Heneral Luna & Goyo)" },
-      { left: "Popular Biography", right: "Hypothetical controversy-driven bio of Kris Aquino" },
-      { left: "Profile", right: "Jeff Canoy's Buhay Pa Kami: Dispatches from Marawi & Chay Ko" },
-      { left: "Interview Story", right: "Sarge Lacuesta's Bodhisattva, Baby (aging bar musician)" }
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • Evangelizing Culture through Family",
+    type: "mcq",
+    prompt: "Which document by <strong>Pope Paul VI</strong> contains the famous line cited in Lesson 6: <em>\"Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses\"</em>?",
+    options: [
+      "Evangelii Nuntiandi (EN 41)",
+      "Gaudium et Spes (GS 74)",
+      "Evangelium Vitae (EV)",
+      "Rerum Novarum (RN 51)"
     ],
-    hint: "Nick Joaquin = Heneral Luna/Goyo; Jeff Canoy = Marawi; Sarge Lacuesta = musician interview!",
-    explanation: "From Topic 7: <strong>Historical/Literary Bio</strong> = Nick Joaquin's <em>A Question of Heroes</em>; <strong>Popular Bio</strong> = Kris Aquino example; <strong>Profile</strong> = <em>Chay Ko</em> & Jeff Canoy's <em>Buhay Pa Kami</em>; <strong>Interview Story</strong> = Sarge Lacuesta's <em>Bodhisattva, Baby</em>."
+    answer: 0,
+    hint: "Its Latin title means 'Announcing the Gospel' — also cited under Family as a Mission Team.",
+    explanation: "<strong>Evangelii Nuntiandi (EN 41)</strong> by <strong>Pope Paul VI</strong> declares that modern people listen more willingly to <strong>witnesses</strong> than to teachers. Lesson 6 connects this to the family as a 'mission team' that must <em>Pray, Serve, Love, and Witness Together</em>."
   },
   {
     id: 15,
     stage: 2,
-    lessonKey: "l10",
-    sprint: false,
-    type: "match",
-    lesson: "Topic 10 • Food Writing Aspects & Filipino Examples",
-    prompt: "Match each <strong>Important Aspect of Food Writing</strong> to its exact Filipino example from the Topic 10 handout:",
-    pairs: [
-      { left: "Subject Matter", right: "Street food culture (isaw, kwek-kwek, fish balls) & lechon's role" },
-      { left: "Purpose", right: "Preserving a traditional Kadayawan dish or raising food-waste awareness" },
-      { left: "Language", right: "\"Tender pork absorbs rich, savory sauce... sharp aroma of garlic, vinegar, pepper\"" },
-      { left: "Audience", right: "Writing about baon for Filipino students or durian for tourists" }
+    sprint: true,
+    lessonKey: "t2_work",
+    lesson: "Lesson 8 • Biblical Foundations of Work",
+    type: "mcq",
+    prompt: "In Lesson 8 (Work), which New Testament passage shows <strong>St. Paul</strong> urging the Christian community to live proactively and responsibly by supporting oneself and fulfilling obligations to others?",
+    options: [
+      "2 Thessalonians 3:7–12",
+      "Mark 6:3 & Matthew 13:55",
+      "2 Corinthians 12:9",
+      "Philippians 2:4"
     ],
-    hint: "Baon/durian target specific READERS (Audience); Kadayawan/food-waste = WHY you write (Purpose)!",
-    explanation: "Topic 10 maps Filipino food directly to all 4 aspects: <strong>Subject Matter</strong> (adobo, sinigang, isaw/kwek-kwek/fish balls, lechon), <strong>Purpose</strong> (Kadayawan history, food waste), <strong>Language</strong> (sensory adobo rewrite), and <strong>Audience</strong> (durian for tourists, baon for students, adobo for international readers)."
+    answer: 0,
+    hint: "Not the Gospels showing Jesus as a carpenter — this is Paul's second letter to the church in Thessalonica.",
+    explanation: "<strong>2 Thessalonians 3:7–12</strong> is St. Paul's teaching encouraging proactive, responsible work to support oneself and serve others. Meanwhile, <em>Mark 6:3 & Matthew 13:55</em> show Jesus as a carpenter and carpenter's son, and <em>Genesis 1:26–28 & 2:15</em> root work in participating in God's creation."
   },
   {
     id: 16,
     stage: 2,
-    lessonKey: "l7",
-    sprint: false,
-    type: "order",
-    lesson: "Topic 7 • Profile with a Narrative Arc",
-    prompt: "Tap the <strong>4-part Narrative Arc structure of a Profile</strong> (Topic 7, Page 12) in its exact order from start to finish!",
-    items: [
-      "Inciting incident",
-      "Conflict, such as setbacks or obstacles",
-      "Turning point and climax",
-      "Resolution or end of the story"
+    lessonKey: "t2_work",
+    lesson: "Lesson 8 • Major Labor Principles",
+    type: "mcq",
+    prompt: "Which exact pairing of CST sources and principles from Lesson 8 (Work) is 100% CORRECT?",
+    options: [
+      "Laborem Exercens (1981) — 'Work exists for the human person'; GS 67 — Right to Work & Meaningful Employment; CCC 2434 — Just Wages",
+      "Rerum Novarum (1981) — Just Wages; CCC 1906 — Worker Unions; Laudato Si' — Objective vs. Subjective Work",
+      "Sollicitudo Rei Socialis (1981) — Primacy of Profit; GS 78 — Right to Work; CCC 2434 — Family as Domestic Church",
+      "Fratelli Tutti (1981) — Just Wages; CCC 2427 — Subsidiarity; EN 41 — Worker Unions"
     ],
-    hint: "Spark (Inciting incident) → obstacles (Conflict) → peak (Turning point/climax) → ending (Resolution)!",
-    explanation: "Topic 7 lists the 4-part Profile narrative arc in exact sequence: <strong>1. Inciting incident → 2. Conflict, such as setbacks or obstacles → 3. Turning point and climax → 4. Resolution or end of the story</strong>."
+    answer: 0,
+    hint: "Check the encyclical year (1981), Gaudium et Spes 67, and CCC 2434.",
+    explanation: "Lesson 8 cites: <strong>Laborem Exercens (1981)</strong> by St. John Paul II ('Work exists for the human person'), <strong>CCC 2426–2428</strong> (Primacy of the human person over profit & objective/subjective work), <strong>Gaudium et Spes 67</strong> (Right to Work & Meaningful Employment), and <strong>CCC 2434</strong> (Just Wages consistent with human dignity)."
   },
   {
     id: 17,
     stage: 2,
-    lessonKey: "f_chayko",
-    sprint: false,
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • Stewardship & Laudato Si'",
     type: "mcq",
-    lesson: "Full Text • Chay Ko (Temple Rituals)",
-    prompt: "How does the <strong><em>thieu tsiam</em></strong> oracle process at Po Lian Temple work, and what analogy does Michael Tan use for Ahma's vocal intercessory prayers?",
+    prompt: "In the Stewardship deck, what is the <strong>New Testament</strong> biblical foundation for stewardship, and what exact lesson does it teach?",
     options: [
-      "Devotees shake a bamboo tube of sticks numbered 1–100 until one falls out, matching a cabinet drawer with a 4-line verse Ahma interprets; she prayed aloud \"almost like a lawyer interceding for a client in court\"",
-      "Devotees toss two crescent wood blocks until both land face up, choosing one of 64 hexagrams; she chanted silently \"like a monastic scholar in meditation\"",
-      "Devotees draw folded paper slips from a bronze lotus bowl on the 1st and 15th lunar days; she prayed \"like a stern judge passing moral sentence\"",
-      "Devotees burn incense sticks numbered 1–50 to reveal ash patterns; she counseled \"like a Jesuit historian preserving Fujian records\""
+      "Matthew 25:14–30 (Parable of the Talents) — we are accountable to God for using our entrusted gifts and resources wisely to serve Him, others, and the common good",
+      "Luke 2:14 (Song of the Angels) — stewardship means achieving military peace before addressing ecology",
+      "John 10:10 (Life in Fullness) — economic profit is the primary sign of faithful stewardship",
+      "Mark 6:3 (Jesus the Carpenter) — cutting timber without limits is blessed by Scripture"
     ],
     answer: 0,
-    hint: "Bamboo tube + 1 to 100 sticks + cabinet drawer + 4-line verse + courtroom analogy!",
-    explanation: "In <strong>thieu tsiam</strong>, devotees shake a bamboo tube with sticks numbered <strong>1 to 100</strong>; Ahma pulls the matching cabinet drawer containing a <strong>short four-line verse</strong> and interprets it. When praying aloud beside supplicants, she explained their appeal <strong>\"almost like a lawyer interceding for a client in court\"</strong> (and acted as a <strong>\"folk psychologist\"</strong>)."
+    hint: "A famous parable about servants entrusted with coins/gifts who must give an account of how they used them.",
+    explanation: "<strong>Matthew 25:14–30 (The Parable of the Talents)</strong> is the New Testament foundation for stewardship: God entrusts us with gifts and resources and holds us accountable for developing and using them wisely for Him, others, and the common good."
   },
   {
     id: 18,
     stage: 2,
-    lessonKey: "f_goodman",
-    sprint: false,
-    type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find (The Tower)",
-    prompt: "At <strong>The Tower</strong> (outside Timothy), what makes the conversation between the grandmother, <strong>Red Sammy Butts</strong>, and Red Sammy's wife sharply ironic?",
-    options: [
-      "Grandmother flatters Red Sammy as \"a good man\" for letting two strangers in a Chrysler charge gas, while he barks orders at his wife — who glares right at him and says \"It isn't a soul in this green world of God's that you can trust\"",
-      "Red Sammy refuses to serve barbecued sandwiches to anyone from Atlanta until Bailey pays double for Coca-Colas",
-      "Red Sammy's wife secretly phones The Misfit after June Star rudely insults the broken-down restaurant",
-      "Grandmother praises Europe for keeping traditional morals alive while Red Sammy insists Tennessee is a dumping ground"
-    ],
-    answer: 0,
-    hint: "Red Sammy brags about trusting two guys in a Chrysler, yet watch how he treats his own wife — and who she looks at when she says nobody can be trusted!",
-    explanation: "Red Sammy bullies his hardworking wife (who carries five plates without a tray), boasts about letting two men in a beat-up <strong>Chrysler</strong> charge gas, and laps up the grandmother's flattery (<em>\"Because you're a good man!\"</em>). His wife cuts through the hypocrisy, saying no soul can be trusted — <strong>\"looking at Red Sammy.\"</strong>"
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • Stewardship & Laudato Si'",
+    type: "tf",
+    prompt: "TRUE or FALSE (Official Class Drill!): According to Pope Francis's <em>Laudato Si'</em> (published June 18, 2015), the two root causes of our ecological crisis are the <strong>throwaway culture</strong> and the <strong>technocratic (techno-economic) paradigm</strong>.",
+    answer: true,
+    hint: "Remember Slide 22 Drill #2 — blind faith in unchecked tech/profit creates a culture treating people and nature as disposable.",
+    explanation: "<strong>TRUE!</strong> Pope Francis critiques the <strong>technocratic paradigm</strong> (believing technology and unchecked economic growth can solve every problem without moral limits) and the resulting <strong>throwaway culture</strong> that treats both the earth and vulnerable people as disposable."
   },
   {
     id: 19,
     stage: 2,
-    lessonKey: "l3",
-    sprint: false,
-    type: "match",
-    lesson: "Lesson 3 • Exact Story Lengths (All 4 Traps)",
-    prompt: "Match these <strong>4 tricky Lesson 3 story lengths</strong> (including the overlapping middle forms!) with 0 mistakes:",
-    pairs: [
-      { left: "Flash Fiction", right: "100 – 1,500 words (most debated)" },
-      { left: "Short Story", right: "1,000 – 10,000 words (2nd shortest main)" },
-      { left: "Novelette", right: "7,500 – 20,000 words (short novella)" },
-      { left: "Novella", right: "7,000 – 50,000 words (2nd longest main)" }
+    sprint: true,
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • Interreligious Dialogue",
+    type: "mcq",
+    prompt: "Among the <strong>Four Ways of Interreligious Dialogue</strong> in Learning Content 5, which form is explicitly identified as the <strong>'toughest point in interreligious faith'</strong> — and what crucial boundary defines it?",
+    options: [
+      "Dialogue of Religious Experience — experiencing the goodness of another religion while maintaining NO conversion",
+      "Dialogue of Theological Exchange — proving one's own doctrine is superior through scholarly debate",
+      "Dialogue of Action — donating relief goods while refusing to worship or socialize with neighbors",
+      "Dialogue of Everyday Life — converting neighbors gradually through peaceful daily coexistence"
     ],
-    hint: "Notice the sneaky overlap: Novelette starts at 7,500 (caps at 20k) while Novella starts at 7,000 (caps at 50k)!",
-    explanation: "Exact Lesson 3 ranges: <strong>Flash Fiction (100–1,500)</strong>, <strong>Short Story (1,000–10,000)</strong>, <strong>Novelette (7,500–20,000)</strong>, and <strong>Novella (7,000–50,000)</strong>. (Plus Microfiction ≤100 and Novel 40,000–120,000.)"
+    answer: 0,
+    hint: "It goes deeper than coexisting or collaborating, yet explicitly does NOT involve changing your own religion.",
+    explanation: "The <strong>Dialogue of Religious Experience</strong> is called the <strong>toughest point</strong> in interreligious faith: it means genuinely <strong>experiencing the goodness of another religion</strong> — crucially, with <strong>NO conversion</strong> — building deep trust and strong belief in religious pluralism."
   },
   {
     id: 20,
     stage: 2,
-    lessonKey: "l45",
-    sprint: false,
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Practicing Solidarity (Fratelli Tutti)",
     type: "mcq",
-    lesson: "Lesson 4–5 • Flash Fiction Craft Trap",
-    prompt: "Under Lesson 4–5's 6-item <strong>\"How to Write Flash Fiction\"</strong> checklist, which option is <strong>NOT</strong> one of the six listed rules?",
+    prompt: "In CST Notes (Lesson 10), Pope Francis's <em>Fratelli Tutti</em> distinguishes TWO core ways of practicing solidarity. Which pairing matches the exact citations?",
     options: [
-      "Use Third Person Omniscient to explore five contrasting viewpoints",
-      "Stick to one moment with only one or two characters",
-      "Use First-person POV and strong imagery",
-      "Surprise the reader and make good use of your title"
+      "Dialogue (Fratelli Tutti No. 198) and Social Friendship (Fratelli Tutti Nos. 106–107)",
+      "Almsgiving (Fratelli Tutti No. 41) and Subsidiarity (Fratelli Tutti No. 66)",
+      "Economic Deregulation (Fratelli Tutti No. 51) and Political Neutrality (Fratelli Tutti No. 78)",
+      "Retaliation (Fratelli Tutti No. 38) and Religious Uniformity (Fratelli Tutti No. 116)"
     ],
     answer: 0,
-    hint: "Flash Fiction recommends a specific POV — and it's definitely NOT multi-viewpoint Omniscient!",
-    explanation: "The 6 rules for writing Flash Fiction are: <strong>1. Strong Imagery, 2. Stick to one moment, 3. One or Two Characters, 4. First-person POV, 5. Surprise Reader, 6. Make Good Use of Your Title</strong>."
+    hint: "Think of approaching/speaking/listening to find common ground (No. 198) + universal fraternity beyond personal interests (Nos. 106–107).",
+    explanation: "<em>Fratelli Tutti</em> highlights <strong>Dialogue (No. 198)</strong> — approaching, speaking, listening, and finding common ground — and <strong>Social Friendship (Nos. 106–107)</strong> — recognizing everyone's dignity, overcoming exclusion, and practicing universal fraternity. (<em>Fratelli Tutti No. 116</em> defines solidarity itself as thinking and acting with responsibility for one another.)"
   },
 
-  /* ========================================================================
-     STAGE 3: PLOT TWIST GAUNTLET — BRUTAL (10 Qs • SYMBOLS, QUOTES & TRAPS)
-     ======================================================================== */
+  /* ==================== STAGE 3: BRUTAL (21–30) ==================== */
   {
     id: 21,
     stage: 3,
-    lessonKey: "f_goodman",
     sprint: true,
+    lessonKey: "t2_mindanao",
+    lesson: "Week 4 S2 • Mindanao Case Studies",
     type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find (The Misfit's Name)",
-    prompt: "Why does the escaped convict explicitly say he calls himself <strong>\"The Misfit\"</strong> — and why does he insist on <strong>signing everything he does</strong>?",
+    prompt: "In the 7 Mindanao Stewardship Case Studies, which specific community experienced severe flooding and storm surges after <strong>Super Typhoon Odette</strong> because protective <strong>mangroves</strong> had been cleared for mining-related activities and fishponds?",
     options: [
-      "Because he \"can't make what all I done wrong fit what all I gone through in punishment\" — and since the penitentiary never showed him his papers, he signs every act to measure crime against punishment",
-      "Because his father told him he never fit in with Mount Hopewell Baptist Church after leaving his gospel-singing choir",
-      "Because he killed his father in 1919 and tried to erase his true name from the Federal Penitentiary's records",
-      "Because Hiram and Bobby Lee nicknamed him that for wearing tight borrowed jeans and no socks"
+      "Group 3 — Dinagat Islands",
+      "Group 1 — Caraga (Surigao del Sur)",
+      "Group 2 — Bukidnon Highlands (Manobo)",
+      "Group 4 — Teduray-Lambangian Ancestral Domain"
     ],
     answer: 0,
-    hint: "Think about the literal word 'mis-fit' — something doesn't FIT the punishment he endured!",
-    explanation: "The Misfit explains: <strong>\"I call myself The Misfit because I can't make what all I done wrong fit what all I gone through in punishment.\"</strong> Because the prison \"never shown me my papers,\" he signs everything he does and keeps a copy to compare crime vs. punishment."
+    hint: "Think of the island province hit devastatingly by Super Typhoon Odette after coastal mangrove clearing.",
+    explanation: "<strong>Group 3 — Loss of Mangroves & Storm Vulnerability (Dinagat Islands)</strong> details how clearing protective coastal mangroves for mining-related activities and fishponds left residents severely vulnerable to storm surges and flooding during <strong>Super Typhoon Odette</strong>."
   },
   {
     id: 22,
     stage: 3,
-    lessonKey: "f_chayko",
-    sprint: true,
+    lessonKey: "t2_mindanao",
+    lesson: "Week 4 S2 • Mindanao Case Studies",
     type: "mcq",
-    lesson: "Full Text • Chay Ko (Religious Syncretism vs Loyalty)",
-    prompt: "Michael Tan smiles at an ironic tension in his Ahma's religious life. What is the exact contrast between <strong>her fierce Buddhist loyalty</strong> and <strong>local Chinese religious syncretism</strong>?",
+    prompt: "Which Indigenous community in the Mindanao Stewardship cases faces a <strong>mining application on their ancestral domain</strong> where officials promise jobs while elders fear losing sacred sites and hunting grounds, leaving youth torn between income and ancestral duty?",
     options: [
-      "In her 70s, Ahma reacted with mild anger when a hospital chaplain tried to convert her — yet many temple devotees (including baptized-Catholic Michael and his sister) seamlessly combined Po Lian Temple, Catholic mass, and Taoist feng shui",
-      "Ahma secretly attended Catholic mass with MISSA priests, yet forbade her grandchildren from ever eating meat inside her temple",
-      "Ahma demanded every devotee renounce Taoist geomancy before using thieu tsiam, even though she had been baptized by Fr. Ari Dy",
-      "Michael and his sister converted to Buddhism as young children, whereas Ahma refused to let anyone pray to Guan Yin"
+      "Teduray-Lambangian community (Group 4)",
+      "Manobo community in Bukidnon Highlands (Group 2)",
+      "Coastal fishers of Surigao del Sur / Caraga (Group 1)",
+      "Lowland rice farmers facing mining runoff (Group 5)"
     ],
     answer: 0,
-    hint: "Hospital chaplain in her 70s vs. baptized Catholics going to temple, mass, and Taoist feng shui without contradiction!",
-    explanation: "Though ecumenical (never trying to convert Michael or his sister and cooking meat separately for them), Ahma was fiercely loyal to Buddhism when a <strong>hospital chaplain</strong> tried to convert her in her 70s. Yet Michael smiled because local Chinese practiced <strong>religious syncretism</strong> — baptized Catholics (like him and his sister) moved effortlessly between Buddhist temple, Catholic mass, and Taoist <em>feng shui</em> (geomancy)."
+    hint: "Group 2 is Manobo (deforestation/commercial agriculture); Group 4 has a hyphenated Indigenous name!",
+    explanation: "<strong>Group 4 — Ancestral Domain & Mining Conflict</strong> centers on the <strong>Teduray-Lambangian</strong> community weighing promised mining jobs against sacred sites, hunting grounds, and traditional life. (<strong>Group 2</strong> is the <strong>Manobo</strong> community in Bukidnon facing deforestation, drying springs, and landslides.)"
   },
   {
     id: 23,
     stage: 3,
-    lessonKey: "f_sinarapan",
-    sprint: true,
-    type: "mcq",
-    lesson: "Full Text • Chef Whites Sinarapan (Language & Ecology)",
-    prompt: "Why does Assad Baunto pair the Mëranaw homograph <strong><em>pusän</em></strong> with <strong><em>sëda</em></strong>, and what zoological term explains why poaching <em>sinarapan</em> means \"murdering Princess Ariel, Ursula, and their friends\"?",
-    options: [
-      "Both pusän (live or fermented goby) and sëda (any viand or fish viand) show linguistic efficiency/tenacity — \"anything that moves in Lake Lanao is a meal\"; zoologists call sinarapan a keystone species (disproportionately huge ecosystem impact)",
-      "Both pusän and sëda are Bicolano words for smoked fish; zoologists call sinarapan an invasive predator species destroying Lake Lanao",
-      "Pusän means sea salt and sëda means ginger; zoologists call sinarapan an apex marine species protected by the 2012 Senate Act",
-      "Pusän means luxury tax and sëda means market quota; zoologists call sinarapan an endemic saltwater species found only in Palau"
+    lessonKey: "t2_mindanao",
+    lesson: "Week 4 S2 • Pastoral Circle in Mindanao",
+    type: "order",
+    prompt: "Arrange the <strong>4 Moments of the Pastoral Circle</strong> (as applied to the Mindanao Stewardship case studies) in their EXACT proper sequence from first to last:",
+    items: [
+      "Experience (What is happening?)",
+      "Social Analysis (Why is it happening?)",
+      "Theological Reflection (What does it mean in light of faith?)",
+      "Action (What should we do about it?)"
     ],
-    answer: 0,
-    hint: "Mëranaw love homographs (live fish = cooked dish!), and the ecological term is '________ species'!",
-    explanation: "Baunto highlights Mëranaw homographs <strong>pusän</strong> (live/fresh/fermented goby) and <strong>sëda</strong> (any viand or fish viand) to show how anything moving in <strong>Lake Lanao</strong> is seen as food. Ecologically, sinarapan are a <strong>keystone species</strong> — tiny yet vital food-web pillars whose collapse kills the wider aquatic network (\"Princess Ariel, Ursula, and their friends\")."
+    hint: "First observe what is happening, then ask WHY, then reflect in faith, then act!",
+    explanation: "The Pastoral Circle applied to Mindanao flows in order: <strong>1. Experience</strong> (What is happening?) ➜ <strong>2. Social Analysis</strong> (Why is it happening?) ➜ <strong>3. Theological Reflection</strong> (What does it mean in the light of faith?) ➜ <strong>4. Action</strong> (What should we do about it?)."
   },
   {
     id: 24,
     stage: 3,
-    lessonKey: "l7",
-    sprint: false,
+    sprint: true,
+    lessonKey: "t2_conflict",
+    lesson: "Lesson 11 • Mindanao Conflict Narratives",
     type: "mcq",
-    lesson: "Topic 7 • Profile in Depth (Interview Craft)",
-    prompt: "According to <strong>\"A Profile in Depth\"</strong> (Topic 7, Page 11), what specific craft reason explains why a writer hopes to be invited to a subject's home, AND what should a writer do if they <strong>do not use a recording device</strong>?",
+    prompt: "In Learning Content 5's table comparing <strong>Christians vs. Muslims as Storytellers</strong> of the Mindanao conflict, which row is paired ACCURATELY?",
     options: [
-      "Describing the subject's living room reveals whether they are cultured or rich; without a recorder, stop the interview and read back what was just said to ensure accurate full quotes",
-      "Visiting the home lets the writer inspect diaries and birth certificates; without a recorder, paraphrase everything from memory a week later",
-      "The living room proves the chronological arrangement; without a recorder, invent dialogue that matches the subject's poetic truth",
-      "Home visits guarantee a Cradle-to-Current profile; without a recorder, rely strictly on third-party biographies"
+      "Land: Christians emphasize Legal ownership (documents) vs. Muslims emphasize Historical ownership (original inhabitants)",
+      "Politics: Christians cite the Jabidah Massacre as anti-Christian oppression vs. Muslims claim Marcos gave them full control",
+      "Armed Struggle: Christians view MNLF/MILF as defenders vs. Muslims view Ilaga as Bangsamoro freedom fighters",
+      "Land: Both groups agree legal titling completely honored ancestral Bangsamoro claims"
     ],
     answer: 0,
-    hint: "What room reveals if someone is 'cultured or rich'? And how do you verify exact verbatim quotes without tape?",
-    explanation: "Topic 7 explicitly advises: describing the subject's <strong>living room</strong> signals whether they are <strong>cultured or rich</strong>; notes back up tapes, and writers who don't record should <strong>stop the interview and read back what has just been said</strong> (and encode notes ASAP!)."
+    hint: "Check who cites legal documents vs. historical occupancy, who views Ilaga as defenders vs. land-grabbing facilitators, and who was killed in Jabidah.",
+    explanation: "Under <strong>Land</strong>, Christians stress <strong>legal ownership</strong> (legal documents & development) while Muslims stress <strong>historical ownership</strong> as original inhabitants. Under <em>Politics</em>, Muslims point to political oppression such as the <strong>Jabidah Massacre</strong> under Marcos (Muslim military trainees killed); under <em>Armed Struggle</em>, Christians viewed <strong>Ilaga</strong> as defenders and MNLF/MILF as rebels, while Muslims saw <strong>MNLF/MILF</strong> as freedom fighters and Ilaga as facilitating land grabbing."
   },
   {
     id: 25,
     stage: 3,
-    lessonKey: "f_chayko",
-    sprint: false,
+    lessonKey: "t2_conflict",
+    lesson: "Lesson 11 • Fundamentalism",
     type: "mcq",
-    lesson: "Full Text • Chay Ko (Tito Narciso & Family Folklore)",
-    prompt: "In <em>Chay Ko</em>, the only times Michael Tan saw his Ahma's eyes mist up were when talking about her adopted mestizo son, <strong>Tito Narciso</strong> (whom she breastfed alongside her biological son Jose). What did <strong>family folklore</strong> blame his death at 18 on, versus what <strong>Michael Tan (a public health worker)</strong> suspected?",
+    prompt: "Learning Content 5 highlights two surprising facts about <strong>Fundamentalism</strong>. Which statement accurately reflects BOTH facts in the handout?",
     options: [
-      "Folklore blamed hemophilia (\"royal pretensions,\" causing Michael's father to demand blood-clotting tests before dental work); Michael suspected an infection acquired during the dental extraction",
-      "Folklore blamed bandit violence in frontier Davao; Michael suspected pneumonia similar to what later claimed Ahma",
-      "Folklore blamed a curse from breaking a vegetarian vow; Michael suspected tuberculosis inherited from Clara Divino",
-      "Folklore blamed a bad thieu tsiam omen; Michael suspected hemophilia confirmed by his father's blood-clotting tests"
+      "The term originated in the Christian world (an Anglo-Saxon Protestant movement), and extremists are 'religious-minded' without true 'religiosity' because they cherry-pick scripture selectively",
+      "The term originated in medieval Arabia, and fundamentalists follow every tenet of their scripture with complete historical fidelity",
+      "The term was invented in Marawi City in 2017, and it refers strictly to non-violent monastic communities",
+      "Fundamentalism rejects Sharia completely and promotes unconditional gender equality and artistic freedom"
     ],
     answer: 0,
-    hint: "He died at 18 after a dental extraction — blood-clotting tests always came back NORMAL!",
-    explanation: "Tito Narciso died at <strong>18 after a dental extraction</strong>. Family folklore blamed <strong>hemophilia</strong> (mocked by Michael as \"royal pretensions\" since European royals had it, and blood-clotting tests were always normal). Working in public health, Michael suspected an <strong>infection</strong> acquired during extraction."
+    hint: "Remember the origin (Christian Anglo-Saxon Protestant) AND the distinction between 'religious-minded' vs. 'religiosity.'",
+    explanation: "Learning Content 5 notes that <strong>'fundamentalism' first appeared in the Christian world</strong> — an <strong>Anglo-Saxon term</strong> for a Protestant movement stressing Biblical fundamentals — and explains that extremists (such as the IS-linked <strong>Maute</strong> group in Marawi) are <strong>'religious-minded' without true 'religiosity,'</strong> selectively weaponizing tenets instead of following the religion as a whole."
   },
   {
     id: 26,
     stage: 3,
-    lessonKey: "f_goodman",
-    sprint: false,
+    sprint: true,
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Contributing to Sinful Structures",
     type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find (Symbols & Details)",
-    prompt: "Look closely at the <strong>clothing & visual symbolism</strong> during the woods scene in <em>A Good Man Is Hard to Find</em>. What happens with <strong>Bailey's yellow sport shirt with bright blue parrots</strong>?",
+    prompt: "A citizen knows local officials are siphoning funds through 'ghost projects,' does not participate, and does not justify the corruption — yet stays away from civic reform saying, <em>\"Nothing will ever change; it will always be like that.\"</em> Which of the 4 contributions to sinful structures is this?",
     options: [
-      "After Bailey is shot in the woods, Bobby Lee drags the parrot shirt back and tosses it to the bare-chested Misfit, who puts it on — yet the traumatized grandmother can no longer even name what the shirt reminds her of",
-      "Bailey gives the shirt voluntarily to The Misfit to ransom June Star and the baby before being led into the woods",
-      "Hiram uses the bright yellow shirt to flag down passing cars from the top of the embankment",
-      "The grandmother recognizes the shirt immediately and screams Bailey's name while grabbing The Misfit's gun"
+      "Fatalistic Avoidance",
+      "Creators, Supporters, or Exploiters",
+      "Acceptance of the Status Quo",
+      "Structural Solidarity"
     ],
     answer: 0,
-    hint: "The Misfit apologized earlier for having no shirt — and watch the chilling psychological detail about the grandmother's memory!",
-    explanation: "Bobby Lee ambles back dragging Bailey's <strong>yellow shirt with bright blue parrots</strong> and throws it to The Misfit, who buttons it on right in front of the grandmother. In stunned shock, <strong>\"The grandmother couldn't name what the shirt reminded her of.\""
+    hint: "'Fatalistic' literally means believing something is fixed by fate and cannot be changed, leading to resignation and avoidance.",
+    explanation: "<strong>Fatalistic Avoidance</strong> occurs when someone recognizes a sinful structure but avoids confrontation out of powerlessness and resignation ('it cannot be changed'). By contrast, <em>Indifference</em> is passive silence/apathy without concern; <em>Acceptance of the Status Quo</em> actively justifies/defends evil via myths or ideologies; and <em>Creators/Supporters/Exploiters</em> (like politicians running ghost projects) directly sustain it."
   },
   {
     id: 27,
     stage: 3,
-    lessonKey: "l8",
-    sprint: false,
-    type: "multi",
-    lesson: "Lesson 8 • Setting vs Purposes of Time TRAP",
-    prompt: "<strong>MINEFIELD TRAP!</strong> Pick ONLY the <strong>3 exact bullets</strong> listed under <em>Importance of Setting</em> (Lesson 8) — do NOT pick the 2 bullets that actually belong under <em>Purposes of Time</em>!",
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Common Good Scenarios (Session 4)",
+    type: "mcq",
+    prompt: "In the Session 4 dramatization <strong>'Group 4: No One Left Behind'</strong> (grounded in <em>Fratelli Tutti §§115–117</em>), a financially disadvantaged Grade 12 student cannot pay cash for group presentation materials. What is the central ethical conflict?",
     options: [
-      "Contributes to mood and tone",
-      "Places restrictions or opens possibilities",
-      "Evolution of setting shows how changing circumstances affect characters",
-      "Shapes the types of lives characters can lead and choices they can make",
-      "Determines what kind of technology is available"
+      "Whether fairness means requiring identical financial contributions from everyone, OR recognizing each person's abilities/circumstances so everyone participates meaningfully (e.g., via research, writing, or presenting)",
+      "Whether students should secretly use AI tools to finish a research project alone for convenience",
+      "Whether garbage disposal in a vacant lot is the sole duty of municipal collectors",
+      "Whether caring for an elderly grandparent belongs solely to the working parent"
     ],
-    answers: [0, 1, 2],
-    hint: "Two of these specifically belong to 'Purposes of TIME' (lives/choices + technology) — leave those out!",
-    explanation: "<strong>Importance of Setting</strong> = (1) mood & tone, (2) restrictions/possibilities, (3) setting's evolution reflecting changing circumstances (plus Setting as Character/Antagonist). The other two are <strong>Purposes of Time</strong>!"
+    answer: 0,
+    hint: "True equity/fairness in solidarity adapts roles to each member's real circumstances rather than excluding the poor.",
+    explanation: "<strong>Group 4: No One Left Behind</strong> poses the conflict between rigid sameness (demanding cash as a condition for belonging) vs. <strong>true fairness and inclusion</strong> — recognizing each member's abilities and circumstances so the financially disadvantaged classmate contributes meaningfully through research, writing, or presenting."
   },
   {
     id: 28,
     stage: 3,
-    lessonKey: "l10",
-    sprint: false,
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Common Good ('Silence Is a Choice')",
     type: "mcq",
-    lesson: "Topic 10 • Food Writing (Microscope Trap)",
-    prompt: "In Topic 10, compare <strong>Important Aspect #3 (Language)</strong> with <strong>Writing Technique #3 (Using Sensory Details)</strong>. Which subtle difference separates the two lists?",
+    prompt: "In the Common Good Session 4 activity <strong>'Silence Is a Choice'</strong> (a misleading social media post about a marginalized community goes viral and bystanders stay quiet to avoid conflict with friends), what core CST lesson is being taught?",
     options: [
-      "Language lists 4 sensory dimensions (appearance, aroma, texture, taste), while Using Sensory Details explicitly adds a 5th sense: SOUND (when relevant)",
-      "Language includes smell and sound, while Using Sensory Details drops appearance in favor of plating cost",
-      "Language forbids figurative imagery, while Using Sensory Details focuses solely on cultural significance",
-      "Both lists contain the exact same 3 senses: aroma, taste, and texture"
+      "Choosing not to act or remaining silent in the face of harm still carries moral responsibility for the consequences to others' dignity and welfare",
+      "Avoiding conflict with friends is always morally superior to correcting public misinformation",
+      "Only the original author of a viral post bears responsibility; silent observers bear zero accountability",
+      "Social media behavior is private and disconnected from civic participation or the common good"
     ],
     answer: 0,
-    hint: "Think crunch, sizzle, crackle — which sense shows up ONLY in Writing Technique #3?",
-    explanation: "On Page 1 of Topic 10, <strong>Language</strong> lists <em>appearance, aroma, texture, and taste</em> (4). On Page 2, <strong>Using Sensory Details</strong> expands it to <strong>5</strong>: <em>appearance, aroma, taste, texture, and <strong>sound</strong> when relevant</em>!"
+    hint: "Even passive non-action is a moral choice that either protects or undermines human dignity.",
+    explanation: "<strong>'Silence Is a Choice'</strong> demonstrates that social responsibility requires more than recognizing wrong — choosing NOT to act to avoid criticism still makes us responsible for consequences that undermine the dignity and welfare of marginalized neighbors."
   },
   {
     id: 29,
     stage: 3,
-    lessonKey: "l7",
-    sprint: false,
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • Technology Challenge & Compendium",
     type: "mcq",
-    lesson: "Topic 7 • Biographical Narratives (Quotes & Analogies)",
-    prompt: "Which Topic 7 author/figure is matched with the <strong>WRONG</strong> quote or concept?",
+    prompt: "Under the <strong>Technology</strong> challenge to the family in Lesson 6, what specific warning does the <strong>Compendium of the Social Doctrine of the Church (Nos. 231 & 235)</strong> give?",
     options: [
-      "Peter Jacobi — called biography \"the history of particular men's lives\" in England",
-      "Jacqi Banaszynski — identified Cradle-to-Current, Niche, and Paragraph Profiles in \"Profiles in Journalism\" (cited in Sabanpan-Yu, 2016)",
-      "Character Sketch — compared to \"an artist's rendition of Belle from that Disney movie,\" looking from afar or highlighting a singular trait",
-      "Sabanpan-Yu (2016) — listed 6 core profile interview questions including defining moments, fears, hardships, and inspirations"
+      "Unnatural biomedical procedures risk reducing children to the result of an act of technology (No. 235), and the right to life from conception to natural death must be protected (No. 231)",
+      "Families should ban all smartphones and internet use so children focus exclusively on agricultural work",
+      "Only government scientists should decide when family life begins and ends",
+      "Technology automatically strengthens marriage bonds by replacing face-to-face family prayer"
     ],
     answer: 0,
-    hint: "Who actually called biography 'the history of particular men's lives'? Not Peter Jacobi — Jacobi wrote about profiling cities, streets, buildings, and people!",
-    explanation: "<strong>Dryden</strong> (cited via Harmon & Holman) called biography <em>\"the history of particular men's lives.\"</em> <strong>Peter Jacobi</strong> is the one who wrote: <em>\"Cities can be profiled. So can streets. So can buildings. So can institutions. Mostly, however, we profile people.\"</em>"
+    hint: "Connect Compendium No. 235 (children becoming a product of technology) and No. 231 (life from conception to natural death).",
+    explanation: "Lesson 6 warns that unnatural biomedical procedures separate and reduce the sacred act of procreation: children risk becoming <strong>'the result of an act of technology' (Compendium No. 235)</strong>, and the <strong>right to life from conception to natural death</strong> must be protected (<strong>Compendium No. 231</strong>)."
   },
   {
     id: 30,
     stage: 3,
-    lessonKey: "l35",
-    sprint: false,
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • Stewardship Motivation Riddle",
     type: "mcq",
-    lesson: "Lesson 3.5 • Types of Fiction (Deep Distinction)",
-    prompt: "A novel follows a tough-as-nails ex-soldier across treacherous jungles and underground fortresses in a high-stakes race against a cartel, culminating in a fiery bridge explosion — while a separate story centers on a quiet detective painstakingly piecing together clues to a murder. Respectively, what exact labels from Lesson 3.5 fit them?",
+    prompt: "In the Stewardship Session 1 motivation activity (the <strong>Chicken, Fox, and Grain</strong> river-crossing riddle), what exact stewardship lesson does the farmer's dilemma mirror?",
     options: [
-      "Action/Adventure Fiction (\"Man Lit\") and Crime Fiction",
-      "Speculative Fiction and Literary Fiction",
-      "Horror and Action/Adventure Fiction",
-      "Crime Fiction and Speculative Fiction"
+      "Balancing the competing needs of resources, nature, and people so none are neglected or destroyed — requiring wisdom, patience, and careful planning",
+      "Sacrificing weaker species so the strongest predator can dominate the ecosystem",
+      "Prioritizing speed and short-term profit over careful ecological foresight",
+      "Proving that humans should never interact with or cultivate natural resources"
     ],
     answer: 0,
-    hint: "Watch the nickname in Lesson 3.5 for tough-as-nails heroes + exotic locales + explosive climax, vs. centering especially on the INVESTIGATION!",
-    explanation: "<strong>Action/Adventure Fiction</strong> (nicknamed <strong>\"Man Lit\"</strong>) features tough-as-nails heroes, high-stakes conflicts, exotic locales, and an explosive climax; <strong>Crime Fiction</strong> centres on criminal acts and <strong>especially on the investigation</strong>."
+    hint: "If the farmer rushes or ignores one element, something gets eaten! Think of the three virtues named in the slide.",
+    explanation: "The <strong>Chicken, Fox, and Grain</strong> riddle mirrors <strong>Stewardship</strong>: just as the farmer must transport all three safely without letting one destroy another, faithful stewards balance the needs of resources, nature, and people using <strong>wisdom, patience, and careful planning</strong>."
   },
 
-  /* ========================================================================
-     STAGE 4: CLIMAX OVERDRIVE — INSANE (10 Qs • MICRO-DETAILS & CITATIONS)
-     ======================================================================== */
+  /* ==================== STAGE 4: INSANE (31–40) ==================== */
   {
     id: 31,
     stage: 4,
-    lessonKey: "f_sinarapan",
     sprint: true,
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Thinkers on the Common Good",
     type: "match",
-    lesson: "Full Text • Chef Whites Sinarapan (Economists & Policy)",
-    prompt: "<strong>ECONOMICS BOSS MATCH!</strong> Match every economist/treaty cited by Assad Baunto to its exact environmental-economics concept (0 mistakes!):",
+    prompt: "<strong>ZERO-MISTAKE MATCH:</strong> Pair each philosopher or Pope with their EXACT distinctive teaching on the Common Good from Session 1!",
     pairs: [
-      { left: "Arthur Cecile Pigou (Cambridge)", right: "Tax producers & consumers who create environmental externalities" },
-      { left: "Ronald Coase (1960, British)", right: "Define clear entitlements & property rights to address public commons" },
-      { left: "John Dale (1968, American)", right: "Originated \"buy and sell of the right to pollute\" (carbon trading)" },
-      { left: "Kyoto (1997) / Copenhagen (2009) / Paris (2015)", right: "International treaties focused mostly on carbon emission trading" }
+      { left: "Aristotle", right: "Shared well-being enabling a virtuous life; the state promotes the good life for all" },
+      { left: "St. Augustine", right: "Community united not merely by shared interests, but by shared love of what is good & God" },
+      { left: "St. Thomas Aquinas", right: "Good of the whole community, greater than individual private interests (quoted in RN 51)" },
+      { left: "Pope Francis", right: "Respect for the human person endowed with basic, inalienable rights ordered to integral development" }
     ],
-    hint: "Pigou = tax on externalities; Coase (1960) = property rights/entitlements; Dale (1968) = buy & sell right to pollute!",
-    explanation: "Baunto traces environmental market theory from <strong>Arthur Cecile Pigou</strong> (Pigouvian tax on externalities), to <strong>Ronald Coase (1960)</strong> (entitlements/property rights), to <strong>John Dale (1968)</strong> (\"buy and sell of the right to pollute\"), culminating in the <strong>Kyoto (1997), Copenhagen (2009), and Paris (2015)</strong> climate accords."
+    hint: "Aristotle = virtuous/good life; Augustine = shared love of God; Aquinas = whole community > private interests; Francis = integral development.",
+    explanation: "Each thinker adds a vital layer: <strong>Aristotle</strong> (virtuous, flourishing 'good life for all'), <strong>St. Augustine</strong> (shared love of the good & God), <strong>St. Thomas Aquinas</strong> (whole community greater than private interests, quoted in <em>RN 51</em>), and <strong>Pope Francis</strong> (basic, inalienable rights ordered to integral development)."
   },
   {
     id: 32,
     stage: 4,
-    lessonKey: "f_chayko",
-    sprint: true,
-    type: "match",
-    lesson: "Full Text • Chay Ko (Minnan & Cultural Vocabulary)",
-    prompt: "<strong>LINGUISTIC SNIPER!</strong> Pair all 4 cultural terms from Michael Tan's <em>Chay Ko</em> with their exact meanings in the essay (0 mistakes!):",
-    pairs: [
-      { left: "kao si (Minnan Chinese)", right: "\"Reach time\" — being old and about to die" },
-      { left: "pak kha", right: "Thousand-year Chinese foot-binding tradition (\"lotus feet\")" },
-      { left: "hok", right: "Good fortune generated by helping cook/wash dishes (like a panata)" },
-      { left: "sin kiao", right: "New Chinese immigrants from the mainland visiting Po Lian in 2010" }
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Building for the Common Good (MH 11–12)",
+    type: "mcq",
+    prompt: "In <strong>Building for the Common Good — Second Pillar (MH 12)</strong>, what surprising attitude toward <strong>human limits and weakness</strong> does the Church teach — and what modern 'deceitful goal' does it warn against?",
+    options: [
+      "Accept human limits and weakness WITHOUT considering them an error to be corrected; warns against technology promising to free us from all weakness and wellbeing models leaving entire populations behind",
+      "Eliminate every physical and social weakness immediately through unrestricted biomedical enhancement",
+      "Measure social progress strictly by GDP growth and technological automation",
+      "Treat human weakness as a moral defect that disqualifies vulnerable people from civic participation"
     ],
-    hint: "kao si = section title 'Reaching time'; pak kha = section 'Lotus feet'; hok = Tina's mother's good fortune; sin kiao = 2010 new mainland immigrants!",
-    explanation: "All four exact terms from <em>Chay Ko</em>: <strong>kao si</strong> (reach time/about to die), <strong>pak kha</strong> (foot-binding), <strong>hok</strong> (good fortune from temple service/<em>panata</em>), and <strong>sin kiao</strong> (new mainland Chinese immigrants)."
+    answer: 0,
+    hint: "Remember the pink-highlighted quote on Slide 23: 'true fulfilment is not achieved by eliminating weakness, but through harmonious growth.'",
+    explanation: "<strong>MH 12</strong> teaches that building for the common good means <strong>accepting humanity's limits and weakness without considering them an error to be corrected</strong>. It warns against deceitful goals like technology promising to erase all weakness, affirming instead <strong>harmonious growth</strong> where progress is measured by the <strong>dignity of each person and the good of all peoples</strong>."
   },
   {
     id: 33,
     stage: 4,
-    lessonKey: "f_goodman",
-    sprint: true,
-    type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find (Theological Climax)",
-    prompt: "In The Misfit's chilling philosophical speech, why does he declare that <strong>\"Jesus thrown everything off balance\"</strong> — and how does his very last line <strong>contradict</strong> his own earlier creed?",
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Fratelli Tutti Obstacles",
+    type: "multi",
+    prompt: "<strong>MULTI-SELECT BOSS:</strong> Select ALL <strong>FIVE (5)</strong> exact obstacles Pope Francis calls people to overcome in <em>Fratelli Tutti</em> to build social friendship and the common good:",
     options: [
-      "Jesus was the only One who raised the dead (forcing an extreme choice: throw away everything to follow Him, OR \"no pleasure but meanness\"); yet after shooting the grandmother he snaps at Bobby Lee: \"It's no real pleasure in life\"",
-      "Jesus refused to forgive prisoners without papers; yet at the end The Misfit decides to become a gospel singer again and bury the grandmother",
-      "Jesus healed Bailey's family in Tennessee; yet The Misfit insists there is \"no pleasure except money\" and takes the grandmother's purse",
-      "Jesus taught that nobody has common blood; yet The Misfit admits he actually killed his daddy in 1919 for the thrill of it"
+      "Individualism",
+      "Social exclusion",
+      "Indifference toward the poor",
+      "Violence and discrimination",
+      "Excessive concern for personal interests",
+      "Subsidiarity and local governance",
+      "Religious pluralism"
     ],
-    answer: 0,
-    hint: "Watch the devastating shift from 'No pleasure but meanness' BEFORE shooting her → to 'It's no real pleasure in life' AFTER shooting her!",
-    explanation: "The Misfit argues that because <strong>Jesus raised the dead</strong>, you must either abandon everything to follow Him OR live by <strong>\"No pleasure but meanness.\"</strong> Yet the grandmother's moment of grace unsettles him so deeply that after killing her, he shuts Bobby Lee down: <strong>\"It's no real pleasure in life.\"</strong>"
+    answers: [0, 1, 2, 3, 4],
+    hint: "Two of the seven choices are POSITIVE CST values — pick the 5 negative barriers listed on Slide 45!",
+    explanation: "In <em>Fratelli Tutti</em>, Pope Francis calls people to overcome five exact obstacles: <strong>(1) Individualism, (2) Social exclusion, (3) Indifference toward the poor, (4) Violence and discrimination,</strong> and <strong>(5) Excessive concern for personal interests</strong>. Subsidiarity and religious pluralism are positive principles, not obstacles!"
   },
   {
     id: 34,
     stage: 4,
-    lessonKey: "f_chayko",
-    sprint: false,
-    type: "mcq",
-    lesson: "Full Text • Chay Ko (Fr. Ari Dy & Southern Fujian)",
-    prompt: "After Michael Tan wrote about Ahma in his <em>Inquirer</em> column, <strong>Fr. Ari Dy, a Jesuit</strong> wrote him explaining that <em>chay ko</em> kept alive <strong>three specific religious traditions from southern Fujian</strong>. Which list has all three accurately?",
-    options: [
-      "The chay ko tradition of lay women running temples, the use of thieu tsiam oracles, and special devotions to Guan Yin (Goddess of Mercy)",
-      "Foot-binding (pak kha), ancestral clan genealogy books, and Buddhist monastic celibacy under senior monks",
-      "Chanting Taoist geomancy (feng shui), vegetarian banquets on Chinese New Year, and burning paper boats for the dead",
-      "Midwifery among immigrant women, Christian panata vows, and building memorial halls for deceased founders"
+    sprint: true,
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • 4 Integral Dimensions of Ecological Responsibility",
+    type: "match",
+    prompt: "<strong>ZERO-MISTAKE MATCH:</strong> Pair each of the <strong>4 Integral Dimensions of Ecological Responsibility</strong> (Stewardship Slides 18–19 & Notes p. 15) with its exact focus!",
+    pairs: [
+      { left: "God-Centered (Environmental)", right: "Sacramental view of the universe grounding human accountability for the fate of the earth" },
+      { left: "Consistent Respect (Economic)", right: "Consistent respect for human life extending to respect for all creation" },
+      { left: "Ethics of Solidarity (Social)", right: "Global interdependence, common good, cooperation & just structure of sharing" },
+      { left: "Option for the Poor (Cultural)", right: "Universal purpose of created things, equitable use & limits of material growth" }
     ],
-    answer: 0,
-    hint: "Lay women running temples + bamboo-stick oracle + devotions to the Goddess of Mercy!",
-    explanation: "<strong>Fr. Ari Dy</strong> (a Jesuit researching Chinese Buddhism in the Philippines) identified three southern Fujian traditions preserved by <em>chay ko</em>: (1) <strong>lay women running temples</strong>, (2) <strong><em>thieu tsiam</em></strong>, and (3) special devotions to <strong>Guan Yin (Goddess of Mercy)</strong>."
+    hint: "God-Centered = sacramental view; Consistent Respect = respect for life extending to creation; Solidarity = interdependence & sharing; Option for the Poor = universal purpose & equitable use.",
+    explanation: "The 4 Integral Dimensions unify faith and ecology: <strong>God-Centered</strong> (sacramental accountability), <strong>Consistent Respect</strong> (respect for human life extending to all creation), <strong>Ethics of Solidarity</strong> (global interdependence & just sharing), and <strong>Option for the Poor</strong> (universal destination/purpose of goods & limits of material growth)."
   },
   {
     id: 35,
     stage: 4,
-    lessonKey: "f_sinarapan",
-    sprint: false,
-    type: "mcq",
-    lesson: "Full Text • Chef Whites Sinarapan (Policy & Geography)",
-    prompt: "Assad Baunto warns that permit/quota systems usually breed lobbying and corruption (citing Philippine <strong>sugar</strong> and <strong>rice import quota</strong> controversies). What is the <strong>ONE country</strong> he cites as a successful exception — and what domestic legislative failure does he lament?",
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • Blockers of Participation",
+    type: "multi",
+    prompt: "<strong>MULTI-SELECT BOSS:</strong> Lesson 6 identifies exactly <strong>FOUR (4)</strong> things that block authentic participation in community life. Select all 4!",
     options: [
-      "Palau (1,522 km east of the Philippines) successfully enforced permits & fish sanctuaries; meanwhile a Philippine Senate bill declaring sinarapan fish sanctuaries has languished since 2012",
-      "Japan (1,522 km north) successfully enforced Pigouvian fish taxes; meanwhile a House bill banning Malabang bakas has languished since 1997",
-      "Singapore (1,522 km south) successfully privatized Lake Lanao quotas; meanwhile the Kyoto Protocol excluded Mindanao gobies in 2015",
-      "Indonesia (74 km south of Marawi) banned uyap fishing; meanwhile the Living Planet treaty failed in 2009"
+      "Poverty (survival leaves no time or energy to partake)",
+      "Discrimination (treating certain groups as less worthy)",
+      "Apathy (\"Nothing will change\")",
+      "Exclusion (public decisions made FOR people instead of WITH them)",
+      "Subsidiarity (handling decisions at the lowest capable level)",
+      "Domestic Church witness"
     ],
-    answer: 0,
-    hint: "A tiny Pacific island nation 1,522 km east of the Philippines + a Senate bill stuck since 2012!",
-    explanation: "Baunto names <strong>Palau (1,522 km east)</strong> as the rare success story enforcing permits and fish sanctuaries, contrasting it with the Philippines where a bill declaring <strong>sinarapan fish sanctuaries has languished in the Senate since 2012</strong>."
+    answers: [0, 1, 2, 3],
+    hint: "Watch the phrase 'FOR people instead of WITH them' — pick the 4 negative barriers, skip the 2 positive CST terms.",
+    explanation: "The 4 blockers of participation in Lesson 6 are <strong>Poverty</strong>, <strong>Discrimination</strong>, <strong>Apathy</strong> ('Nothing will change'), and <strong>Exclusion</strong> (making public decisions <em>for</em> people instead of <em>with</em> them)."
   },
   {
     id: 36,
     stage: 4,
-    lessonKey: "l7",
-    sprint: false,
-    type: "multi",
-    lesson: "Topic 7 • A Profile in Depth (4 Core Takeaways)",
-    prompt: "<strong>PICK ALL 4!</strong> According to Topic 7 (Page 11), at the end of a well-crafted profile (like the Cebu teacher-trainer example), readers should know which <strong>4 exact things</strong>?",
-    options: [
-      "What the subject actually does",
-      "How the subject got started",
-      "Why the subject is so involved",
-      "How others see the subject and their work",
-      "The subject's complete womb-to-tomb family tree",
-      "Every controversy surrounding the subject to entertain readers"
+    lessonKey: "t2_work",
+    lesson: "Lesson 8 • Four Dimensions of Labor & Work",
+    type: "match",
+    prompt: "<strong>ZERO-MISTAKE MATCH:</strong> Pair each of the <strong>4 Dimensions of Labor & Work</strong> (Lesson 8) with its exact definition:",
+    pairs: [
+      { left: "Personal Dimension", right: "Develops human abilities, discipline, and responsibility" },
+      { left: "Economic Dimension", right: "Means of supporting oneself and one's family" },
+      { left: "Social Dimension", right: "Connects people through cooperation and service" },
+      { left: "Moral & Spiritual Dimension", right: "Expresses stewardship, vocation, and service" }
     ],
-    answers: [0, 1, 2, 3],
-    hint: "Skip the Full-Length / Popular Biography distractors — pick the 4 things listed on Page 11!",
-    explanation: "Topic 7 (Page 11) lists the 4 exact things a finished profile tells readers: <strong>(1) what he actually does; (2) how he got started; (3) why he is so involved; and (4) how others see him and his work</strong>."
+    hint: "Personal = abilities/discipline; Economic = supporting family; Social = cooperation; Moral & Spiritual = stewardship/vocation.",
+    explanation: "CST views work across 4 holistic dimensions: <strong>Personal</strong> (abilities, discipline, responsibility), <strong>Economic</strong> (sustaining self and family), <strong>Social</strong> (cooperation and service), and <strong>Moral & Spiritual</strong> (stewardship, vocation, and service)."
   },
   {
     id: 37,
     stage: 4,
-    lessonKey: "f_chayko",
-    sprint: false,
-    type: "mcq",
-    lesson: "Full Text • Chay Ko (Literacy & Legacy Ending)",
-    prompt: "Growing up illiterate, Ahma achieved an extraordinary feat in her <strong>50s</strong> — and Michael Tan's ending reveals a deeply moving personal parallel to her life. Which option captures <strong>BOTH</strong> accurately?",
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Structural Response & Concrete Solidarity",
+    type: "multi",
+    prompt: "<strong>MULTI-SELECT BOSS:</strong> According to Learning Content 9, our faith response to sinful structures must be <strong>structural as well as personal</strong> (doing justice as well as charity). Select ALL <strong>THREE (3)</strong> structural actions named in the handout:",
     options: [
-      "In her 50s she learned to read Chinese (writing only her name: Lin and ping = peace); at the end, legally unmarried Michael \"let Ahma get her way four times over\" by taking in 4 children not biologically his own, loving them as she loved Tito Narciso",
-      "In her 50s she learned fluent English and Spanish to argue in court; at the end, Michael married in Davao and named his daughter after Clara Divino",
-      "In her 50s she wrote a biography titled If He Were Here Today; at the end, Michael left Manila permanently to administer Po Lian Temple after Uncle Jose",
-      "In her 50s she studied under Sim Lian Ko in Cubao; at the end, Michael and his sister donated the temple to new sin kiao devotees"
+      "Reforming existing institutions",
+      "Strengthening graced institutions",
+      "Developing new institutions and structures",
+      "Avoiding politics so personal charity stays pure",
+      "Accepting the status quo until elections arrive"
     ],
-    answer: 0,
-    hint: "Her name characters: surname Lin + ping (peace) — and remember Ahma nagged her favorite grandson to have children!",
-    explanation: "In her <strong>50s</strong>, Ahma learned to <strong>read Chinese</strong> (never writing except her surname <strong>Lin</strong> and <strong>ping</strong>, meaning <strong>peace</strong>). At the end, Michael remains legally unmarried yet fulfilled Ahma's wish <strong>\"four times over\"</strong> by taking in four children not biologically his own, loving them as she loved <strong>Tito Narciso</strong>."
+    answers: [0, 1, 2],
+    hint: "Think of the 3 verbs: Reform existing, Strengthen graced, Develop new!",
+    explanation: "Because faith must respond structurally as well as personally, Learning Content 9 names three institutional tasks: <strong>(1) reforming existing institutions</strong>, <strong>(2) strengthening graced institutions</strong>, and <strong>(3) developing new institutions/structures</strong>. Concrete forms even include public demonstrations by the poor and sacrificing all forms of imperialism!"
   },
   {
     id: 38,
     stage: 4,
-    lessonKey: "f_goodman",
-    sprint: false,
+    sprint: true,
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • Three Elements in Jesus' Approach to Peace",
     type: "mcq",
-    lesson: "Full Text • A Good Man Is Hard to Find (Moment of Grace)",
-    prompt: "Right before The Misfit shoots the grandmother <strong>three times through the chest</strong>, what astonishing sudden shift occurs — and how does Flannery O'Connor depict her corpse?",
+    prompt: "In <strong>George (1987)'s</strong> three elements of Jesus' approach to peace, what is the true purpose of <strong>'Transforming Initiatives'</strong> (such as turning the other cheek)?",
     options: [
-      "Her head clears for an instant as his face twists like he's about to cry; she murmurs \"Why you're one of my babies. You're one of my own children!\" and touches his shoulder — then dies with her legs crossed like a child's, smiling up at the cloudless sky",
-      "She offers him all the money she has plus Mr. Teagarden's silver — then dies clutching her broken sailor hat while storm clouds finally burst overhead",
-      "She demands he pray to Jesus right as Bailey's voice echoes from the woods — then dies glaring defiantly while Pitty Sing runs away into the pines",
-      "She realizes she caused the crash by lying about Tennessee — then confesses aloud and begs Hiram to spare June Star"
+      "Using unexpected, surprising positive actions to 'neutralize' violence and injustice so that God's love can take root",
+      "Passively surrendering to oppressors and accepting humiliation without seeking justice",
+      "Retaliating proportionally against terrorists so enemies fear striking again",
+      "Converting rival religious communities through formal theological debates"
     ],
     answer: 0,
-    hint: "Her head clears, she recognizes him as one of her own children, touches his shoulder (he recoils like snake-bitten!), and look at her childlike posture in death!",
-    explanation: "In O'Connor's famous moment of grace, the grandmother's head clears; seeing The Misfit's tortured face, she whispers <strong>\"Why you're one of my babies. You're one of my own children!\"</strong> and touches his shoulder. He recoils \"as if a snake had bitten him\" and shoots her <strong>three times</strong>. She lies half-sitting, <strong>legs crossed like a child's, smiling up at the cloudless sky</strong> — while Pitty Sing rubs against The Misfit's leg."
+    hint: "It is NOT weak passivity — look for the word 'neutralize' and 'unexpected, surprising positive initiatives.'",
+    explanation: "The 3 elements in Jesus' approach to peace (<em>George, 1987</em>) are: (1) <strong>Rejection of violence</strong> (condemning terrorism & reprisal), (2) <strong>Love and Reconciliation rather than Retaliation</strong>, and (3) <strong>Use of Transforming Initiatives</strong> — unexpected, surprising positive acts (like turning the other cheek) designed to <strong>'neutralize'</strong> violence and injustice so God's love can take root."
   },
   {
     id: 39,
     stage: 4,
-    lessonKey: "l45",
-    sprint: false,
-    type: "multi",
-    lesson: "Lesson 4–5 • Making Characters Interesting",
-    prompt: "<strong>PICK ALL 5!</strong> Which five exact strategies are listed under <em>How to Make Characters Interesting</em> in Lesson 4–5?",
-    options: [
-      "Play against stereotypes",
-      "Give your character a secret",
-      "Lower their inhibitions",
-      "Make them proactive",
-      "Choose a different main character",
-      "Start from childhood chronologically",
-      "Include a family tree appendix"
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • 4 Ways of Interreligious Dialogue",
+    type: "match",
+    prompt: "<strong>ZERO-MISTAKE MATCH:</strong> Pair each of the <strong>4 Ways of Interreligious Dialogue</strong> (LC 5) with its EXACT hallmark!",
+    pairs: [
+      { left: "Dialogue of Everyday Life", right: "Simplest form; peacefully coexisting with & respecting neighbors of another faith" },
+      { left: "Dialogue of Action", right: "Doing concrete deeds that place humanity before religion" },
+      { left: "Dialogue of Religious Experience", right: "Toughest form; experiencing the goodness of another faith with NO conversion" },
+      { left: "Dialogue of Theological Exchange", right: "Appreciating divergence & finding convergence without claiming superiority" }
     ],
-    answers: [0, 1, 2, 3, 4],
-    hint: "Drop the two Lesson 7 Biography/Profile intruders — pick all 5 punchy character moves!",
-    explanation: "All 5 strategies from Lesson 4–5: <strong>Play against stereotypes, Give your character a secret, Lower their inhibitions, Make them proactive, and Choose a different main character</strong>."
+    hint: "Everyday Life = simplest/coexisting; Action = humanity before religion; Experience = toughest/no conversion; Theological = divergence & convergence without superiority.",
+    explanation: "All 4 ways work together: <strong>Everyday Life</strong> (simplest, peaceful coexistence), <strong>Action</strong> (concrete deeds placing humanity before religion), <strong>Religious Experience</strong> (toughest, experiencing another faith's goodness with NO conversion), and <strong>Theological Exchange</strong> (listening without insisting superiority, appreciating divergence while finding convergence)."
   },
   {
     id: 40,
     stage: 4,
-    lessonKey: "f_sinarapan",
-    sprint: false,
-    type: "mcq",
-    lesson: "Full Text • Chef Whites Sinarapan (Post-Script & Recipe)",
-    prompt: "In Assad Baunto's satirical recipe at the end of <em>Chef Whites Sinarapan</em>, what <strong>absurd ingredient</strong> sits alongside 1 kg sinarapan, ⅓ kg + 3 tbsp sea salt, and 3 thumbs of ginger — and how do the <strong>Mëranaw</strong> and <strong>Maguindanaon</strong> each serve finished <em>pusän</em>?",
-    options: [
-      "1,000 kilograms of moral fiber; used in tomato-cucumber salad (Mëranaw) and tomato-based scrambled egg (Maguindanaon)",
-      "500 grams of Pigouvian salt; used in durian vinegar dip (Mëranaw) and sinigang broth (Maguindanaon)",
-      "68 percent biodiversity extract; used in smoked bakas stew (Mëranaw) and grilled galunggong (Maguindanaon)",
-      "100 grams of Manila paper; used in kadayawan rice (Mëranaw) and adobo glaze (Maguindanaon)"
+    lessonKey: "t2_mindanao",
+    lesson: "Week 4 S2 • 7 Mindanao Case Studies",
+    type: "match",
+    prompt: "<strong>ZERO-MISTAKE MATCH:</strong> Pair each Mindanao Stewardship Case Study with its EXACT community & ecological crisis!",
+    pairs: [
+      { left: "Group 1 • Caraga (Surigao del Sur)", right: "Open-pit nickel mining turning water brown/silty; smaller catch, skin & respiratory illness" },
+      { left: "Group 2 • Bukidnon Highlands", right: "Manobo ancestral forest shrinking from commercial logging/agriculture; drying springs & landslides" },
+      { left: "Group 3 • Dinagat Islands", right: "Cleared mangroves for mining/fishponds worsening Super Typhoon Odette storm surges" },
+      { left: "Group 7 • Local Mindanao Parish", right: "Priest & youth ministry discerning structural action beyond relief goods for flood victims" }
     ],
-    answer: 0,
-    hint: "1,000 kg of something ethical! And notice both serving dishes share TOMATOES!",
-    explanation: "Baunto lists <strong>1,000 kilograms of moral fiber</strong> (\"borrow from family, friends, neighbors, or any advocate with a strong moral compass\"). After <strong>7 days</strong> of fermentation (4 days + drain greyish liquid + 3 tbsp salt + 3 days), <em>pusän</em> goes into <strong>tomato-cucumber salad among the Mëranaw</strong> and <strong>tomato-based scrambled egg among the Maguindanaon</strong>."
+    hint: "Caraga = nickel mining & fishers; Bukidnon = Manobo & drying springs; Dinagat = mangroves & Odette; Parish = moving beyond relief goods.",
+    explanation: "Each Mindanao case shows the inseparable cry of the earth and cry of the poor: <strong>Caraga</strong> (nickel mining/coastal fishers), <strong>Bukidnon</strong> (Manobo deforestation/springs), <strong>Dinagat Islands</strong> (mangrove loss/Odette), and <strong>Group 7 Parish</strong> (discerning structural action beyond emergency relief goods)."
   },
 
-  /* ========================================================================
-     STAGE 5: GOD-TIER FINAL BOSS — ZERO MERCY (10 Qs • RECALL & SYNTHESIS)
-     ======================================================================== */
+  /* ==================== STAGE 5: GOD-TIER BOSS (41–50) ==================== */
   {
     id: 41,
     stage: 5,
-    lessonKey: "f_chayko",
     sprint: true,
-    type: "input",
-    lesson: "👑 BOSS RECALL • Chay Ko (Exact Term)",
-    prompt: "<strong>NO CHOICES! ✍️</strong> In <em>Chay Ko</em>, what is the exact name of the <strong>oracle-reading ritual</strong> where devotees shake a bamboo tube containing sticks numbered 1 to 100 and Ahma interprets a four-line verse?",
-    placeholder: "Type exact ritual name...",
-    acceptedAnswers: ["thieu tsiam", "thieutsiam"],
-    displayAnswer: "thieu tsiam",
-    hint: "Two short words starting with 'th...' and 'ts...' (t____ t____)!",
-    explanation: "<strong>thieu tsiam</strong> — devotees shake a bamboo tube with sticks numbered 1 to 100, and Ahma retrieves and interprets the corresponding short four-line verse from a cabinet drawer!"
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Three Essential Elements (CCC 1907–1909)",
+    type: "mcq",
+    prompt: "<strong>GOD-TIER FINE PRINT:</strong> In the <em>Three Essential Elements of the Common Good</em> (Common Good Slides 17–19), which statement belongs specifically to the <strong>THIRD element (CCC 1909 — Peace)</strong> rather than the first or second?",
+    options: [
+      "Authority must ensure security by morally acceptable means, forming the basis of the right to legitimate personal and collective defence",
+      "Development is the epitome of all social duties, making food, clothing, health, work, education, information, and family accessible to all",
+      "Public authorities are bound to respect the fundamental and inalienable rights of the human person",
+      "Civil society is called a 'public society' because people establish relations in common in setting up a commonwealth"
+    ],
+    answer: 0,
+    hint: "Element 1 (CCC 1907) = respect for the person/rights; Element 2 = social well-being & development; Element 3 (CCC 1909) = peace, security by morally acceptable means & legitimate defence!",
+    explanation: "<strong>Element 3 (CCC 1909 — Peace)</strong> defines peace as the stability and security of a just order, presupposing authority ensures security by <strong>morally acceptable means</strong> and serving as the <strong>basis of the right to legitimate personal and collective defence</strong>. (Element 2 calls development 'the epitome of all social duties'; RN 51 calls civil society a 'public society.')"
   },
   {
     id: 42,
     stage: 5,
-    lessonKey: "f_goodman",
-    sprint: true,
-    type: "input",
-    lesson: "👑 BOSS RECALL • A Good Man Is Hard to Find",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the exact name of the <strong>grandmother's hidden cat</strong> whose leap onto Bailey's neck triggers the fatal car crash!",
-    placeholder: "Type the cat's exact name...",
-    acceptedAnswers: ["pitty sing", "pittysing"],
-    displayAnswer: "Pitty Sing",
-    hint: "Two words: sounds like 'Pity' (with double t) + 'Sing'!",
-    explanation: "<strong>Pitty Sing</strong> — the gray-striped cat with a broad white face and orange nose hidden beneath her hippopotamus-head black valise (who ominously rubs against The Misfit's leg at the end!)."
+    lessonKey: "t2_commongood",
+    lesson: "Lesson 7 • Building Common Good (Slide 24)",
+    type: "mcq",
+    prompt: "<strong>GOD-TIER FINE PRINT:</strong> Slide 24 (Building for the Common Good) cites <strong>2 Corinthians 12:9</strong> (<em>\"power is made perfect in weakness\"</em>) and declares <strong>\"All are given their own section of the wall\"</strong> (scientists, workers, educators, legislators, civil society, faith communities). Which CST principle's logic does the slide say this expresses?",
+    options: [
+      "The logic of Subsidiarity — valuing cooperation between generations, peoples, disciplines, and cultures",
+      "The logic of the Technocratic Paradigm — replacing weak human actors with automated systems",
+      "The logic of Fatalistic Avoidance — recognizing no individual can fix global crises",
+      "The logic of Pure Individualism — letting each sector compete separately without collaboration"
+    ],
+    answer: 0,
+    hint: "Every level and sector has its own proper role ('section of the wall') working in cooperation!",
+    explanation: "Slide 24 explicitly states: <em>\"All are given their own section of the wall... This is the <strong>logic of subsidiarity</strong>, which values the cooperation between generations, peoples, disciplines and cultures as the best way for fostering stability, prosperity and peace.\"</em>"
   },
   {
     id: 43,
     stage: 5,
-    lessonKey: "f_sinarapan",
     sprint: true,
-    type: "input",
-    lesson: "👑 BOSS RECALL • Chef Whites Sinarapan",
-    prompt: "<strong>NO CHOICES! ✍️</strong> In <em>Chef Whites Sinarapan</em>, what is the exact <strong>economic term</strong> (one word) for the unaccounted actions of one producer/consumer that adversely affect others (like pollution or species collapse) — the basis for the Pigouvian tax?",
-    placeholder: "Type exact economics term...",
-    acceptedAnswers: ["externalities", "externality"],
-    displayAnswer: "Externalities",
-    hint: "Starts with 'Extern...' — literally 'external' costs pushed onto society/nature!",
-    explanation: "<strong>Externalities</strong> — defined in Baunto's essay as \"the unaccounted actions of one that adversely affect others, in this case the environment,\" which Cambridge economist Arthur Cecile Pigou sought to tax."
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • Gaudium et Spes No. 78",
+    type: "mcq",
+    prompt: "<strong>GOD-TIER FINE PRINT:</strong> According to <strong>Gaudium et Spes No. 78</strong>, peace is rightly called <em>\"an initiative of justice,\"</em> YET it is also called <strong>\"the fruit of love.\"</strong> Why does <em>GS 78</em> say love must go alongside justice?",
+    options: [
+      "Because love goes beyond what justice alone can provide — safeguarding personal well-being, freely and trustingly sharing inner spirits and talents, and practicing brotherhood",
+      "Because justice is optional whenever people display emotional kindness toward their neighbors",
+      "Because peace is strictly a balance of power between armed enemies enforced by dictatorship",
+      "Because justice applies only to courts while love applies only inside private prayer"
+    ],
+    answer: 0,
+    hint: "Look closely: GS 78 rejects peace as mere balance of power or dictatorship, and says love goes BEYOND what justice alone provides.",
+    explanation: "<strong>Gaudium et Spes No. 78</strong> insists peace is not mere absence of war, balance of power, or dictatorship: it is an <strong>'initiative of justice'</strong> AND the <strong>'fruit of love, which goes beyond what justice alone can provide'</strong> — requiring respect for dignity, sharing talents trustingly, and studied brotherhood."
   },
   {
     id: 44,
     stage: 5,
-    lessonKey: "l12",
-    sprint: false,
-    type: "match",
-    lesson: "👑 BOSS MATCH • Lesson 1–2 Specialized Plots",
-    prompt: "<strong>ZERO-MISTAKE BOSS MATCH!</strong> Pair all 4 non-traditional plot structures from Lesson 1–2 with their exact wording:",
-    pairs: [
-      { left: "Kishontenketsu", right: "4-part (Intro, Dev, Twist, Conclusion); parts may feel like separate stories" },
-      { left: "Hanging-End", right: "Abruptly concludes at or just after the climax" },
-      { left: "Episodic Plot", right: "Succession of rising and falling actions in longer stories" },
-      { left: "Montage", right: "Separate \"clips\" contribute to a single plot" }
+    lessonKey: "t2_stewardship",
+    lesson: "Lesson 9 • 5 Central Themes of Laudato Si'",
+    type: "multi",
+    prompt: "<strong>GOD-TIER COMBO:</strong> Select ALL <strong>FIVE (5)</strong> exact Central Themes of <em>Laudato Si'</em> presented in the Stewardship deck:",
+    options: [
+      "Everything is connected (Web of Life & Global Domino Effect)",
+      "The cry of the earth and the cry of the poor are one",
+      "Integral Ecology (environmental, economic, political, cultural angles)",
+      "Ecological Conversion (moving from 'consumers' to active 'stewards')",
+      "Critique of the Technocratic Paradigm (and throwaway culture)",
+      "Absolute Dominion without Ecological Limits",
+      "Separation of Climate Action from Social Poverty"
     ],
-    hint: "4-part = Kishontenketsu; stops at climax = Hanging-End; repeated rises/falls = Episodic; clips = Montage!",
-    explanation: "All 4 specialized plot structures locked in! (Plus <strong>Hero's Journey</strong>: equilibrium → adventures there and back; and <strong>Flat Plot</strong>: Point A to B with minimal tension/conflict.)"
+    answers: [0, 1, 2, 3, 4],
+    hint: "Reject the 2 anti-Laudato Si' claims — select the 5 exact themes from Pope Francis's encyclical!",
+    explanation: "The 5 Central Themes of <em>Laudato Si'</em> ('Praise Be to You') are: (1) <strong>Everything is connected</strong>, (2) <strong>The cry of the earth and the cry of the poor are one</strong>, (3) <strong>Integral Ecology</strong>, (4) <strong>Ecological Conversion</strong> (consumers ➜ stewards), and (5) <strong>Critique of the Technocratic Paradigm</strong>."
   },
   {
     id: 45,
     stage: 5,
-    lessonKey: "f_sinarapan",
-    sprint: false,
-    type: "order",
-    lesson: "👑 BOSS SEQUENCE • Pusän Fermentation Steps",
-    prompt: "<strong>EXACT RECIPE SEQUENCE!</strong> Tap Assad Baunto's <strong>pusän fermentation workflow</strong> in exact chronological order from Step 1 to Step 5!",
-    items: [
-      "Wash fresh sinarapan in a strainer and drain for about 5 minutes",
-      "Stir in salt, julienned ginger (unusual for purists), and moral fiber to prevent mold",
-      "Boil container & lid ~8 minutes to sterilize, let dry, seal tightly, and ferment at least 4 days in a cool dark place",
-      "On Day 4, remove greyish liquid and press surface with a fork to drain water completely",
-      "Sprinkle 3 tbsp salt on top, ferment 3 more days (1 week total), drain, then store in fridge"
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Solidarity Roots & Concrete Expressions",
+    type: "mcq",
+    prompt: "<strong>GOD-TIER FINE PRINT:</strong> Learning Content 9 notes that St. John Paul II's blunt assertion <em>\"Solidarity is undoubtedly a Christian virtue\"</em> reflects his <strong>Polish background</strong>. Which list includes concrete forms of solidarity explicitly named in that handout?",
+    options: [
+      "Personal decisions, government decisions, economic decisions, public demonstrations by the poor, and the sacrifice of all forms of imperialism",
+      "Silent resignation, private wealth accumulation, military imperialism, and avoiding public protests",
+      "Strictly liturgical prayers inside parishes with zero involvement in government or economic policy",
+      "Eliminating all local institutions so one global corporation manages all resources"
     ],
-    hint: "Wash/drain 5m → mix salt/ginger/moral fiber → sterilize 8m & ferment 4 days → remove greyish liquid w/ fork → 3 tbsp salt + 3 more days!",
-    explanation: "Total fermentation = <strong>1 week (4 days + 3 days)</strong>: wash/drain 5 min → salt + ginger + moral fiber → boil jar 8 min & ferment ≥4 days → remove greyish liquid & fork-press → sprinkle 3 tbsp salt & ferment 3 more days → store in fridge!"
+    answer: 0,
+    hint: "Notice two surprisingly bold examples right in the handout: 'public demonstrations by the poor' and 'sacrifice of all forms of imperialism'!",
+    explanation: "Learning Content 9 states that solidarity reflects <strong>Pope John Paul II's Polish background</strong> and takes concrete shape in personal, government, and economic decisions — explicitly including <strong>public demonstrations by the poor</strong> and the <strong>sacrifice of all forms of imperialism</strong>."
   },
   {
     id: 46,
     stage: 5,
-    lessonKey: "l45",
-    sprint: false,
-    type: "order",
-    lesson: "👑 BOSS SEQUENCE • Lesson 4–5 Writing Fiction",
-    prompt: "<strong>EXACT 5-STEP ORDER!</strong> Arrange Lesson 4–5's <strong>\"How to Write Fiction\"</strong> process from Step 1 to Step 5!",
-    items: [
-      "Choose a \"What If?\" moment",
-      "Create a vivid, yet brief, snapshot",
-      "Condense a full story arc into a few impactful sentences",
-      "Make every single word have an impact",
-      "Refine the story to have lasting impact"
+    lessonKey: "t2_work",
+    lesson: "Lesson 8 • Five Major Principles on Labor & Work",
+    type: "multi",
+    prompt: "<strong>GOD-TIER COMBO:</strong> Select ALL <strong>FIVE (5)</strong> Major Principles on Labor & Work taught in Lesson 8 (CST Notes p. 14):",
+    options: [
+      "Primacy of the Human Person over Profit (CCC 2426–2428)",
+      "Right to Work & Meaningful Employment (GS 67)",
+      "Just Wages supporting human dignity (CCC 2434)",
+      "Worker's Rights & Participation (including vital role of worker unions)",
+      "Solidarity & Common Good (working conditions affect flourishing)",
+      "Workers as Expendable Economic Resources",
+      "Profit Maximization Above Safety"
     ],
-    hint: "'What If?' spark → vivid brief snapshot → condense full arc → every single word impacts → refine for lasting impact!",
-    explanation: "Exact Lesson 4–5 sequence: <strong>1. 'What If?' moment → 2. Vivid brief snapshot → 3. Condense full story arc → 4. Every single word has impact → 5. Refine for lasting impact</strong>."
+    answers: [0, 1, 2, 3, 4],
+    hint: "Pick the 5 human-centered CST labor principles and reject the 2 exploitative traps!",
+    explanation: "Lesson 8's 5 Major Labor Principles are: (1) <strong>Primacy of the Human Person over Profit</strong>, (2) <strong>Right to Work & Meaningful Employment</strong>, (3) <strong>Just Wages</strong>, (4) <strong>Worker's Rights & Participation</strong> (workers are not expendable; unions defend their rights), and (5) <strong>Solidarity & Common Good</strong>."
   },
   {
     id: 47,
     stage: 5,
-    lessonKey: "l7",
-    sprint: false,
-    type: "mcq",
-    lesson: "👑 BOSS SNIPER • Topic 7 Types of Profiles & Sources",
-    prompt: "<strong>DOUBLE DISTINCTION!</strong> Under Jacqi Banaszynski (<em>Profiles in Journalism</em>, cited in Sabanpan-Yu 2016) & Topic 7's research guide, which statement is <strong>100% accurate</strong>?",
-    options: [
-      "A Niche Profile is ≤1,000 words written quickly about someone in the news (e.g., a Pulitzer winner's education & past works); a Paragraph Profile is 1–2 paragraphs inside a larger story; for a deceased subject, use diaries, journals, and correspondence",
-      "A Cradle-to-Current Profile is ≤1,000 words about a deceased subject; a Niche Profile covers a person's entire life up to the present; a Thematic arrangement is simpler and easier to outline than Chronological",
-      "A Paragraph Profile is written from one meeting like an Interview Story; a Niche Profile requires no background info; for a famous public figure, avoid reading their biography to stay original",
-      "Cradle-to-Current Profiles exclude fact-checking; Thematic arrangement is strictly linear and works best with an interview format"
+    lessonKey: "t2_family",
+    lesson: "Lesson 6 • Four Arenas of Participation",
+    type: "match",
+    prompt: "<strong>GOD-TIER ZERO-MISTAKE MATCH:</strong> Pair each of Lesson 6's <strong>4 Arenas of Participation</strong> with its EXACT concrete examples from CST Notes!",
+    pairs: [
+      { left: "Family Arena", right: "Sharing household decisions & responsibilities, caring for grandparents, respecting each other" },
+      { left: "School Arena", right: "Joining student organizations & respectfully speaking up on school policies" },
+      { left: "Barangay & Parish Arena", right: "Joining SK (Sangguniang Kabataan), outreach volunteering, attending assemblies" },
+      { left: "Nation Arena", right: "Informed voting, responsible social media use, honest taxes, care of public goods" }
     ],
-    answer: 0,
-    hint: "Niche = ≤1,000 words + news figure; Paragraph = 1–2 paragraphs in a larger story; Deceased = diaries, journals & correspondence!",
-    explanation: "Every single Topic 7 nuance nailed: <strong>Niche Profile</strong> (≤1,000 words, someone in the news + background like Pulitzer winner's education/works), <strong>Paragraph Profile</strong> (1–2 paragraphs, part of larger story), <strong>Cradle-to-Current</strong> (entire life up to present, heavy research/fact-checking), deceased sources = <strong>diaries, journals, correspondence</strong>, and <strong>Thematic</strong> is explicitly described as <strong>\"tricky to outline.\"</strong>"
+    hint: "Match grandparents ➜ Family; orgs/policies ➜ School; SK/outreach ➜ Barangay & Parish; voting/taxes/social media ➜ Nation.",
+    explanation: "Participation is BOTH a <strong>Right</strong> and a <strong>Duty</strong> practiced across four widening circles: <strong>Family</strong>, <strong>School</strong>, <strong>Barangay & Parish</strong> (SK, outreach, assemblies), and <strong>Nation</strong> (informed voting, honest taxes, responsible social media, care of public goods)."
   },
   {
     id: 48,
     stage: 5,
-    lessonKey: "l8",
-    sprint: false,
-    type: "input",
-    lesson: "👑 BOSS RECALL • Lesson 8 Literary Reportage",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the full name of the writer cited in parentheses next to Lesson 8's definition of <strong>Literary Reportage / Immersion Journalism</strong> (<em>\"more than 'news,' but 'stories'\"</em>, built from scenes, POV, dialogue, and details):",
-    placeholder: "Type writer's full name...",
-    acceptedAnswers: ["tom wolfe", "wolfe"],
-    displayAnswer: "Tom Wolfe",
-    hint: "First name Tom, surname sounds like a howling forest animal 🐺!",
-    explanation: "<strong>Tom Wolfe</strong> is cited in Lesson 8 beside Literary Reportage / Immersion Journalism — narrating accurate events with fictional/poetic elements (<strong>scenes, POV, dialogue, details</strong>) to become \"more than 'news,' but 'stories.'\""
+    sprint: true,
+    lessonKey: "t2_conflict",
+    lesson: "Lesson 11 • Mindanao Conflict Cross-Check",
+    type: "match",
+    prompt: "<strong>GOD-TIER ZERO-MISTAKE MATCH:</strong> Pair each exact Mindanao conflict term from Learning Content 5 with its precise historical/conceptual identity!",
+    pairs: [
+      { left: "Jabidah Massacre", right: "Killing of Muslim military trainees by gov't forces during Pres. Marcos's time (political oppression)" },
+      { left: "Ilaga", right: "Armed group Christians saw as defenders, while Muslims saw them facilitating systemic land grabbing" },
+      { left: "MNLF & MILF", right: "Groups Muslims saw as Bangsamoro freedom fighters, while Christians viewed them as rebels/vested interests" },
+      { left: "Maute Group", right: "Extremist IS-linked fundamentalist group that spread violence in Marawi City" }
+    ],
+    hint: "Jabidah = Marcos-era trainees; Ilaga = Christian-linked group; MNLF/MILF = Bangsamoro struggle; Maute = Marawi City.",
+    explanation: "Learning Content 5 unpacks these four flashpoints to show how Christians and Muslims narrate the same Mindanao history through contrasting lenses of Land, Politics, Armed Struggle, and Ideology."
   },
   {
     id: 49,
     stage: 5,
-    lessonKey: "l10",
-    sprint: false,
-    type: "multi",
-    lesson: "👑 BOSS COMBO • Topic 10 All 7 Writing Techniques",
-    prompt: "<strong>FINAL COMBO CHECK!</strong> Topic 10 lists <strong>7 Writing Considerations & Techniques for Food Writing</strong>. Select ALL <strong>5 valid techniques</strong> below and SKIP the 2 fake distractors!",
+    lessonKey: "t2_peace",
+    lesson: "Lesson 11 • Religious Pluralism vs. Interreligious Dialogue",
+    type: "mcq",
+    prompt: "<strong>GOD-TIER DISTINCTION:</strong> How does Learning Content 5 draw the exact line between <strong>Religious Pluralism</strong> and <strong>Interreligious Dialogue</strong> — and what extra nuance does it add inside Theological Exchange?",
     options: [
-      "Finding a story (memories, people, traditions, issues beyond food)",
-      "Establishing a focus (what readers should learn, discover, or appreciate)",
-      "Gathering information (observation, interviews, credible references)",
-      "Considering the audience (explain unfamiliar food terms & background)",
-      "Establishing significance (cultural, historical, or social importance)",
-      "Enforcing a strict 1,000-word Niche cap",
-      "Replacing all sensory adjectives with restaurant star ratings"
+      "Religious pluralism is having a healthy attitude and respecting other religions; Interreligious dialogue is being ready to PROFESS that openly — and Theological Exchange notes that even INTRA-religious differences exist within a single religion",
+      "Religious pluralism rejects all faith commitments, while Interreligious dialogue requires merging all religions into one universal church",
+      "Religious pluralism applies only to Christian denominations, while Interreligious dialogue applies only to political peace treaties",
+      "They are completely identical synonyms with no difference between inner attitude and open profession"
     ],
-    answers: [0, 1, 2, 3, 4],
-    hint: "Pick the 5 authentic Topic 10 Food Writing techniques (the other 2 of the 7 are Using sensory details & Incorporating storytelling)!",
-    explanation: "All 7 Topic 10 Techniques: <strong>1. Finding a story, 2. Establishing a focus, 3. Using sensory details, 4. Incorporating storytelling, 5. Gathering information, 6. Considering the audience, 7. Establishing significance</strong>!"
+    answer: 0,
+    hint: "Look for the key verb 'profess' AND the note about 'intra-religious' differences!",
+    explanation: "Learning Content 5 explains: having a healthy, respectful attitude toward other faiths is <strong>religious pluralism</strong>, whereas being ready to <strong>profess</strong> that openly is <strong>interreligious dialogue</strong>. Under Theological Exchange, it also notes that <strong>intra-religious</strong> differences exist even within a single religion."
   },
   {
     id: 50,
     stage: 5,
-    lessonKey: "f_goodman",
-    sprint: false,
-    type: "mcq",
-    lesson: "👑 FINAL CROWN SYNTHESIS • All 3 Focus Texts",
-    prompt: "<strong>ULTIMATE CROSS-TEXT FINAL BOSS!! 👑</strong> Which comparative analysis across ALL THREE full focus texts (<em>A Good Man Is Hard to Find</em>, <em>Chay Ko</em>, and <em>Chef Whites Sinarapan</em>) contains <strong>ZERO factual errors</strong>?",
-    options: [
-      "O'Connor exposes hollow nostalgia when the grandmother's grace comes only at gunpoint (\"shoot her every minute of her life\"); Tan honors quiet endurance in Ahma (born 1893, died Sept. 30, 1990 at 97); Baunto turns a shirtless kitchen experiment into an indictment of human entitlement (\"Consume with conscience\")",
-      "O'Connor sets her crash in east Tennessee outside Timothy; Tan's Ahma was an ordained nun who founded Che Wan Temple in 1959; Baunto praises Palau's Pigouvian tax on galunggong",
-      "O'Connor's Misfit confesses he killed his father in 1919; Tan's Ahma refused to serve meat to her Catholic grandchildren; Baunto proves 1 kg of sinarapan takes only 4 days to become pusän",
-      "O'Connor's grandmother wears a green kerchief like rabbit ears; Tan's Uncle Julio ran Po Lian Temple in 2010; Baunto says Maguindanaon call sinarapan tabyos"
+    lessonKey: "t2_solidarity",
+    lesson: "Lesson 10 • Supreme Synthesis of Encyclicals",
+    type: "match",
+    prompt: "<strong>FINAL BOSS ZERO-MISTAKE MATCH:</strong> Pair each landmark Term 2 Church document with its EXACT flagship teaching from your LDP 3 handouts!",
+    pairs: [
+      { left: "Rerum Novarum (RN 51)", right: "Civil society exists for the common good — a 'public society' setting up a commonwealth (quoting Aquinas)" },
+      { left: "Laborem Exercens (1981)", right: "'Work exists for the human person' — rooting labor's dignity in the subjective worker" },
+      { left: "Sollicitudo Rei Socialis (1987)", right: "'Structures of sin' & solidarity as firm, persevering commitment because all are responsible for all" },
+      { left: "Laudato Si' (2015)", right: "Integral ecology, 3 intertwined relationships (God, neighbor, earth) & cry of earth/poor as one" }
     ],
-    answer: 0,
-    hint: "Check every single detail carefully — the 3 wrong options each pack sneaky factual traps from all three texts!",
-    explanation: "<strong>CROWN CLAIMED!! 👑</strong> Option A is 100% airtight across all 3 texts! (Traps dodged: crash was in Georgia outside Toombsboro, not Tennessee; Ahma was a lay <em>chay ko</em>, served meat cooked separately, Po Lian cared for by Uncle Jose & Auntie Pinhua; Misfit's daddy died of 1919 flu; pusän takes 7 days; Maguindanaon call it <em>uyap</em>, Bicolano call it <em>tabyos</em>!)"
+    hint: "RN 51 = public society/commonwealth; Laborem = work; Sollicitudo = structures of sin & solidarity; Laudato Si' = integral ecology!",
+    explanation: "BOSS CLEARED!! Knowing these 4 landmark encyclicals — <strong>Rerum Novarum (RN 51)</strong>, <strong>Laborem Exercens (1981)</strong>, <strong>Sollicitudo Rei Socialis (1987)</strong>, and <strong>Laudato Si' (2015)</strong> — ties together the entire Term 2 Leadership Development Program!"
   }
 ];
 
 /* ==========================================================================
-   COMPREHENSIVE STUDY GUIDE / FULL TEXTS & HANDOUTS INFO SHEET (10 CARDS)
-   ========================================================================== */
-window.STUDY_NOTES = [
-  {
-    key: "l12",
-    title: "Lesson 1–2: Fiction: Definition & Elements",
-    badge: "Notes P. 1–2",
-    color: "#ff2e93",
-    bullets: [
-      "<strong>Fiction:</strong> Prose narrative from writer's imagination; reshapes experiences to explore truths about people and the world.",
-      "<strong>Character:</strong> Protagonist (main), Antagonist (adversary), Round (rich/complex/interesting), Flat (lacks depth/static).",
-      "<strong>Point of View:</strong> <strong>1st Person</strong> ('I', most personal), <strong>2nd Person</strong> (reader as main character), <strong>3rd Person Limited</strong> (1 character's perspective), <strong>3rd Person Omniscient</strong> (thoughts & perspectives of multiple characters simultaneously).",
-      "<strong>Setting:</strong> Time period and location; shapes plot, characters, and theme.",
-      "<strong>Traditional 5-Part Plot:</strong> Exposition → Rising Action → Climax → Falling Action → Denouement/Resolution.",
-      "<strong>Other Plot Structures:</strong> <strong>Hero's Journey</strong> (equilibrium → adventures there and back), <strong>Episodic Plot</strong> (succession of rising & falling actions in longer stories), <strong>Kishontenketsu</strong> (4-part: Intro, Development, Twist, Conclusion — parts may feel like separate stories), <strong>Flat Plot</strong> (Point A to B without much tension/conflict), <strong>Hanging-End</strong> (abruptly ends at or just after climax), <strong>Montage</strong> (separate 'clips' contributing to one plot).",
-      "<strong>Conflict:</strong> Person vs Nature, Person vs Person, Person vs Society, Person vs Self (internal turmoil).",
-      "<strong>5 Theme Examples (Page 2):</strong> Power of Nature, Traumatic Effects of War, Man's Inner Struggle, Serving Justice, Survival of the Fittest (themes are implicit/hidden).",
-      "<strong>Focus Texts (Lesson 2):</strong> <em>Dead Stars</em> by Paz Marquez Benitez &amp; <em>Araby</em> by James Joyce."
-    ]
-  },
-  {
-    key: "l3",
-    title: "Lesson 3: Forms of Fiction (Story Lengths)",
-    badge: "Notes P. 3",
-    color: "#ff7b00",
-    bullets: [
-      "<strong>Microfiction:</strong> <strong>100 words or less</strong> (tiny subset of Flash Fiction).",
-      "<strong>Flash Fiction:</strong> <strong>100 – 1,500 words</strong> — explicitly labeled the <em>\"Shortest of the main four terms. Most debated of the terms\"</em> (competing ceilings: 500, 750, 1,000, or 1,500 words).",
-      "<strong>Short Story:</strong> <strong>1,000 – 10,000 words</strong> (second shortest of the main four terms).",
-      "<strong>Novelette:</strong> <strong>7,500 – 20,000 words</strong> (short novella — overlaps Novella!).",
-      "<strong>Novella:</strong> <strong>7,000 – 50,000 words</strong> (second longest of the main four terms; shorter novel).",
-      "<strong>Novel:</strong> <strong>40,000 – 120,000 words</strong> (longest of the four main terms; genre influences word count)."
-    ]
-  },
-  {
-    key: "l35",
-    title: "Lesson 3.5: Types of Fiction",
-    badge: "Notes P. 4",
-    color: "#ca8a04",
-    bullets: [
-      "<strong>Literary Fiction:</strong> Takes place in the <em>world we know</em>; mostly modern day with <strong>\"slice-of-life\"</strong> storytelling; realistic, down-to-earth, relatable characters.",
-      "<strong>Action/Adventure Fiction (\"Man Lit\"):</strong> Tough-as-nails heroes, high-stakes conflicts, exotic locales, and an explosive climax.",
-      "<strong>Speculative Fiction:</strong> Includes elements which are <em>not of the world we know</em>.",
-      "<strong>Horror:</strong> Main objective is to scare the reader through unsettling elements.",
-      "<strong>Crime Fiction:</strong> Centres on criminal acts and <strong>especially on the investigation</strong>.",
-      "<strong>Romance:</strong> Taps into the basic human desire to be loved; characterized by an emotionally satisfying ending."
-    ]
-  },
-  {
-    key: "l45",
-    title: "Lesson 4–5: Flash Fiction & Irony",
-    badge: "Notes P. 5",
-    color: "#9333ea",
-    bullets: [
-      "<strong>Flash Fiction Aliases (4):</strong> Sudden fiction, short-short stories, microfiction, microstories.",
-      "<strong>3 Characteristics:</strong> <strong>Brevity</strong> (~6 to 1,000 words), <strong>Complete Plot</strong> (beginning, middle, end), <strong>Surprise</strong> (twist ending or unexpected last line).",
-      "<strong>How to Write Flash Fiction (6 Rules):</strong> 1. Strong Imagery, 2. Stick to one moment, 3. One or Two Characters, 4. <strong>First-person POV</strong>, 5. Surprise Reader, 6. Make Good Use of Your Title.",
-      "<strong>5 Ways to Make Characters Interesting:</strong> Play against stereotypes, Give your character a secret, Lower their inhibitions, Make them proactive, Choose a different main character.",
-      "<strong>3 Types of Irony:</strong> <strong>Verbal</strong> (said vs intended), <strong>Dramatic</strong> (character believes vs audience/others know), <strong>Situational</strong> (expected vs what actually happens).",
-      "<strong>How to Write Fiction (Exact 5 Steps):</strong> 1. Choose a \"What If?\" moment → 2. Create a vivid, yet brief, snapshot → 3. Condense a full story arc into a few impactful sentences → 4. Make every single word have an impact → 5. Refine the story to have lasting impact."
-    ]
-  },
-  {
-    key: "f_goodman",
-    title: "Full Text (L5): A Good Man Is Hard to Find — Flannery O'Connor",
-    badge: "13 Pages • 1953",
-    color: "#dc2626",
-    bullets: [
-      "<strong>Source & Setup:</strong> Published in <em>The Avon Book of Modern Writing</em> (<strong>1953</strong>). Grandmother lives with her only son <strong>Bailey</strong> (bald, reading orange sports section of the <em>Journal</em>); doesn't want to go to <strong>Florida</strong> — wants <strong>east Tennessee</strong>. Warns about <strong>The Misfit</strong> escaped from the Federal Pen.",
-      "<strong>Family Cast:</strong> <strong>Children's mother</strong> (slacks, face \"broad and innocent as a cabbage\", green head-kerchief like rabbit's ears, feeding baby apricots from jar); <strong>John Wesley</strong> (8, stocky, glasses — says he'd smack The Misfit's face, calls Tennessee a \"hillbilly dumping ground\"); <strong>June Star</strong> (yellow hair, \"naturally curly\", rude & brash); baby.",
-      "<strong>Departure & Vanity Foreshadowing:</strong> Left <strong>Atlanta at 8:45</strong>, mileage <strong>55890</strong> (20 min to outskirts; 55 mph limit). Grandmother smuggles <strong>Pitty Sing</strong> (gray-striped cat, white face, orange nose) under her hippopotamus-head black valise so he won't brush a gas burner and asphyxiate himself. Wears <strong>navy straw sailor hat with white violets, white organdy cuffs, purple cloth violet sachet</strong> so <em>\"anyone seeing her dead on the highway would know at once that she was a lady.\"</em>",
-      "<strong>Road Details & Suitor Story:</strong> Cotton field with 5–6 fenced graves (\"Gone With the Wind\"); eats peanut butter sandwich & olive; cloud game (cow vs automobile). Recalls suitor <strong>Mr. Edgar Atkins Teagarden</strong> (Jasper, Georgia) who left Saturday watermelons carved <strong>E. A. T.</strong>, bought <strong>Coca-Cola stock</strong> early, and died wealthy.",
-      "<strong>The Tower (outside Timothy):</strong> Run by fat veteran <strong>Red Sammy Butts</strong>; gray monkey chained to a chinaberry tree biting fleas like a delicacy. Mother puts dimes in nickelodeon for <em>\"The Tennessee Waltz\"</em> and June Star's tap dance. Red Sammy brags he let two men in a beat-up <strong>Chrysler</strong> charge gas; grandmother calls him \"a good man\" → title line: <em>\"A good man is hard to find.\"</em> Grandmother blames <strong>Europe</strong>; Red Sam's cynical wife (carries 5 plates without tray) glares at him: <em>\"It isn't a soul in this green world of God's that you can trust.\"</em>",
-      "<strong>The Lie & Crash (outside Toombsboro):</strong> Grandmother lies about a plantation with 6 white columns, a <strong>secret panel</strong>, and family silver hidden from <strong>Sherman</strong>. Kids scream & kick Bailey's kidney → turns down dirt road 1 mile back. Grandmother suddenly realizes <strong>the house is in Tennessee, not Georgia!</strong> Her embarrassed jump upsets the valise → <strong>Pitty Sing</strong> jumps on Bailey's neck → car flips <strong>once</strong> into gulch. Mother cuts face & breaks shoulder; June Star sighs: <em>\"But nobody's killed.\"</em>",
-      "<strong>The Misfit's Crew:</strong> Arrive in a <strong>big black battered hearse-like automobile</strong> (death symbol). <strong>Bobby Lee</strong> (fat, red sweatshirt with silver stallion; June Star says \"reminds me of a pig\"), <strong>Hiram</strong> (khaki pants, blue striped coat, gray hat pulled low), <strong>The Misfit</strong> (silver-rimmed spectacles / scholarly look, bare-chested, tight jeans, tan & white shoes, no socks). Grandmother seals their fate by shrieking: <em>\"You're The Misfit!\"</em>",
-      "<strong>Woods Executions & Shirt Symbol:</strong> First <strong>Bailey & John Wesley</strong> shot (2 shots); Bobby Lee drags back Bailey's <strong>yellow shirt with bright blue parrots</strong>, which The Misfit puts on (grandmother can't name what it reminds her of). Next mother, baby, & June Star shot (scream + shot, then 2 shots). Woods gape \"like a dark open mouth\"; cloudless, sunless sky.",
-      "<strong>The Misfit's Philosophy & Name:</strong> Former gospel singer, soldier, twice married, undertaker, railroad worker. Penitentiary (\"buried alive\") never showed him his papers; head-doctor accused him of killing his daddy (Misfit insists daddy died in <strong>1919 of epidemic flu</strong>, buried at <strong>Mount Hopewell Baptist churchyard</strong>). Calls himself <strong>The Misfit</strong> because <em>\"I can't make what all I done wrong fit what all I gone through in punishment\"</em> (signs everything). Says <strong>\"Jesus thrown everything off balance\"</strong> by raising the dead — either throw away everything to follow Him, or <strong>\"No pleasure but meanness.\"</strong> Tells her <em>\"there never was a body that give the undertaker a tip.\"</em>",
-      "<strong>Moment of Grace & Ending:</strong> Grandmother mumbles <em>\"Maybe He didn't raise the dead,\"</em> then her head clears — seeing his agonized face she murmurs <em>\"Why you're one of my babies. You're one of my own children!\"</em> and touches his shoulder. He recoils as if snake-bitten, shoots her <strong>three times through the chest</strong>. She dies <strong>legs crossed like a child's, smiling at the cloudless sky</strong>. Cleaning his glasses (pale, red-rimmed, defenseless eyes), he picks up <strong>Pitty Sing</strong> and concludes: <em>\"She would of been a good woman, if it had been somebody there to shoot her every minute of her life\"</em> → <em>\"Shut up, Bobby Lee. It's no real pleasure in life.\"</em>"
-    ]
-  },
-  {
-    key: "l7",
-    title: "Topic 7: Types of Biographical Narratives (Full Handout)",
-    badge: "Pages 9–12",
-    color: "#0284c7",
-    bullets: [
-      "<strong>Biography Basics:</strong> Greek <em>bios</em> (life) + <em>gráphein</em> (writing). Quote via <strong>Harmon &amp; Holman</strong>: <strong>Dryden</strong> called it <em>\"the history of particular men's lives\"</em> (handout prints 1863). Accurate life history from birth to death + interpretation offering a unified impression.",
-      "<strong>Full-Length Biography:</strong> Entirety of life from <strong>\"womb to tomb\"</strong>; usually includes a <strong>family tree</strong> and <strong>chronology of milestones</strong> in appendices. Subtypes: <strong>Popular Biography</strong> (focuses on controversies to entertain; e.g., Kris Aquino) vs. <strong>Historical &amp; Literary Biography</strong> (involves <strong>poetic truths</strong> as overall motif; e.g., <strong>Nick Joaquin's <em>A Question of Heroes</em></strong>, basis for <em>Heneral Luna</em> &amp; <em>Goyo</em>).",
-      "<strong>Profile:</strong> <strong>Peter Jacobi</strong> quote: <em>\"Cities can be profiled. So can streets... Mostly, however, we profile people.\"</em> Shorter than a full bio; concentrates on a <strong>single aspect / achievements</strong>. Examples: <em>Chay Ko</em> (Michael Tan), <em>Buhay Pa Kami: Dispatches from Marawi</em> (<strong>Jeff Canoy</strong>).",
-      "<strong>Character Sketch:</strong> Compared to an artist's rendition of <strong>Belle</strong> (Disney); gives a dimension to character by <strong>looking from afar</strong> or <strong>highlighting a singular trait</strong>.",
-      "<strong>Interview Story:</strong> Typical newspaper/magazine article length from as little as <strong>one meeting</strong>; vivid description, narration, dialogue, telling details. Example: <strong><em>Bodhisattva, Baby</em> by Sarge Lacuesta</strong> (aging bar musician).",
-      "<strong>A Profile in Depth:</strong> Neither biography nor autobiography (focused on achievements); aims to <strong>inform, educate, and entertain</strong> (humorous or serious tone). Opening sets scene (e.g., physical description of the man driving weekly to <strong>south of Cebu</strong> training elementary teachers). Finished profile tells <strong>4 things</strong>: (1) what he actually does, (2) how he got started, (3) why he's so involved, (4) how others see him &amp; his work.",
-      "<strong>Interview &amp; Craft Tips:</strong> Describing the subject's <strong>living room</strong> reveals if cultured or rich. Record + take backup notes; if NOT recording, <strong>stop the interview and read back</strong> full quotes for accuracy. Encode notes ASAP. Proverb: <em>\"Curiosity killed the cat, but satisfaction brought it back.\"</em>",
-      "<strong>3 Types of Profiles — Jacqi Banaszynski (<em>Profiles in Journalism</em>, cited in Sabanpan-Yu, 2016):</strong> (1) <strong>Cradle-to-Current</strong> (entire life up to present; heavy research &amp; fact-checking), (2) <strong>Niche Profile</strong> (<strong>≤1,000 words</strong>, written quickly about someone in the news + key background, e.g., Pulitzer winner's education/works), (3) <strong>Paragraph Profile</strong> (brief <strong>1–2 paragraphs</strong> of essential achievements/significance inside a larger story).",
-      "<strong>Sabanpan-Yu (2016) — 6 Interview Questions:</strong> Defining moments? Significant accomplishments? Fears? Hardships? Inspirations? What do you consider important in life? (Deceased subjects → <strong>diaries, journals, correspondence</strong>; famous public figures → read their <strong>biography</strong>.)",
-      "<strong>Narrative Arc &amp; Organization:</strong> 4-part arc: <strong>Inciting incident → Conflict (setbacks/obstacles) → Turning point &amp; climax → Resolution</strong>. 2 arrangements: <strong>Chronological</strong> (simple, linear, fits interview format) vs. <strong>Thematic</strong> (revolves around a theme, <strong>tricky to outline</strong>). References: Aguila/Galan/Wigley (2017), Burroway (2007), Sabanpan-Yu (2015), Tan (2017)."
-    ]
-  },
-  {
-    key: "f_chayko",
-    title: "Full Text (T7): Chay Ko — Michael Tan",
-    badge: "8 Pages • 2017",
-    color: "#db2777",
-    bullets: [
-      "<strong>Family & Narrator:</strong> Author <strong>Michael Tan</strong> &amp; sister born/raised in Manila. Father <strong>Julio</strong> grew up in Davao, left late 1930s to study in <strong>Shanghai</strong>, returned <strong>1947</strong> to Manila. First plane ride at <strong>age 5</strong> to visit paternal grandmother (<strong>Ahma</strong>). Graduated <strong>UP Diliman (1977)</strong>; first job at Catholic Church's <strong>MISSA</strong> (Mindanao Secretariat of Social Action) in Davao — walked 2 blocks to Ahma's home twice a month.",
-      "<strong>Po Lian Temple & Davao Landmarks:</strong> <strong>Po Lian (Treasured Lotus)</strong> Buddhist temple administered by Ahma for <strong>&gt;30 years</strong>. On <strong>Quirino Avenue</strong> (formerly <strong>Jacinto Extension</strong>); old taxi landmark = \"Chinese school\" (<strong>Davao Central High School</strong>), modern landmark = <strong>Gaisano Mall</strong>. Childhood treats: durian, <strong>Merco</strong> ice cream, Talomo Beach, Pearl Farm (Samal), <strong>Davao Insular Hotel</strong>. Teenage boredom: only shopping center was <strong>Aldevinco</strong> (same batik products).",
-      "<strong>Chay Ko & Temple Practices:</strong> Literally <strong>\"a vegetarian woman\"</strong> — devout <strong>lay</strong> Buddhist (NOT an ordained nun), running Po Lian alone with no monks/superiors. Peak days: <strong>1st &amp; 15th of each lunar month</strong> + holy days (chanting <strong>sutras</strong> + vegetarian lunch). Prayed aloud beside supplicants <strong>\"almost like a lawyer interceding for a client in court\"</strong>; called a <strong>\"folk psychologist.\"</strong> Famous story: couple with <strong>9 daughters</strong> got a 10th child (son), then twin girls + 1 more girl = <strong>happy baker's dozen (13)</strong>.",
-      "<strong>Thieu Tsiam & Devotion:</strong> <strong>thieu tsiam</strong> = bamboo tube with sticks numbered <strong>1 to 100</strong>; matching cabinet drawer holds a <strong>4-line verse</strong> Ahma interpreted (business risks, career, migrating to US, bearing sons). For grave cases (like Michael's mother ill in <strong>1965</strong>, given 6 months to live — she survived!), Ahma stood, knelt, and tapped her head on the floor <strong>\"a hundred times each time.\"</strong>",
-      "<strong>Ecumenical Spirit, Loyalty & Syncretism:</strong> Strict vegetarian who cooked/served meat separately for grandchildren; never tried to convert them. Yet in her <strong>70s</strong> in the hospital, reacted with mild anger when a <strong>hospital chaplain</strong> tried to convert her. Local Chinese practiced <strong>religious syncretism</strong> (baptized Catholics like Michael &amp; sister moving seamlessly between Buddhist temple, Catholic mass, and Taoist <em>feng shui</em>/geomancy).",
-      "<strong>Fr. Ari Dy & Cultural Roots:</strong> Jesuit <strong>Fr. Ari Dy</strong> wrote after Michael's <em>Inquirer</em> column: <em>chay ko</em> preserved <strong>southern Fujian</strong> traditions — (1) lay women running temples, (2) <em>thieu tsiam</em>, (3) devotions to <strong>Guan Yin (Goddess of Mercy)</strong>. <strong>kao si</strong> (Minnan Chinese) = <strong>\"reach time\"</strong> (old/about to die). Michael also inspected <strong>ancestral books</strong> in Fujian.",
-      "<strong>Lotus Feet & Widowhood:</strong> Born <strong>1893</strong>; feet bound in <strong>pak kha</strong> (foot-binding / \"lotus feet\"); grew up illiterate. Grandfather first married Filipina <strong>Clara Divino</strong> (died in childbirth). Ahma's eldest child born <strong>1919</strong>; widowed <strong>1928</strong> with <strong>7 children</strong>: 4 stepchildren (<strong>Bienvenido, Antonia, Esperanza/Tita Panching, Narciso</strong>) + 3 biological (<strong>Jose, Julio, Pilar</strong>). Tita Panching married Manuel Generoso Cabaguio (bio: <em>If He Were Here Today</em>, 2007). Survived via brothers' support, <strong>mending clothes</strong>, and working as a <strong>midwife</strong>.",
-      "<strong>Tito Narciso Tragedy:</strong> Ahma breastfed biological son Jose &amp; mestizo son Narciso together (\"one on each breast\"). Narciso <strong>died at 18 after a dental extraction</strong>; folklore blamed <strong>hemophilia</strong> (\"royal pretensions,\" though blood tests were normal), while public-health worker Michael suspected <strong>infection</strong>. Remains transferred in the 1980s.",
-      "<strong>Building Po Lian & Literacy in Her 50s:</strong> Early altar (one Buddha) in a wooden house in <strong>Uyanguren</strong>; community built Po Lian (foundations laid <strong>1959</strong>). Got advice from other <em>chay ko</em>: <strong>Sim Lian Ko</strong> (Che Wan Temple, Manila) &amp; <strong>Siu Yin Ko</strong> (founded Po Chong Temple, Cubao, QC). In her <strong>50s</strong>, learned to <strong>read Chinese</strong>; wrote only her name: surname <strong>Lin</strong> + <strong>ping</strong> (peace). <strong>Tina Chua</strong> (daughter of friend Ngo Siu Kan) recalls Ahma's <strong>panata</strong> (vow): hard-up devotees shouldn't donate money, instead cook/wash dishes to earn <strong>hok</strong> (good fortune).",
-      "<strong>Reaching Time & Legacy:</strong> Hospitalized with pneumonia/coma in <strong>Sept. 1990</strong> (Michael bound for Germany conference); died <strong>Sept. 30, 1990 at age 97</strong>. In <strong>Oct. 2010</strong> (20th anniversary, medical conference), Michael revisited Po Lian (now run by <strong>Uncle Jose &amp; Auntie Pinhua</strong>), saw <strong>sin kiao</strong> (new mainland immigrants), met 1-year-old <strong>RC</strong> (cousin Charlie &amp; Rhea's daughter), and brought his own toddlers 2 months later to Ahma's memorial hall. Ending parallel: legally unmarried Michael let Ahma get her way <strong>\"four times over\"</strong> by taking in 4 children not biologically his own, loving them as she did Tito Narciso."
-    ]
-  },
-  {
-    key: "l8",
-    title: "Lesson 8: Literary Reportage",
-    badge: "Notes P. 7",
-    color: "#7c3aed",
-    bullets: [
-      "<strong>Bystander Narrator:</strong> 1st-person narrator not openly involved in the storyline; self-aware, in conflict with their values, and sees the struggle in others' situations.",
-      "<strong>Importance of Setting (3 Bullets):</strong> (1) Contributes to mood and tone; (2) Places restrictions or opens possibilities; (3) Setting's evolution shows how changing circumstances affect characters. Plus <strong>Setting as a Character</strong> — a memorable place can act as the <strong>antagonist</strong>!",
-      "<strong>Purposes of Time (2 Bullets):</strong> (1) Shapes the types of lives characters can lead and choices they can make; (2) Determines what kind of technology is available.",
-      "<strong>Literary Reportage / Immersion Journalism (Tom Wolfe):</strong> Contested in journalism because it becomes <strong>more than \"news,\" but \"stories.\"</strong> Narrates events accurately using fictional/poetic elements. Writers participate directly and must include <strong>scenes, POV, dialogue, and details</strong>.",
-      "<strong>Focus Text:</strong> <em>A Hanging</em> by George Orwell."
-    ]
-  },
-  {
-    key: "l10",
-    title: "Topic 10: Specialized CNF — Food Writing (Full Handout)",
-    badge: "AdDU Week 8",
-    color: "#059669",
-    bullets: [
-      "<strong>Definition:</strong> Creative nonfiction &amp; literary genre exploring food, cooking, culinary culture, and dining experiences through storytelling — connecting flavors/meals to <strong>memory, heritage, love, and community</strong>.",
-      "<strong>5 Types of Food Writing:</strong> (1) <strong>Food Journalism</strong> (reporting reviews, trends, culinary events, industry news), (2) <strong>Food Criticism</strong> (evaluating taste, presentation, service, ambiance, overall dining experience), (3) <strong>Cookbooks</strong> (instructional recipes + may include personal anecdotes, culinary tips, food histories, cultural insights), (4) <strong>Food Blogs</strong> (online recipes, reviews, stories + photography/videos), (5) <strong>Food Travel Writing</strong> (culinary destinations, local cuisines, food markets, street food).",
-      "<strong>4 Important Aspects + Filipino Examples:</strong>",
-      "• <strong>Subject Matter</strong> (stories beyond taste — history, culture, people): <em>adobo</em> household staple, regional <em>sinigang</em>, street food (<em>isaw, kwek-kwek, fish balls</em>), <em>lechon</em> in celebrations.",
-      "• <strong>Purpose</strong> (what readers learn/feel): <em>adobo</em> as Filipino identity, preserving a traditional <em>Kadayawan</em> dish, Davao delicacies for tourists, awareness of food waste &amp; sustainable cooking.",
-      "• <strong>Language</strong> (sensory appeal — appearance, aroma, texture, taste): Instead of \"The adobo tastes good,\" write <em>\"The tender pork absorbs the rich, savory sauce, while the sharp aroma of garlic, vinegar, and pepper fills the kitchen.\"</em>",
-      "• <strong>Audience</strong> (adapting to readers): <em>durian</em> for tourists, <em>baon</em> (packed meals) for Filipino students, <em>adobo</em> for international readers.",
-      "<strong>7 Writing Considerations &amp; Techniques:</strong> 1. Finding a story, 2. Establishing a focus, 3. Using sensory details (<strong>appearance, aroma, taste, texture, and SOUND</strong>), 4. Incorporating storytelling, 5. Gathering information (observation, interviews, credible references), 6. Considering the audience (explain unfamiliar terms/background), 7. Establishing significance (cultural, historical, social)."
-    ]
-  },
-  {
-    key: "f_sinarapan",
-    title: "Full Text (T11): Chef Whites Sinarapan — Assad Baunto",
-    badge: "5 Pages • Week 8",
-    color: "#0d9488",
-    bullets: [
-      "<strong>Opening Scene:</strong> Jokes about chefs' white uniforms &amp; <strong>toque the height of Sagrada Familia</strong> after frying his favorite <strong>GG fish / galunggong (round scad)</strong> shirtless in sweltering heat — oil splattering like <strong>\"a thousand stabs of basilisk fang in Harry Potter lore.\"</strong> (\"Blame climate change.\")",
-      "<strong>Pusän, Sinarapan & Regional Names:</strong> <strong>Pusän</strong> = Mëranaw delicacy of salted fermented fish made from <strong>sinarapan</strong> (freshwater goby, reputedly smallest edible fish in the world, harvested only in very few areas in <strong>Mindanao &amp; Bicol</strong>). Local names: <strong>Mëranaw = pusän</strong>, <strong>Maguindanaon = uyap</strong>, <strong>Bicolano = tabyos</strong>, <strong>Misamis Oriental = gobi</strong>.",
-      "<strong>Homographs & Scarcity:</strong> Mëranaw love homographs — both <strong>pusän</strong> (live/fresh/fermented fish) and <strong>sëda</strong> (any viand OR fish viand) show linguistic efficiency: <em>\"Anything that moves in Lake Lanao is a meal on the plate.\"</em> Coastal <strong>Malabang</strong> (<strong>74 km south of Marawi City</strong>, Lanao del Sur) is famous for <em>pusän</em> &amp; <strong>bakas</strong> (smoked fish), yet scarcity makes <em>pusän</em> a stratospheric luxury.",
-      "<strong>Biodiversity & Environmental Economics:</strong> <strong>Living Planet Report</strong>: humanity wiped out <strong>68% of global biodiversity in the last 50 years</strong>. High market prices morally let the rich buy species extinction. <strong>Externalities</strong> = unaccounted actions adversely affecting others/environment. <strong>Arthur Cecile Pigou</strong> (Cambridge) → <strong>Pigouvian tax</strong> (failed due to technical + political economy resistance from free-market fanatics). <strong>Ronald Coase (1960, British)</strong> → clear property rights/entitlements. <strong>John Dale (1968, American)</strong> → \"buy and sell of the right to pollute\" (carbon trading). Treaties: <strong>Kyoto Protocol (1997)</strong>, <strong>Copenhagen Deal (2009)</strong>, <strong>Paris Agreement (2015)</strong>.",
-      "<strong>Ecology, Law & Palau Exception:</strong> Sinarapan are a <strong>keystone species</strong> (disproportionately great ecosystem impact; poaching them = \"murdering <strong>Princess Ariel, Ursula</strong>, and their friends\"). A Senate bill declaring sinarapan fish sanctuaries has <strong>languished since 2012</strong>. Quota systems breed corruption (like PH <strong>sugar</strong> and <strong>rice import quota</strong> debacles) — sole exception: <strong>Palau (1,522 km east)</strong>, which strictly enforces permits &amp; sanctuaries.",
-      "<strong>Self-Indictment & Talking Fish:</strong> Baunto calls himself a \"lowly sinarapan predator\" &amp; <strong>\"heartless alpha predator in the kitchen\"</strong> (haggling in <em>palengke</em>). Cites <strong>2018 BBC feature</strong> that <strong>fish can talk</strong> — worldwide fish would scream <strong>\"Go to Hell\"</strong> in unison. Blazing hot <strong>October</strong> weather.",
-      "<strong>Post-Script & Exact Recipe:</strong> Experiment succeeded (wears apron + improvised <strong>Manila paper toque</strong> sans t-shirt), yet seeing hundreds of thousands of fish perish for <strong>1 kg</strong> leads to his closing plea: <strong>\"Consume with conscience.\"</strong> Ingredients: <strong>1 kg sinarapan</strong>, <strong>⅓ kg sea salt + 3 tbsp extra</strong>, <strong>3 thumbs ginger (optional, unusual for purists)</strong>, <strong>1,000 kg moral fiber</strong>. Steps: wash/drain 5 min → mix salt/julienned ginger/moral fiber (prevent mold) → boil jar/lid <strong>8 min</strong> &amp; dry → ferment cool/dark <strong>≥4 days</strong> → remove <strong>greyish liquid</strong> &amp; press with fork → sprinkle 3 tbsp salt → ferment <strong>3 more days (1 week total)</strong> → serve in <strong>tomato-cucumber salad (Mëranaw)</strong> or <strong>tomato-based scrambled egg (Maguindanaon)</strong> → fridge."
-    ]
-  }
-];
-
-/* ==========================================================================
-   💀 NIGHTMARE GENIUS GAUNTLET — 25 ULTRA-SADISTIC FINE-PRINT QUESTIONS
-   Covers ALL 3 FULL PDFs + FULL HANDOUTS + 8-PAGE NOTES • NO TIMER • REDO ON MISS
+   😈 NIGHTMARE GENIUS GAUNTLET (25 BRUTAL Qs — ZERO-CHOICE RECALL & FINE PRINT)
+   All IDs 101–125 • Stage 5 • Integrated into per-lesson quizzes too!
    ========================================================================== */
 window.NIGHTMARE_QUESTIONS = [
   {
     id: 101,
     stage: 5,
-    lessonKey: "f_goodman",
+    lessonKey: "t2_family",
+    lesson: "💀 NIGHTMARE • Lesson 6 (Family)",
     type: "input",
-    lesson: "💀 Nightmare • Good Man Fine-Print Sniper",
-    prompt: "<strong>NO CHOICES! ✍️</strong> In <em>A Good Man Is Hard to Find</em>, what exact <strong>5-digit car mileage</strong> did the grandmother write down when the family left Atlanta at 8:45?",
-    placeholder: "Type 5-digit mileage...",
-    acceptedAnswers: ["55890", "55 890"],
-    displayAnswer: "55890",
-    hint: "Starts with 558__ — she wrote it down to see how many miles they traveled!",
-    explanation: "Page 3 of <em>A Good Man Is Hard to Find</em>: they left Atlanta at <strong>8:45</strong> with the car mileage at exactly <strong>55890</strong>!"
+    prompt: "<strong>TYPE-IT RECALL:</strong> What is the CST principle stating that decisions should be made at the <strong>lowest level capable of handling them</strong>, so larger institutions assist rather than replace smaller ones?",
+    placeholder: "Type the 1-word CST principle...",
+    displayAnswer: "Subsidiarity",
+    acceptedAnswers: ["subsidiarity", "principle of subsidiarity"],
+    hint: "Starts with 'S' — comes from Latin 'subsidium' (help/assistance).",
+    explanation: "<strong>Subsidiarity</strong> protects families and local communities from being taken over OR abandoned by higher authorities."
   },
   {
     id: 102,
     stage: 5,
-    lessonKey: "f_chayko",
+    lessonKey: "t2_family",
+    lesson: "💀 NIGHTMARE • Lesson 6 (Family)",
     type: "input",
-    lesson: "💀 Nightmare • Chay Ko Exact Chinese Characters",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Ahma learned to read Chinese in her 50s, yet could only write her own name: her surname <strong>Lin</strong> and one other character meaning <strong>\"peace.\"</strong> Type that exact 4-letter word!",
-    placeholder: "Type the 4-letter word...",
-    acceptedAnswers: ["ping", "lin ping"],
-    displayAnswer: "ping",
-    hint: "Four letters, starts with P — rhymes with 'sing'!",
-    explanation: "Page 7 of <em>Chay Ko</em>: \"She never learned to write in Chinese but could manage her name: her surname <strong>Lin</strong> and <strong>ping</strong>, the word for peace.\""
+    prompt: "<strong>TYPE-IT RECALL:</strong> Complete the famous title of the family in Lesson 6: because it is where we first learn prayer, sacrifice, unconditional love, and justice, the family is called the <strong>'______ Church.'</strong> (Type the 1 missing word!)",
+    placeholder: "Type the missing word...",
+    displayAnswer: "Domestic",
+    acceptedAnswers: ["domestic", "domestic church"],
+    hint: "Starts with 'D' — relating to the home/household!",
+    explanation: "The family is called the <strong>Domestic Church</strong> (and as a mission team it must <em>Pray, Serve, Love, and Witness Together</em>)."
   },
   {
     id: 103,
     stage: 5,
-    lessonKey: "f_sinarapan",
+    lessonKey: "t2_family",
+    lesson: "💀 NIGHTMARE • Lesson 6 (Family)",
     type: "mcq",
-    lesson: "💀 Nightmare • Sinarapan Exact Numbers",
-    prompt: "<strong>MICRO-STAT SNIPER!</strong> According to Assad Baunto's <em>Chef Whites Sinarapan</em>, what exact percentage of global biodiversity has humanity wiped out in the last 50 years (Living Planet Report), AND how far south of Marawi City is <strong>Malabang</strong>?",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> In Lesson 6, under which specific modern challenge is the <strong>rise of OFWs (Overseas Filipino Workers)</strong> straining parenting and marital bonds explicitly classified?",
     options: [
-      "68 percent biodiversity wiped out; Malabang is 74 kilometers south of Marawi City",
-      "50 percent biodiversity wiped out; Malabang is 68 kilometers south of Marawi City",
-      "74 percent biodiversity wiped out; Malabang is 1,522 kilometers east of Marawi City",
-      "86 percent biodiversity wiped out; Malabang is 120 kilometers south of Marawi City"
+      "Conflicts and Social Tension — Economic and Geographic Strain",
+      "Anthropological — Commitment and Consumerism",
+      "Cultural — Rise of Individualism",
+      "Religious — Relegating Faith to the Background"
     ],
     answer: 0,
-    hint: "Biodiversity loss = high 60s%; Malabang distance = mid-70s km (1,522 km is Palau)!",
-    explanation: "Page 3 of <em>Chef Whites Sinarapan</em>: <strong>68 percent</strong> of global biodiversity wiped out in 50 years (Living Planet Report), and coastal <strong>Malabang</strong> is <strong>74 kilometers south of Marawi City</strong>!"
+    hint: "Forced migration and economic injustice separate parents geographically from children.",
+    explanation: "The <strong>rise of OFWs</strong> appears under <strong>Conflicts and Social Tension (Economic and Geographic Strain)</strong> alongside economic injustice, forced migration, wealth concentration, and systemic stress."
   },
   {
     id: 104,
     stage: 5,
-    lessonKey: "f_goodman",
-    type: "mcq",
-    lesson: "💀 Nightmare • Good Man Suitor Fine Print",
-    prompt: "In the grandmother's story about her wealthy former suitor <strong>Mr. Edgar Atkins Teagarden</strong> (from Jasper, Georgia), what initials did he carve into his Saturday watermelons, AND what stock made him rich?",
-    options: [
-      "E. A. T. — and he bought Coca-Cola stock when it first came out",
-      "E. T. G. — and he bought Georgia granite & railroad stock",
-      "A. T. E. — and he bought Florida citrus & hotel stock",
-      "T. E. A. — and he bought Atlanta Journal newspaper stock"
-    ],
-    answer: 0,
-    hint: "His initials spelled a 3-letter verb — which is why a boy ate the watermelon off the porch — and the drink is Atlanta's most famous soda!",
-    explanation: "Mr. <strong>Edgar Atkins Teagarden</strong> carved <strong>E. A. T.</strong> on Saturday watermelons and grew wealthy after buying <strong>Coca-Cola stock</strong> when it first came out!"
+    lessonKey: "t2_commongood",
+    lesson: "💀 NIGHTMARE • Lesson 7 (Common Good)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> What exact <strong>Catechism of the Catholic Church</strong> paragraph number gives the official definition of the common good as <em>\"the sum total of social conditions...\"</em>? (Format: e.g., CCC 1906)",
+    placeholder: "Type CCC number (e.g. CCC 1906)...",
+    displayAnswer: "CCC 1906",
+    acceptedAnswers: ["ccc 1906", "1906", "ccc1906"],
+    hint: "One number right before CCC 1907 (respect for the person)!",
+    explanation: "<strong>CCC 1906</strong> defines the common good as the sum total of social conditions enabling groups and individuals to reach fulfillment more fully and easily. (<em>CCC 1907</em> is Element 1; <em>CCC 1909</em> is Element 3.)"
   },
   {
     id: 105,
     stage: 5,
-    lessonKey: "f_chayko",
-    type: "mcq",
-    lesson: "💀 Nightmare • Chay Ko Exact Family Tree",
-    prompt: "<strong>BRUTAL FAMILY TREE CHECK!</strong> When Ahma was widowed in <strong>1928</strong>, she raised <strong>7 children</strong> (4 mestizo stepchildren from Filipina wife <strong>Clara Divino</strong> + 3 of her own). Which list separates the 4 stepchildren vs. her 3 biological children accurately?",
-    options: [
-      "4 from Clara Divino: Bienvenido, Antonia, Esperanza (Tita Panching), Narciso; 3 biological: Jose, Julio (Michael's father), Pilar",
-      "4 from Clara Divino: Jose, Julio, Pilar, Narciso; 3 biological: Bienvenido, Antonia, Esperanza",
-      "4 from Clara Divino: Bienvenido, Charlie, Rhea, Narciso; 3 biological: Jose, Julio, Tina",
-      "4 from Clara Divino: Manuel, Antonia, Pilar, Narciso; 3 biological: Jose, Julio, Pinhua"
-    ],
-    answer: 0,
-    hint: "Michael's father is Julio, Uncle Jose ran the temple later, and Narciso was the youngest MESTIZO son!",
-    explanation: "Page 5 of <em>Chay Ko</em>: 4 children from <strong>Clara Divino</strong> (<strong>Bienvenido, Antonia, Esperanza, Narciso</strong>) + 3 of Ahma's own (<strong>Jose, father Julio, Pilar</strong>). (Tita Panching/Esperanza married Manuel Generoso Cabaguio!)"
+    lessonKey: "t2_commongood",
+    lesson: "💀 NIGHTMARE • Lesson 7 (Common Good)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> Type the exact title of <strong>Pope Francis's</strong> encyclical cited in BOTH Lesson 7 (5 obstacles to social friendship) and Lesson 10 (Dialogue No. 198 & Social Friendship Nos. 106–107):",
+    placeholder: "Type the 2-word Latin/Italian encyclical title...",
+    displayAnswer: "Fratelli Tutti",
+    acceptedAnswers: ["fratelli tutti"],
+    hint: "Two words meaning 'Brothers and Sisters All' — starts with 'F'!",
+    explanation: "<strong>Fratelli Tutti</strong> teaches that the common good is essential to social friendship and peaceful coexistence, calling us to dialogue (No. 198), social friendship (Nos. 106–107), and solidarity (No. 116)."
   },
   {
     id: 106,
     stage: 5,
-    lessonKey: "l12",
+    lessonKey: "t2_commongood",
+    lesson: "💀 NIGHTMARE • Lesson 7 (Common Good)",
     type: "mcq",
-    lesson: "💀 Nightmare • Page 2 Theme Fine Print",
-    prompt: "<strong>EVIL TRAP!</strong> Five specific theme examples are printed under <em>Theme</em> in Lesson 1–2. Which one is <strong>NOT</strong> on that exact list?",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> In the Common Good Session 1 Outreach Action Plan (Slides 30–33), Part 2 requires THREE exact components. Which option lists ALL THREE correctly?",
     options: [
-      "Power of Nature",
-      "Traumatic Effects of War",
-      "Triumph of True Love",
-      "Survival of the Fittest"
+      "Project Name & Objective, Action Plan (timeline, resources, budget, member roles), and Safety & Ethics Checklist",
+      "Budget Audit, Parish Tax Receipt, and Political Endorsement Letter",
+      "Social Media Hashtag, Sponsorship Banner, and Individual Essay",
+      "Community Vision Note, Pastoral Circle Roleplay, and Written Exam"
     ],
-    answer: 2,
-    hint: "The 5 real examples are darker/heavier: Nature, War, Inner Struggle, Justice, Survival!",
-    explanation: "Lesson 1–2 lists exactly 5 Theme examples: <strong>Power of Nature, Traumatic Effects of War, Man's Inner Struggle, Serving Justice, and Survival of the Fittest</strong>. <em>Triumph of True Love</em> is NOT listed!"
+    answer: 0,
+    hint: "Objective + Action Plan + a checklist protecting safety and ethical engagement!",
+    explanation: "Slide 32 specifies the 3 exact components of Part 2 (Project Proposal & Activity Design): <strong>(1) Project Name & Objective</strong>, <strong>(2) Action Plan</strong> (timeline, resources, budget, assigned roles), and <strong>(3) Safety & Ethics Checklist</strong>."
   },
   {
     id: 107,
     stage: 5,
-    lessonKey: "l7",
-    type: "input",
-    lesson: "💀 Nightmare • Topic 7 Author Recall",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the full name of the writer of the essay <em>\"Profiles in Journalism\"</em> (cited in Sabanpan-Yu, 2016) who classified Cradle-to-Current, Niche, and Paragraph Profiles!",
-    placeholder: "Type writer's name...",
-    acceptedAnswers: ["jacqi banaszynski", "banaszynski", "jacqui banaszynski"],
-    displayAnswer: "Jacqi Banaszynski",
-    hint: "First name Jacqi (J-a-c-q-i), Polish surname starting with 'Banasz...'!",
-    explanation: "<strong>Jacqi Banaszynski</strong> wrote <em>\"Profiles in Journalism\"</em> (cited in Sabanpan-Yu, 2016), defining Cradle-to-Current, Niche, and Paragraph Profiles!"
+    lessonKey: "t2_commongood",
+    lesson: "💀 NIGHTMARE • Lesson 7 (Common Good)",
+    type: "match",
+    prompt: "<strong>NIGHTMARE MATCH:</strong> Pair all 4 Biblical Underpinnings from the Common Good Compilation Slides with their EXACT verse reference!",
+    pairs: [
+      { left: "Philippians 2:4", right: "\"Let each of you look not only to his own interests, but also to the interests of others.\"" },
+      { left: "Jeremiah 29:7", right: "\"Seek the welfare of the city where I have sent you into exile... in its welfare you will find your welfare.\"" },
+      { left: "Isaiah 1:17", right: "\"Learn to do good; seek justice, correct oppression.\"" },
+      { left: "Matthew 25:35–40", right: "Jesus identifies himself with those who are hungry, thirsty, poor, sick, and in need." }
+    ],
+    hint: "Philippians = interests of others; Jeremiah = welfare of the city; Isaiah = seek justice/correct oppression; Matthew = hungry/poor/sick.",
+    explanation: "Every single verse comes directly from the Common Good deck: <strong>Philippians 2:4</strong>, <strong>Jeremiah 29:7</strong>, <strong>Isaiah 1:17</strong>, and <strong>Matthew 25:35–40</strong>!"
   },
   {
     id: 108,
     stage: 5,
-    lessonKey: "f_sinarapan",
-    type: "mcq",
-    lesson: "💀 Nightmare • Sinarapan Talking Fish & Toque",
-    prompt: "In <em>Chef Whites Sinarapan</em>, what did the <strong>2018 BBC feature</strong> report — what does Baunto imagine fish worldwide would shout at us — AND what material does he use for his <strong>improvised chef's toque</strong> in the post-script?",
-    options: [
-      "Fish can talk; they'd blast \"Go to Hell\" in unison; his improvised toque is made of Manila paper (worn sans t-shirt)",
-      "Fish recognize human faces; they'd shout \"Stop the quota!\"; his improvised toque is made of banana leaf",
-      "Gobies sing at night; they'd whisper \"Consume with conscience\"; his improvised toque is made of newspaper",
-      "Fish feel market scarcity; they'd cry \"Tax the rich!\"; his improvised toque is made of Sagrada Familia cardboard"
-    ],
-    answer: 0,
-    hint: "2018 BBC: fish can ___ → blunt 3-word curse → classic Filipino school-report paper!",
-    explanation: "Page 6 of <em>Chef Whites Sinarapan</em>: a <strong>2018 BBC feature</strong> revealed <strong>fish can talk</strong> (Baunto imagines a global blast of <strong>\"Go to Hell\"</strong>), and in the post-script he dons an apron and an improvised toque made of <strong>Manila paper</strong> sans t-shirt!"
+    lessonKey: "t2_work",
+    lesson: "💀 NIGHTMARE • Lesson 8 (Work)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> Type the exact Latin title of <strong>St. John Paul II's 1981 encyclical</strong> on human work, famous for the principle <em>\"Work exists for the human person\"</em>:",
+    placeholder: "Type the 2-word Latin title...",
+    displayAnswer: "Laborem Exercens",
+    acceptedAnswers: ["laborem exercens"],
+    hint: "Two words meaning 'On Human Work' — starts with 'Laborem...'",
+    explanation: "<strong>Laborem Exercens (1981)</strong> by St. John Paul II establishes that <em>\"work exists for the human person\"</em> — never the human person for work or profit."
   },
   {
     id: 109,
     stage: 5,
-    lessonKey: "f_goodman",
+    lessonKey: "t2_work",
+    lesson: "💀 NIGHTMARE • Lesson 8 (Work)",
     type: "mcq",
-    lesson: "💀 Nightmare • Good Man Exact Chronology & Details",
-    prompt: "Which detail from <em>A Good Man Is Hard to Find</em> is <strong>100% TEXTUALLY TRUE</strong> (not subtly altered)?",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> In Lesson 8's Biblical Foundation, which TWO Gospel verses are specifically cited to prove that work is compatible with human dignity because <strong>Jesus is a carpenter and a carpenter's son</strong>?",
     options: [
-      "The Misfit claims his daddy died in 1919 of the epidemic flu and is buried in the Mount Hopewell Baptist churchyard",
-      "The grandmother claims the car turned over three times, and The Misfit corrects her saying \"Twice\"",
-      "At The Tower, Red Sammy's wife puts a dime in the nickelodeon to play \"The Tennessee Waltz\"",
-      "Hiram wears a red sweatshirt with a silver stallion embossed on the front while Bobby Lee checks the car hood"
+      "Mark 6:3 and Matthew 13:55",
+      "Luke 2:14 and John 10:10",
+      "Matthew 25:14–30 and Matthew 25:35–40",
+      "Genesis 1:26–28 and 2 Thessalonians 3:7–12"
     ],
     answer: 0,
-    hint: "Check every subtle swap! (Car turned over ONCE, not twice; MOTHER put the dime in; BOBBY LEE wore the silver stallion shirt!)",
-    explanation: "The Misfit insists his daddy died in <strong>1919 of the epidemic flu</strong> and lies in <strong>Mount Hopewell Baptist churchyard</strong>! (Traps dodged: grandmother said 'twice' → Misfit corrected 'Once'; the children's mother put the dime in; Bobby Lee wore the silver stallion sweatshirt while Hiram checked the hood.)"
+    hint: "One verse in Mark (chapter 6) and one verse in Matthew (chapter 13)!",
+    explanation: "<strong>Mark 6:3</strong> ('Is not this the carpenter?') and <strong>Matthew 13:55</strong> ('Is not this the carpenter's son?') are cited in Lesson 8 to affirm that ordinary manual work carries full human dignity."
   },
   {
     id: 110,
     stage: 5,
-    lessonKey: "f_chayko",
-    type: "match",
-    lesson: "💀 Nightmare • Chay Ko People & Temples",
-    prompt: "<strong>DEEP CAST MATCH!</strong> Pair all 4 supporting people in Michael Tan's <em>Chay Ko</em> with their exact roles (0 mistakes!):",
-    pairs: [
-      { left: "Sim Lian Ko", right: "Chay ko from Che Wan Temple in Manila who advised Ahma" },
-      { left: "Siu Yin Ko", right: "Chay ko who founded Po Chong Temple in Cubao, Quezon City" },
-      { left: "Tina Chua (daughter of Ngo Siu Kan)", right: "Flies from Manila to Davao 3x/year; told of Ahma's dishwashing panata" },
-      { left: "Uncle Jose & Auntie Pinhua", right: "Caring for Po Lian Temple when Michael visited in October 2010" }
-    ],
-    hint: "Sim Lian Ko = Che Wan (Manila); Siu Yin Ko = Po Chong (Cubao); Tina Chua = flies 3x/year; Jose & Pinhua = 2010 caretakers!",
-    explanation: "Every single supporting name in <em>Chay Ko</em> nailed!! Even the two advisor <em>chay ko</em> temples (Che Wan &amp; Po Chong)!"
+    lessonKey: "t2_work",
+    lesson: "💀 NIGHTMARE • Lesson 8 (Work)",
+    type: "tf",
+    prompt: "<strong>TRAP CHECK:</strong> True or False — According to Lesson 8 (Principle 4: Worker's Rights & Participation), CST views <strong>worker unions</strong> as divisive political distractions that Christians should avoid joining.",
+    answer: false,
+    hint: "Look closely at Principle 4 in Lesson 8 — how does CST describe worker unions?",
+    explanation: "<strong>FALSE!</strong> Lesson 8 explicitly teaches that workers are people, not expendable resources, and that <strong>worker unions are vital in defending workers' rights and interests</strong>."
   },
   {
     id: 111,
     stage: 5,
-    lessonKey: "l7",
-    type: "multi",
-    lesson: "💀 Nightmare • Sabanpan-Yu (2016) Interview Questions",
-    prompt: "<strong>PICK ALL 5!</strong> Sabanpan-Yu (2016) lists <strong>6 specific interview questions</strong> for profiling a subject (Topic 7, Page 11). Pick the <strong>5 real questions</strong> and SKIP the 2 fakes!",
-    options: [
-      "What are the defining moments in your life?",
-      "What are your significant accomplishments?",
-      "What are your fears?",
-      "What hardships in life have challenged you?",
-      "What inspires you?",
-      "What is your exact annual net worth?",
-      "Which controversies made you famous in tabloids?"
-    ],
-    answers: [0, 1, 2, 3, 4],
-    hint: "Skip the money & tabloid fakes — the 6th real question is 'What do you consider important in life?'!",
-    explanation: "Sabanpan-Yu's 6 exact questions: <strong>defining moments, significant accomplishments, fears, hardships, inspirations, and what you consider important in life</strong>!"
+    lessonKey: "t2_stewardship",
+    lesson: "💀 NIGHTMARE • Lesson 9 (Stewardship)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> Type the exact title of Pope Francis's landmark June 18, 2015 encyclical on care for our common home (meaning <em>\"Praise Be to You\"</em>):",
+    placeholder: "Type the 2-word title...",
+    displayAnswer: "Laudato Si'",
+    acceptedAnswers: ["laudato si", "laudato si'", "laudato sii"],
+    hint: "Two words inspired by St. Francis of Assisi's Canticle of the Creatures!",
+    explanation: "<strong>Laudato Si'</strong> (published June 18, 2015) means <em>'Praise Be to You'</em> and lays the theological foundation for Integral Ecology and Ecological Conversion."
   },
   {
     id: 112,
     stage: 5,
-    lessonKey: "f_chayko",
+    lessonKey: "t2_stewardship",
+    lesson: "💀 NIGHTMARE • Lesson 9 (Stewardship)",
     type: "mcq",
-    lesson: "💀 Nightmare • Chay Ko Exact Timeline Dates",
-    prompt: "<strong>TIMELINE SNIPER!</strong> Match EVERY year in <em>Chay Ko</em> cleanly — which chronology has <strong>ZERO wrong dates</strong>?",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> Under Theme 4 (<strong>Ecological Conversion</strong>) of <em>Laudato Si'</em>, Pope Francis says technical solutions alone are not enough — we need a change of heart that moves humanity from being _______ to becoming active _______.",
     options: [
-      "Ahma born 1893 → Eldest child 1919 → Widowed 1928 → Father returned from Shanghai 1947 → Po Lian foundations 1959 → Mother ill 1965 → Michael UP grad/MISSA 1977 → Ahma died Sept. 30, 1990 (97) → Return Oct. 2010",
-      "Ahma born 1898 → Eldest child 1919 → Widowed 1930 → Father returned 1947 → Po Lian foundations 1955 → Mother ill 1965 → Michael UP grad 1977 → Ahma died 1995 (97) → Return 2010",
-      "Ahma born 1893 → Eldest child 1922 → Widowed 1928 → Father returned 1939 → Po Lian foundations 1959 → Mother ill 1968 → Michael UP grad 1977 → Ahma died Sept. 30, 1990 (97) → Return 2007",
-      "Ahma born 1893 → Eldest child 1919 → Widowed 1928 → Father returned 1947 → Po Lian foundations 1965 → Mother ill 1959 → Michael UP grad 1980 → Ahma died Sept. 30, 1990 (97) → Return 2010"
+      "From 'consumers' to active 'stewards'",
+      "From 'citizens' to passive 'observers'",
+      "From 'stewards' to profitable 'extractors'",
+      "From 'neighbors' to isolated 'competitors'"
     ],
     answer: 0,
-    hint: "Check 1893 + 97 = 1990! Po Lian laid in 1959, mother ill in 1965, UP Diliman 1977, 20th anniversary Oct 2010!",
-    explanation: "The complete <em>Chay Ko</em> timeline: <strong>1893</strong> (born) → <strong>1919</strong> (eldest child) → <strong>1928</strong> (widowed) → <strong>1947</strong> (father back from Shanghai) → <strong>1959</strong> (Po Lian laid) → <strong>1965</strong> (mother ill) → <strong>1977</strong> (UP/MISSA) → <strong>Sept. 30, 1990</strong> (died at 97) → <strong>Oct. 2010</strong> (20th-anniversary return)!"
+    hint: "Breaking free from throwaway culture shifts our identity from buying/discarding to caring/protecting.",
+    explanation: "<strong>Ecological Conversion</strong> calls for a change of heart and lifestyle: breaking free from the toxic <strong>throwaway culture</strong> and moving from passive <strong>'consumers'</strong> to active <strong>'stewards.'</strong>"
   },
   {
     id: 113,
     stage: 5,
-    lessonKey: "l12",
-    type: "input",
-    lesson: "💀 Nightmare • Lesson 1–2 Plot Spelling",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the exact name of the <strong>4-Part plot structure</strong> (Intro, Development, Twist, Conclusion) whose parts may feel like separate stories!",
-    placeholder: "Type plot structure name...",
-    acceptedAnswers: ["kishontenketsu", "kishotenketsu"],
-    displayAnswer: "Kishontenketsu",
-    hint: "Starts with 'Kisho...' and ends with '...ketsu'!",
-    explanation: "<strong>Kishontenketsu</strong> — 4-Part structure (Intro, Development, Twist, Conclusion) where parts may feel like separate stories!"
+    lessonKey: "t2_stewardship",
+    lesson: "💀 NIGHTMARE • Lesson 9 (Stewardship)",
+    type: "mcq",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> Under Theme 1 of <em>Laudato Si'</em> (<strong>Everything is connected</strong>), the Stewardship slides highlight THREE exact catchphrases. Which option lists all three?",
+    options: [
+      "Web of Life • Global Domino Effect • No Human is an Island",
+      "Survival of the Fittest • Profit First • Isolated Progress",
+      "Pray • Serve • Witness",
+      "Insertion • Analysis • Reflection"
+    ],
+    answer: 0,
+    hint: "A web, a domino effect across countries, and an island metaphor!",
+    explanation: "Theme 1 (<em>Everything is connected</em>) uses three exact ideas: <strong>Web of Life</strong> (nature, economics, and culture linked), <strong>Global Domino Effect</strong> (a choice in one country ripples globally), and <strong>No Human is an Island</strong> (climate crisis cannot be solved without solving social problems)."
   },
   {
     id: 114,
     stage: 5,
-    lessonKey: "f_sinarapan",
-    type: "mcq",
-    lesson: "💀 Nightmare • Sinarapan Recipe Fine Print",
-    prompt: "In Assad Baunto's <em>pusän</em> instructions, why does Step 2 warn that adding <strong>julienned ginger</strong> is controversial, AND how long must you boil the container & lid in Step 3?",
-    options: [
-      "It is unusual for the traditional way of making pusän among purists (and mixing well prevents mold growth); boil container and lid for about 8 minutes",
-      "It destroys the greyish fermentation liquid on Day 4; boil container and lid for about 5 minutes",
-      "It turns Mëranaw pusän into Maguindanaon uyap; boil container and lid for about 15 minutes",
-      "It dissolves the tiny gobies if not drained for 10 minutes; boil container and lid for about 3 minutes"
-    ],
-    answer: 0,
-    hint: "5 minutes is draining in the strainer; boiling the container & lid takes a bit longer (~8 min)!",
-    explanation: "Step 2 notes julienned ginger is <strong>\"unusual for the traditional way of making pusän among the purists\"</strong> (and mixing prevents mold); Step 3 specifies boiling the container and lid for <strong>about 8 minutes</strong>!"
+    lessonKey: "t2_mindanao",
+    lesson: "💀 NIGHTMARE • Week 4 S2 (Mindanao)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> In Group 2 of the Mindanao Stewardship cases (Deforestation in the Bukidnon Highlands), what is the name of the Indigenous community whose ancestral forest is shrinking from commercial agriculture and logging?",
+    placeholder: "Type the 1-word Indigenous group name...",
+    displayAnswer: "Manobo",
+    acceptedAnswers: ["manobo", "manobos", "manobo community"],
+    hint: "Starts with 'M' — 6 letters, living in the Bukidnon Highlands!",
+    explanation: "The <strong>Manobo</strong> community in the Bukidnon Highlands (Group 2) suffers shrinking ancestral forests, year-round springs drying up in hot months, and frequent landslides during heavy rains."
   },
   {
     id: 115,
     stage: 5,
-    lessonKey: "l8",
+    lessonKey: "t2_mindanao",
+    lesson: "💀 NIGHTMARE • Week 4 S2 (Mindanao)",
     type: "mcq",
-    lesson: "💀 Nightmare • Lesson 8 Exact Wording",
-    prompt: "According to Lesson 8, why is <strong>Literary Reportage</strong> explicitly <em>\"often contested in the journalistic community\"</em>?",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> In the Mindanao Stewardship visual contrast slides (before the Empathy Map), which TWO natural wonders of Mindanao were contrasted against <strong>Illegal Logging</strong> and <strong>Lumad Displacement</strong>?",
     options: [
-      "Because it posits that it becomes more than \"news,\" but \"stories\"",
-      "Because it forbids writers from using dialogue or POV",
-      "Because it requires a bystander narrator who stays physically absent from the scene",
-      "Because it relies exclusively on chronological family trees"
+      "Mossy Forest in Mt. Kitanglad and Enchanted River",
+      "Chocolate Hills and Taal Volcano",
+      "Mayon Volcano and Banaue Rice Terraces",
+      "Puerto Princesa Underground River and Boracay"
     ],
     answer: 0,
-    hint: "Two quoted contrasting nouns: more than ____, but ____!",
-    explanation: "Lesson 8: Literary Reportage is contested because it posits that it becomes <strong>more than \"news,\" but \"stories.\"</strong>"
+    hint: "Both are iconic Mindanao sites — a Bukidnon mountain forest and a Surigao del Sur river!",
+    explanation: "The Stewardship Session 2 slides contrast Mindanao's rich beauty — the <strong>Mossy Forest in Mt. Kitanglad</strong> and <strong>Enchanted River</strong> — against ecological and social wounds: <strong>Illegal Logging</strong> and <strong>Lumad Displacement</strong>."
   },
   {
     id: 116,
     stage: 5,
-    lessonKey: "f_goodman",
-    type: "mcq",
-    lesson: "💀 Nightmare • Good Man Exact Closing Line",
-    prompt: "Complete The Misfit's devastating epitaph for the grandmother word-for-word: <em>\"She would of been a good woman, ______________.\"</em>",
+    lessonKey: "t2_mindanao",
+    lesson: "💀 NIGHTMARE • Week 4 S2 (Mindanao)",
+    type: "multi",
+    prompt: "<strong>NIGHTMARE COMBO:</strong> Select ALL <strong>FOUR (4)</strong> exact quadrants of the <strong>Empathy Map</strong> used in Mindanao Session 2 to understand affected communities:",
     options: [
-      "\"if it had been somebody there to shoot her every minute of her life\"",
-      "\"if she hadn't of reckernized me on this dirt road\"",
-      "\"if she had only thrown away everything and followed Jesus\"",
-      "\"if Bailey had kept that yellow parrot shirt buttoned up\""
+      "Know",
+      "Think",
+      "Feel",
+      "Do",
+      "Profit",
+      "Blame"
     ],
-    answer: 0,
-    hint: "Only at gunpoint — every single minute of her life — did she drop her selfishness and show genuine grace!",
-    explanation: "The Misfit's iconic verdict: <strong>\"She would of been a good woman, if it had been somebody there to shoot her every minute of her life.\"</strong>"
+    answers: [0, 1, 2, 3],
+    hint: "Four short 1-word verbs capturing a community's lived experience!",
+    explanation: "The Session 2 <strong>Empathy Map</strong> explores a community across four quadrants: <strong>Know, Think, Feel, and Do</strong> — helping students enter the lived suffering of Mindanao's land and people before doing Pastoral Circle analysis."
   },
   {
     id: 117,
     stage: 5,
-    lessonKey: "f_chayko",
-    type: "mcq",
-    lesson: "💀 Nightmare • Chay Ko Exact Quotes & Details",
-    prompt: "In <em>Chay Ko</em>, when Michael Tan's mother became gravely ill in <strong>1965</strong> (given 6 months to live), what rigorous supplication did Ahma perform — AND what happened when Michael revisited Davao in <strong>October 2010</strong>?",
-    options: [
-      "Standing, kneeling, and gently hitting her head on the floor \"a hundred times each time\"; in Oct. 2010 he attended a medical conference, saw bay/horizon nostalgia, met 1-year-old RC (cousin Charlie & Rhea's daughter), and brought his toddlers 2 months later",
-      "Chanting sutras continuously for 7 days without water; in Oct. 2010 he attended a German conference and met Tita Panching's husband Manuel",
-      "Walking barefoot from Uyanguren to Quirino Avenue; in Oct. 2010 he met Fr. Ari Dy at Po Lian Temple for Ahma's 10th anniversary",
-      "Washing dishes 100 times for hok; in Oct. 2010 he transferred Tito Narciso's remains to a new grave"
-    ],
-    answer: 0,
-    hint: "Standing + kneeling + gently hitting her head on the floor 'a hundred times each time'; 20th anniversary = Oct 2010 + baby RC!",
-    explanation: "Ahma performed standing, kneeling, and gently hitting her head on the floor <strong>\"a hundred times each time\"</strong> (Michael's mother survived past 6 months!). In <strong>Oct. 2010</strong> (20th death anniversary), a medical conference brought him back to meet 1-year-old <strong>RC</strong> (daughter of youngest cousin Charlie &amp; Rhea) before bringing his own toddlers 2 months later."
+    lessonKey: "t2_solidarity",
+    lesson: "💀 NIGHTMARE • Lesson 10 (Solidarity)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> Type the exact Latin title of <strong>St. John Paul II's 1987 encyclical</strong> that introduced the term <strong>'structures of sin'</strong> and defined solidarity in No. 38:",
+    placeholder: "Type the 3-word Latin title...",
+    displayAnswer: "Sollicitudo Rei Socialis",
+    acceptedAnswers: ["sollicitudo rei socialis", "solicitudo rei socialis"],
+    hint: "3 words meaning 'On Social Concern' — starts with 'Sollicitudo...'",
+    explanation: "<strong>Sollicitudo Rei Socialis (1987)</strong> by Pope St. John Paul II ties 'structures of sin' tightly to personal human responsibility and defines solidarity as a firm, persevering determination for the common good."
   },
   {
     id: 118,
     stage: 5,
-    lessonKey: "l7",
-    type: "mcq",
-    lesson: "💀 Nightmare • Topic 7 Proverb & References",
-    prompt: "In Topic 7's <strong>\"A Profile in Depth\"</strong>, what exact proverb closes the interview-craft section — AND who wrote the reference worktext <em>The Art of Truth</em> (University of San Carlos Press)?",
-    options: [
-      "\"Curiosity killed the cat, but satisfaction brought it back\" — worktext by H. Sabanpan-Yu (2015)",
-      "\"Truth is stranger than fiction, but craft makes it live\" — worktext by J. Burroway (2007)",
-      "\"To know a person, walk in their living room\" — worktext by Aguila, Galan, & Wigley (2017)",
-      "\"Every life is a lotus waiting to bloom\" — worktext by Peter Jacobi (2016)"
+    lessonKey: "t2_solidarity",
+    lesson: "💀 NIGHTMARE • Lesson 10 (Solidarity)",
+    type: "match",
+    prompt: "<strong>NIGHTMARE ZERO-MISTAKE MATCH:</strong> Pair all <strong>4 Ways Individuals Contribute to Sinful Structures</strong> (LC 9) with their EXACT behavioral signature!",
+    pairs: [
+      { left: "Creators, Supporters, or Exploiters", right: "Directly create, sustain, or profit from unjust systems (e.g., politicians with ghost projects)" },
+      { left: "Indifference", right: "Knows corruption exists, doesn't join materially, yet stays silent, passive, apathetic" },
+      { left: "Fatalistic Avoidance", right: "Believes nothing can change; avoids confrontation out of powerlessness & resignation" },
+      { left: "Acceptance of the Status Quo", right: "Actively defends or justifies existing evil structures through myths, stereotypes, or ideologies" }
     ],
-    answer: 0,
-    hint: "A famous two-part cat proverb + the Cebu-based author cited throughout the handout!",
-    explanation: "Page 11 quotes: <strong>\"Curiosity killed the cat, but satisfaction brought it back.\"</strong> And Page 12 lists <strong>H. Sabanpan-Yu (2015), <em>The Art of Truth</em></strong> (University of San Carlos Press), alongside Aguila/Galan/Wigley (2017, <em>Telling the Truth</em>) and Burroway (2007, <em>Imaginative Writing</em>)."
+    hint: "Exploiters = ghost projects; Indifference = silent apathy; Fatalistic = feels powerless ('can't change'); Status Quo = justifies via myths/ideologies.",
+    explanation: "Mastering the subtle distinction between <strong>Indifference</strong> (silent apathy), <strong>Fatalistic Avoidance</strong> (resigned powerlessness), and <strong>Acceptance of the Status Quo</strong> (defending/justifying evil through myths or ideologies) is peak LDP 3 exam readiness!"
   },
   {
     id: 119,
     stage: 5,
-    lessonKey: "f_sinarapan",
-    type: "input",
-    lesson: "💀 Nightmare • Sinarapan Economist Recall",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the last name of the <strong>Cambridge economist</strong> from <em>Chef Whites Sinarapan</em> after whom the environmental tax on producers &amp; consumers of externalities is named!",
-    placeholder: "Type economist's name...",
-    acceptedAnswers: ["pigou", "arthur cecile pigou", "arthur pigou", "pigouvian"],
-    displayAnswer: "Arthur Cecile Pigou",
-    hint: "5-letter surname starting with 'Pi...' (gives us the '____vian tax')!",
-    explanation: "<strong>Arthur Cecile Pigou</strong> (Cambridge economist, early 20th century) proposed taxing external environmental costs — known as the <strong>Pigouvian tax</strong>!"
+    lessonKey: "t2_solidarity",
+    lesson: "💀 NIGHTMARE • Lesson 10 (Solidarity)",
+    type: "multi",
+    prompt: "<strong>NIGHTMARE COMBO:</strong> CST Notes (p. 16) lists exactly <strong>THREE (3) Dimensions of Solidarity</strong>. Select all 3!",
+    options: [
+      "Shared Responsibility (others' problems are our concern)",
+      "Collective Action (working together to protect dignity)",
+      "Social Transformation (changing unjust policies, practices, and structures)",
+      "Vague Compassion (feeling brief emotional pity)",
+      "Fatalistic Resignation"
+    ],
+    answers: [0, 1, 2],
+    hint: "Responsibility + Action + Transformation!",
+    explanation: "The 3 Dimensions of Solidarity in Lesson 10 are <strong>(1) Shared Responsibility</strong>, <strong>(2) Collective Action</strong>, and <strong>(3) Social Transformation</strong>."
   },
   {
     id: 120,
     stage: 5,
-    lessonKey: "l10",
+    lessonKey: "t2_conflict",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Mindanao Conflict)",
     type: "input",
-    lesson: "💀 Nightmare • Topic 11 Author Recall",
-    prompt: "<strong>NO CHOICES! ✍️</strong> Type the full name of the author of <strong><em>Chef Whites Sinarapan</em></strong> (Topic 11 Focus Text)!",
-    placeholder: "Type full name...",
-    acceptedAnswers: ["assad baunto", "baunto"],
-    displayAnswer: "Assad Baunto",
-    hint: "A____ B_____ — wrote about shirtless galunggong, pusän, Pigou, and 1,000 kg of moral fiber!",
-    explanation: "<strong>Assad Baunto</strong> wrote <em>Chef Whites Sinarapan</em> (Topic 11 Focus Text)!"
+    prompt: "<strong>TYPE-IT RECALL:</strong> What is the name of the tragic massacre during <strong>President Marcos's</strong> administration (cited under the <em>Politics</em> theme of the Mindanao conflict) in which Muslim military trainees were killed by government forces?",
+    placeholder: "Type the 1-word name of the massacre...",
+    displayAnswer: "Jabidah",
+    acceptedAnswers: ["jabidah", "jabbidah", "jabidah massacre", "jabbidah massacre"],
+    hint: "Starts with 'J' — printed 'Jabbidah' in the LC 5 handout!",
+    explanation: "The <strong>Jabidah Massacre</strong> (printed 'Jabbidah' in LC 5) occurred during President Marcos's era and is cited in the Muslim narrative as key evidence of political oppression by the Christian-dominated government."
   },
   {
     id: 121,
     stage: 5,
-    lessonKey: "l3",
-    type: "order",
-    lesson: "💀 Nightmare • Lesson 3 All 6 Story Lengths",
-    prompt: "<strong>EXACT LENGTH LADDER!</strong> Tap all <strong>6 Forms of Fiction</strong> from Lesson 3 in exact order from <strong>shortest to longest</strong>!",
-    items: [
-      "Microfiction (100 words or less)",
-      "Flash Fiction (100 – 1,500 words)",
-      "Short Story (1,000 – 10,000 words)",
-      "Novelette (7,500 – 20,000 words)",
-      "Novella (7,000 – 50,000 words)",
-      "Novel (40,000 – 120,000 words)"
-    ],
-    hint: "Micro → Flash → Short Story → Novelette ('short novella') → Novella → Novel!",
-    explanation: "Exact Lesson 3 progression from shortest to longest: <strong>Microfiction → Flash Fiction → Short Story → Novelette (short novella) → Novella → Novel</strong>!"
+    lessonKey: "t2_conflict",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Fundamentalism)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> What is the name of the extremist IS-linked fundamentalist group cited in Learning Content 5 that spread violence in <strong>Marawi City</strong>?",
+    placeholder: "Type the group's 1-word name...",
+    displayAnswer: "Maute",
+    acceptedAnswers: ["maute", "maute group"],
+    hint: "Starts with 'M' — 5 letters, linked to the Marawi siege!",
+    explanation: "The <strong>Maute</strong> group is cited in LC 5 as an extremist IS-linked example of fundamentalism in Mindanao that brought devastation to <strong>Marawi City</strong>."
   },
   {
     id: 122,
     stage: 5,
-    lessonKey: "l35",
-    type: "match",
-    lesson: "💀 Nightmare • Lesson 3.5 Exact Definitions Match",
-    prompt: "<strong>ZERO-MISTAKE GENRE MATCH!</strong> Pair all 4 Lesson 3.5 Types of Fiction with their exact defining clue:",
-    pairs: [
-      { left: "Literary Fiction", right: "World we know; modern \"slice-of-life\" & relatable characters" },
-      { left: "Speculative Fiction", right: "Includes elements which are NOT of the world we know" },
-      { left: "Crime Fiction", right: "Centres on criminal acts & especially on the investigation" },
-      { left: "Romance", right: "Basic human desire to be loved; emotionally satisfying ending" }
-    ],
-    hint: "World we know = Literary; NOT world we know = Speculative; investigation = Crime; emotionally satisfying ending = Romance!",
-    explanation: "All 4 Lesson 3.5 definitions nailed with zero mistakes! (Plus <strong>Horror</strong> = scare via unsettling elements; <strong>Action/Adventure / Man Lit</strong> = tough-as-nails heroes, exotic locales, explosive climax.)"
+    lessonKey: "t2_peace",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Peace)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> What is the <strong>Hebrew word for peace</strong> cited in Learning Content 5 that literally means <strong>'completeness'</strong> (fulfilled in Jesus, who broke down the dividing wall of hostility)?",
+    placeholder: "Type the 1-word Hebrew term...",
+    displayAnswer: "Shalom",
+    acceptedAnswers: ["shalom"],
+    hint: "Starts with 'Sh' — 6 letters!",
+    explanation: "<strong>Shalom</strong> literally means <strong>'completeness'</strong> — capturing the biblical theology of peace as the fullness of life rooted in justice and charity, not merely the absence of war."
   },
   {
     id: 123,
     stage: 5,
-    lessonKey: "l45",
-    type: "multi",
-    lesson: "💀 Nightmare • Flash Fiction 4 Aliases",
-    prompt: "<strong>PICK ALL 4!</strong> Lesson 4–5 states Flash Fiction is also known by which <strong>4 exact alternate names</strong>?",
-    options: [
-      "Sudden fiction",
-      "Short-short stories",
-      "Microfiction",
-      "Microstories",
-      "Novelettes",
-      "Character sketches"
-    ],
-    answers: [0, 1, 2, 3],
-    hint: "Skip Novelettes (Lesson 3) and Character sketches (Topic 7) — pick all four tiny/fast aliases!",
-    explanation: "Lesson 4–5 lists all 4 aliases: <strong>sudden fiction, short-short stories, microfiction, and microstories</strong>!"
+    lessonKey: "t2_peace",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Peace)",
+    type: "input",
+    prompt: "<strong>TYPE-IT RECALL:</strong> Who is the <strong>sociologist</strong> cited in Learning Content 5 who defined peace as the absence of BOTH <strong>personal/direct violence</strong> AND <strong>structural/indirect violence</strong>?",
+    placeholder: "Type the sociologist's name...",
+    displayAnswer: "Johan Galtung",
+    acceptedAnswers: ["johan galtung", "galtung"],
+    hint: "First name starts with 'J', last name starts with 'G'!",
+    explanation: "<strong>Johan Galtung</strong> formulated the sociological definition of peace requiring the elimination of BOTH direct/personal violence and indirect/structural violence (extreme poverty, starvation, discrimination, rights denial)."
   },
   {
     id: 124,
     stage: 5,
-    lessonKey: "f_goodman",
-    type: "match",
-    lesson: "💀 Nightmare • Good Man Character & Prop Match",
-    prompt: "<strong>FORENSIC DETAIL MATCH!</strong> Match these 4 vivid descriptions from <em>A Good Man Is Hard to Find</em> to the exact character (0 mistakes!):",
-    pairs: [
-      { left: "Children's Mother", right: "Face \"broad and innocent as a cabbage\"; green kerchief like rabbit's ears" },
-      { left: "Bobby Lee", right: "Fat boy in red sweatshirt with silver stallion; June Star says \"reminds me of a pig\"" },
-      { left: "Hiram", right: "Khaki pants, blue striped coat, gray hat pulled low; checks the wrecked car" },
-      { left: "The Misfit", right: "Silver-rimmed spectacles (scholarly look), bare-chested, tan & white shoes, no socks" }
+    lessonKey: "t2_peace",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Peace)",
+    type: "mcq",
+    prompt: "<strong>FINE-PRINT SNIPER:</strong> Which Pope authored the iconic Peace Building maxim quoted in Learning Content 5: <strong>\"If you want peace, work for justice\"</strong>?",
+    options: [
+      "Pope Paul VI",
+      "Pope Leo XIII",
+      "Pope Francis",
+      "Pope Benedict XVI"
     ],
-    hint: "Cabbage face = Mother; silver stallion = Bobby Lee; gray hat checking car = Hiram; scholarly spectacles & no socks = The Misfit!",
-    explanation: "100% forensic close-reading accuracy on Flannery O'Connor's unforgettable character details!"
+    answer: 0,
+    hint: "The same Pope who wrote Evangelii Nuntiandi (Lesson 6)!",
+    explanation: "<strong>Pope Paul VI</strong> declared: <strong>\"If you want peace, work for justice\"</strong> — highlighting that true peace is the fruit of justice and love, never the quiet of oppression."
   },
   {
     id: 125,
     stage: 5,
-    lessonKey: "f_sinarapan",
-    type: "input",
-    lesson: "💀 FINAL NIGHTMARE CROWN • Sinarapan Closing Plea",
-    prompt: "<strong>FINAL NIGHTMARE BOSS!! 👑💀</strong> Right before the Ingredients list in <em>Chef Whites Sinarapan</em>, Assad Baunto leaves readers with a powerful <strong>3-word alliterative motto</strong> (<em>\"______ with ______\"</em>). Type all 3 words!",
-    placeholder: "Type the 3-word closing motto...",
-    acceptedAnswers: ["consume with conscience"],
-    displayAnswer: "Consume with conscience",
-    hint: "Three words: 'C______ with c_________' — eat ethically!",
-    explanation: "<strong>\"Consume with conscience.\"</strong> — Assad Baunto's unforgettable 3-word plea after seeing hundreds of thousands of tiny sinarapan perish for a single kilogram of <em>pusän</em>! YOU JUST CONQUERED ALL 25 NIGHTMARE QUESTIONS!! 👑💎💖"
+    lessonKey: "t2_peace",
+    lesson: "💀 NIGHTMARE • Lesson 11 (Peace)",
+    type: "mcq",
+    prompt: "<strong>FINAL NIGHTMARE BOSS:</strong> In Learning Content 5, Jesus' approach to peace (<em>George, 1987</em>) opens with the angels' song in <strong>Luke 2:14</strong> (<em>\"Glory to God in the highest and upon the earth peace\"</em>) and specifically condemns which phenomenon as <strong>'one of the most brutal forms of violence'</strong> sowing hatred, death, and reprisal?",
+    options: [
+      "Terrorism",
+      "Religious pluralism",
+      "Public demonstrations by the poor",
+      "Theological exchange"
+    ],
+    answer: 0,
+    hint: "Appears directly under Element 1 (Rejection of violence) in George (1987)!",
+    explanation: "Under Element 1 (<strong>Rejection of violence</strong>), Learning Content 5 explicitly names <strong>terrorism</strong> as one of the most brutal forms of violence, sowing hatred, death, and endless cycles of revenge/reprisal — directly opposed to Jesus' transforming initiatives of peace."
+  }
+];
+
+/* ==========================================================================
+   COMPLETE TERM 2 STUDY GUIDE (ALL 8 TOPICS • STRICTLY TERM 2 ONLY)
+   ========================================================================== */
+window.STUDY_NOTES = [
+  {
+    key: "t2_family",
+    title: "🏠 Lesson 6 — The Family, Participation & Subsidiarity",
+    badge: "Term 2 • Wk 1 (pp. 10–11)",
+    color: "#ec4899",
+    bullets: [
+      "<strong>4 CST Notions of the Family:</strong> (1) <em>Cradle of Life and Love</em> — primary community, 'first and vital cell of society'; (2) <em>Born from the Communion of Persons</em> — bridge between individual identity & social participation; (3) <em>Temple for the Flame of Life</em> — serves St. John Paul II's <strong>Gospel of Life (Evangelium Vitae)</strong>, passing a <strong>'genealogy of the person'</strong> beginning & ending with God; (4) <em>Sacred and Social</em> — central institution shaping dignity and growth.",
+      "<strong>The Domestic Church:</strong> Where we learn to relate, sacrifice, love unconditionally, and build justice/civic life (<em>Gaudium et Spes</em>). As a <strong>Mission Team</strong>: <em>Pray, Serve, Love, and Witness Together</em>; transmits the Gospel (<em>Evangelii Nuntiandi</em>, Pope Paul VI).",
+      "<strong>5 Modern Challenges to the Family:</strong> (1) <em>Cultural</em> — Rise of Individualism; (2) <em>Religious</em> — Relegating Faith to the Background (private/ritualistic gap); (3) <em>Anthropological</em> — Commitment & Consumerism ('live-in' arrangements, declining marriage, child-free for material comfort); (4) <em>Conflicts & Social Tension</em> — Economic/Geographic Strain, forced migration, <strong>rise of OFWs</strong>; (5) <em>Technology</em> — Unnatural biomedical procedures reducing children to an 'act of technology' (<strong>Compendium No. 235</strong>); protect life from conception to natural death (<strong>Compendium No. 231</strong>).",
+      "<strong>Participation (Right & Duty):</strong> A <strong>Right</strong> (exclusion violates dignity) and a <strong>Duty</strong> (community survives only when members contribute). <strong>4 Arenas:</strong> <em>Family</em> (household decisions, caring for grandparents), <em>School</em> (orgs, speaking respectfully on policies), <em>Barangay & Parish</em> (SK, outreach, assemblies), <em>Nation</em> (informed voting, responsible social media, honest taxes, care of public goods).",
+      "<strong>4 Blockers of Participation:</strong> <strong>Poverty</strong> (survival leaves no time), <strong>Discrimination</strong>, <strong>Apathy</strong> ('Nothing will change'), and <strong>Exclusion</strong> (decisions made <em>for</em> people instead of <em>with</em> them).",
+      "<strong>Subsidiarity:</strong> Handle decisions at the <strong>lowest level capable</strong>; larger institutions help, never replace smaller ones. <strong>Fails in 2 ways:</strong> (1) higher authorities <em>take over</em> a smaller group, OR (2) they <em>abandon / refuse to help</em> it.",
+      "<strong>Evangelizing Culture Quote (EN 41):</strong> <em>\"Modern man listens more willingly to witnesses than to teachers, and if he does listen to teachers, it is because they are witnesses.\"</em>"
+    ]
+  },
+  {
+    key: "t2_commongood",
+    title: "🌍 Lesson 7 — The Common Good (Theory, Practice & Scenarios)",
+    badge: "Term 2 • Wk 2 (84-Slide Deck)",
+    color: "#06b6d4",
+    bullets: [
+      "<strong>Core Definition (CCC 1906):</strong> <em>\"The sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.\"</em> Covers <strong>4 dimensions</strong>: material, spiritual, cultural, and social.",
+      "<strong>5 Thinkers & Popes:</strong> <strong>Aristotle</strong> (virtuous/flourishing 'good life for all'); <strong>St. Augustine</strong> (rooted in justice, peace, love of God — united by shared love of the good, not merely shared interests); <strong>St. Thomas Aquinas</strong> (good of whole community > private interests); <strong>Pope Francis</strong> (respect for person with basic, inalienable rights ordered to integral development); <strong>Pope John Paul II</strong> (human dignity, protection of rights, solidarity).",
+      "<strong>3 Essential Elements (CCC):</strong> (1) <em>CCC 1907</em> — <strong>Respect for the person</strong> & fundamental inalienable rights; (2) <em>CCC 1908/1909</em> — <strong>Social well-being & development</strong> ('epitome of all social duties': food, clothing, health, work, education, information, right to family); (3) <em>CCC 1909</em> — <strong>Peace</strong> (stability/security of a just order ensured by morally acceptable means; basis of legitimate personal & collective defence).",
+      "<strong>Social Solidarity & Civil Society:</strong> <strong>GS 74</strong> — need wider community where each makes a specific daily contribution. <strong>RN 51</strong> (quoting Aquinas) — civil society is a 'public society' existing for the common good: <em>\"Men establish relations in common with one another in the setting up of a commonwealth.\"</em>",
+      "<strong>3 Pillars of Building for the Common Good:</strong> (1) <strong>MH 11</strong> — Firm relationship with God; life 'in all its fullness' (<em>Jn 10:10</em>) & Augustine's restless heart; (2) <strong>MH 12</strong> — Accept human limits/weakness <em>without considering them an error to be corrected</em>; beware deceitful tech promising to erase all weakness; harmonious growth measured by dignity of each & good of all; (3) <strong>Slide 24</strong> — Shared responsibility & courage; <em>\"power is made perfect in weakness\" (2 Cor 12:9)</em>; <em>\"All are given their own section of the wall\"</em> = <strong>logic of subsidiarity</strong>.",
+      "<strong>Biblical Underpinnings:</strong> <strong>Philippians 2:4</strong> (look to others' interests); <strong>Jeremiah 29:7</strong> (seek the welfare of the city in exile); <strong>Isaiah 1:17</strong> (learn to do good, seek justice, correct oppression); <strong>Matthew 25:35–40</strong> (Jesus identifies with the hungry, thirsty, poor, sick).",
+      "<strong>Fratelli Tutti & Practice:</strong> Overcome <strong>5 obstacles</strong>: Individualism, Social exclusion, Indifference toward the poor, Violence & discrimination, Excessive concern for personal interests. Outreach Plan Part 2: <em>Project Name & Objective</em>, <em>Action Plan</em> (timeline/resources/budget/roles), <em>Safety & Ethics Checklist</em>.",
+      "<strong>Session 4 Cases & Dramatizations (Fratelli Tutti §§115–117):</strong> <em>Silence Is a Choice</em> (staying quiet on misleading viral posts still carries moral responsibility); Pastoral Circle Scenarios (Polluted River & Corrupt Officials); 4 Dramatizations: <strong>G1</strong> Tech/AI for Me or Common Good; <strong>G2</strong> Garbage Nobody Owns; <strong>G3</strong> Caring for Elderly Grandparent; <strong>G4</strong> No One Left Behind (true fairness adapts roles beyond cash)."
+    ]
+  },
+  {
+    key: "t2_work",
+    title: "⚒️ Lesson 8 — Dignity of Work & Workers' Rights",
+    badge: "Term 2 • Wk 3 (p. 14)",
+    color: "#f59e0b",
+    bullets: [
+      "<strong>Core Principle:</strong> Dignity of work comes from the <strong>human person who performs it</strong>. <strong>Laborem Exercens (1981)</strong> by St. John Paul II: <em>\"Work exists for the human person.\"</em>",
+      "<strong>4 Dimensions of Labor & Work:</strong> (1) <em>Personal</em> — abilities, discipline, responsibility; (2) <em>Economic</em> — supporting self & family; (3) <em>Social</em> — cooperation & service; (4) <em>Moral & Spiritual</em> — stewardship, vocation, service.",
+      "<strong>Biblical Foundations:</strong> <strong>Genesis 1:26–28 & 2:15</strong> (participation in God's creation; cultivate & care for Eden); <strong>Mark 6:3 & Matthew 13:55</strong> (Jesus is a carpenter and carpenter's son); <strong>2 Thessalonians 3:7–12</strong> (St. Paul encourages proactive, responsible work supporting self and others).",
+      "<strong>CCC 2427–2428 — Objective vs. Subjective:</strong> <strong>Objective dimension</strong> = what is done and produced; <strong>Subjective dimension</strong> = the worker's dignity, agency, abilities, responsibility, and personal development.",
+      "<strong>5 Major Labor Principles:</strong> (1) <em>Primacy of Human Person over Profit</em> (<strong>CCC 2426–2428</strong>); (2) <em>Right to Work & Meaningful Employment</em> (<strong>Gaudium et Spes 67</strong>); (3) <em>Just Wages</em> consistent with human dignity (<strong>CCC 2434</strong>); (4) <em>Worker's Rights & Participation</em> — workers are not expendable; <strong>worker unions</strong> are vital to defend rights; (5) <em>Solidarity & Common Good</em>."
+    ]
+  },
+  {
+    key: "t2_stewardship",
+    title: "🌿 Lesson 9 — Stewardship of Creation & Laudato Si'",
+    badge: "Term 2 • Wk 4 S1 (Slides + p. 15)",
+    color: "#10b981",
+    bullets: [
+      "<strong>Stewardship & Motivation Riddle:</strong> Responsible care for creation entrusted to us. The <strong>Chicken, Fox, and Grain</strong> riddle illustrates balancing resources, nature, and people using <strong>wisdom, patience, and careful planning</strong>. (QILT video: CAFOD <em>Laudato Si' Animation</em>.)",
+      "<strong>Biblical Foundations:</strong> <strong>OT:</strong> <em>Genesis 1:28</em> ('dominion') clarified by <em>Genesis 2:15</em> — to <strong>'till'</strong> (cultivate, work, develop) and <strong>'keep'</strong> (protect, preserve, care for). <strong>NT:</strong> <em>Matthew 25:14–30</em> (<strong>Parable of the Talents</strong>) — accountable for using God-given gifts wisely for the common good.",
+      "<strong>Laudato Si' (Pope Francis, June 18, 2015) — 3 Fundamental Relationships (LS 66):</strong> (1) With <strong>God</strong>, (2) with our <strong>neighbor</strong>, (3) with <strong>the earth itself</strong> (TRAP: NOT 'with the self'!). Earth must be seen as a <strong>'gift,'</strong> NOT a <strong>'profit.'</strong>",
+      "<strong>5 Central Themes of Laudato Si' ('Praise Be to You'):</strong> (1) <em>Everything is connected</em> (<strong>Web of Life</strong>, <strong>Global Domino Effect</strong>, <strong>No Human is an Island</strong>); (2) <em>Cry of the earth & cry of the poor are one</em> (poor & Indigenous suffer worst though contributing least); (3) <em>Integral Ecology</em> (environmental, economic, political, cultural); (4) <em>Ecological Conversion</em> (change of heart moving from <strong>'consumers'</strong> to active <strong>'stewards'</strong>); (5) <em>Critique of Technocratic Paradigm</em> (tech/growth without moral limits creates <strong>throwaway culture</strong>).",
+      "<strong>4 Integral Dimensions of Ecological Responsibility (Slides 18–19 / Notes p. 15):</strong> (1) <em>God-Centered (Environmental)</em> — sacramental view grounding accountability; (2) <em>Consistent Respect (Economic)</em> — respect for human life extending to all creation; (3) <em>Ethics of Solidarity (Social)</em> — global interdependence & just sharing; (4) <em>Option for the Poor (Cultural)</em> — universal purpose of created goods, equitable use & limits of material growth."
+    ]
+  },
+  {
+    key: "t2_mindanao",
+    title: "⛰️ Week 4 S2 — Cry of the Earth & Poor in Mindanao",
+    badge: "7 Case Studies + Empathy Map",
+    color: "#14b8a6",
+    bullets: [
+      "<strong>Mindanao Visual Contrasts & Empathy Map:</strong> Rich biodiversity (<strong>Mossy Forest in Mt. Kitanglad</strong>, <strong>Enchanted River</strong>) contrasted with <strong>Illegal Logging</strong> & <strong>Lumad Displacement</strong>. <strong>Empathy Map 4 Quadrants:</strong> <em>Know, Think, Feel, Do</em>.",
+      "<strong>Pastoral Circle Applied to Mindanao:</strong> (1) <strong>Experience</strong> (What is happening?) ➜ (2) <strong>Social Analysis</strong> (Why is it happening?) ➜ (3) <strong>Theological Reflection</strong> (What does it mean in light of faith?) ➜ (4) <strong>Action</strong> (What should we do about it?).",
+      "<strong>Group 1 — Nickel Mining in Caraga (Surigao del Sur):</strong> Open-pit nickel mines turn clear water brown/silty; fishers burn more fuel for smaller catch; dust & water trigger skin/respiratory problems.",
+      "<strong>Group 2 — Deforestation in Bukidnon Highlands:</strong> Indigenous <strong>Manobo</strong> community's ancestral forest shrinks from commercial agriculture & logging; year-round springs dry up in hot months; frequent landslides during heavy rain.",
+      "<strong>Group 3 — Loss of Mangroves (Dinagat Islands):</strong> Clearing protective coastal mangroves for mining-related activities & fishponds worsened devastating storm surges and flooding during <strong>Super Typhoon Odette</strong>.",
+      "<strong>Group 4 — Ancestral Domain & Mining Conflict:</strong> <strong>Teduray-Lambangian</strong> community faces mining application on ancestral domain; promised jobs vs. loss of sacred sites, hunting grounds & traditional life; youth torn between income and ancestral duty.",
+      "<strong>Groups 5, 6 & 7:</strong> <strong>G5</strong> Lowland rice farmland flooded with muddy mining runoff (declining soil, abandoning generational farms); <strong>G6</strong> Mindanao SHS youth torn between modern online lifestyle vs. defending province's land; <strong>G7</strong> Local parish priest & youth ministry moving beyond short-term relief goods toward long-term structural action."
+    ]
+  },
+  {
+    key: "t2_solidarity",
+    title: "🤝 Lesson 10 — Social Structures & Principle of Solidarity",
+    badge: "Term 2 • LC 9 + p. 16",
+    color: "#8b5cf6",
+    bullets: [
+      "<strong>Social Structure & Organic Body Analogy:</strong> How units of society (groups, institutions, organizations) interrelate like hands, legs, and mouth in one body (families, schools, hospitals, police, markets).",
+      "<strong>Sinful vs. Graced Social Structures:</strong> <em>Sinful</em> dehumanizes, devalues life, escalates violence/poverty (child prostitution, syndicates, slavery, illegal drugs, corruption). <em>Graced</em> promotes life, dignity & care. <strong>Key Nuance:</strong> Well-intentioned institutions can <em>become sinful</em> when producing unintended ill effects (schools that don't teach, prisons that don't rehabilitate, unresponsive gov'ts, brutalizing immigration, polarizing economies).",
+      "<strong>Sollicitudo Rei Socialis (1987, St. John Paul II) — 'Structures of Sin':</strong> Tied tightly to human persons who introduce, consolidate, and sustain them. <strong>4 Contributions:</strong> (1) <em>Creators, Supporters, Exploiters</em> (e.g., politicians with ghost projects); (2) <em>Indifference</em> (silent, passive apathy); (3) <em>Fatalistic Avoidance</em> (believes it cannot change, feels powerless/resigned); (4) <em>Acceptance of the Status Quo</em> (defends/justifies evil via myths, stereotypes, or ideologies).",
+      "<strong>Structural & Personal Faith Response:</strong> Must do <strong>justice as well as charity</strong>: (1) <em>reform existing institutions</em>, (2) <em>strengthen graced institutions</em>, (3) <em>develop new institutions/structures</em>.",
+      "<strong>Solidarity Defined (SRS 38, Polish Background):</strong> Blunt assertion: <em>\"Solidarity is undoubtedly a Christian virtue.\"</em> NOT vague compassion or shallow distress, but <strong>\"a firm and persevering determination to commit oneself to the common good... because we are all really responsible for all.\"</strong> Concrete forms include personal/gov/economic decisions, <strong>public demonstrations by the poor</strong>, and <strong>sacrifice of all forms of imperialism</strong>. Quote: <em>\"We are all one family in the world.\"</em>",
+      "<strong>Fratelli Tutti Dimensions & Practices:</strong> <em>FT 116</em> (thinking/acting with responsibility for one another). <strong>3 Dimensions:</strong> <em>Shared Responsibility</em>, <em>Collective Action</em>, <em>Social Transformation</em>. <strong>2 Practices:</strong> <strong>Dialogue (FT 198)</strong> — approaching, speaking, listening, finding common ground; <strong>Social Friendship (FT 106–107)</strong> — recognizing dignity, overcoming exclusion, universal fraternity."
+    ]
+  },
+  {
+    key: "t2_conflict",
+    title: "⚖️ Lesson 11A — Mindanao Conflict, Fundamentalism & Violence",
+    badge: "Term 2 • LC 5A + p. 17",
+    color: "#ef4444",
+    bullets: [
+      "<strong>4 Themes of Mindanao Conflict (Christians vs. Muslims as Storytellers):</strong>",
+      "<strong>1. Land:</strong> Christians emphasize <strong>Legal ownership</strong> (documents, land given & developed by settlers) vs. Muslims emphasize <strong>Historical ownership</strong> (original inhabitants questioning government-backed titling).",
+      "<strong>2. Politics:</strong> Christians cite <strong>Politicization</strong> (Muslim leaders in key posts) vs. Muslims cite <strong>Political oppression</strong> by Christian-dominated gov't — e.g., <strong>Jabidah (Jabbidah) Massacre</strong> under <strong>President Marcos</strong> (Muslim military trainees killed by gov't forces).",
+      "<strong>3. Armed Struggle:</strong> Christians view Muslim groups as rebels & <strong>Ilaga</strong> as Christian defenders (Muslims saw Ilaga facilitating land grabbing) vs. Muslims view <strong>MNLF & MILF</strong> as Bangsamoro freedom fighters & Christian groups as aggressors (Christians saw MNLF/MILF as vested political interests).",
+      "<strong>4. Ideology — Fundamentalism:</strong> Term originated in the <strong>Christian world</strong> (<strong>Anglo-Saxon Protestant movement</strong> stressing Bible fundamentals). Extremist IS-linked Mindanao example: <strong>Maute</strong> group in <strong>Marawi City</strong>. Seek puritanical <strong>Sharia</strong> (banning music, alcohol, women's rights; bigoted/reactionary). Described as <strong>'religious-minded' without true 'religiosity'</strong> — cherry-picking scripture selectively.",
+      "<strong>Culture of Violence (CST Definition):</strong> <strong>Any human action that causes harm to the life and dignity of another person</strong> — including psychological, social, or spiritual harm. Therefore, <strong>injustice itself is a form of violence</strong>."
+    ]
+  },
+  {
+    key: "t2_peace",
+    title: "🕊️ Lesson 11B — Peace Building & Interreligious Dialogue",
+    badge: "Term 2 • LC 5B + p. 18",
+    color: "#6366f1",
+    bullets: [
+      "<strong>Theology of Peace (Gaudium et Spes):</strong> More than absence of war — represents <strong>fullness of life</strong>, order of justice and charity. Hebrew <strong>'shalom'</strong> = <strong>'completeness'</strong> (fulfilled in Jesus breaking down hostility).",
+      "<strong>Sociological Definition (Johan Galtung):</strong> Absence of BOTH <strong>personal/direct violence</strong> AND <strong>structural/indirect violence</strong> (extreme poverty, starvation, discrimination, denial of rights). No war ≠ peace if deplorable poverty persists.",
+      "<strong>Way A — Peace: Fruit of Justice & Love:</strong> <strong>Pope Paul VI</strong>: <em>\"If you want peace, work for justice.\"</em> <strong>Gaudium et Spes 78</strong>: NOT mere absence of war, balance of power, or dictatorship — an <strong>'initiative of justice'</strong> AND the <strong>'fruit of love, which goes beyond what justice alone can provide.'</strong>",
+      "<strong>Way B — 3 Elements in Jesus' Approach to Peace (George, 1987; Luke 2:14):</strong> (1) <strong>Rejection of violence</strong> (condemning <strong>terrorism</strong> as one of the most brutal forms sowing hatred & reprisal); (2) <strong>Love and Reconciliation rather than Retaliation</strong> (do good to haters, bless cursers, pray for persecutors); (3) <strong>Use of Transforming Initiatives</strong> (turning the other cheek = unexpected positive actions to <strong>'neutralize'</strong> violence & injustice so God's love takes root).",
+      "<strong>Way C — Interreligious Dialogue:</strong> <em>Religious pluralism</em> = healthy respectful attitude toward other faiths; <em>Interreligious dialogue</em> = being ready to <strong>profess</strong> that openly.",
+      "<strong>4 Ways of Interreligious Dialogue:</strong> (1) <em>Dialogue of Everyday Life</em> — simplest, peaceful coexistence with neighbors; (2) <em>Dialogue of Action</em> — tougher, concrete deeds <strong>placing humanity before religion</strong>; (3) <em>Dialogue of Religious Experience</em> — <strong>toughest</strong>, experiencing goodness of another faith with <strong>NO conversion</strong>; (4) <em>Dialogue of Theological Exchange</em> — listening without claiming superiority, appreciating <strong>divergence</strong> & finding <strong>convergence</strong> (also noting <em>intra-religious</em> differences within a single religion)."
+    ]
   }
 ];

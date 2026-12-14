@@ -1,6 +1,6 @@
 /* ==========================================================================
-   CREATIVE COMP 2 — BUTTER-SMOOTH RAINBOW PROGRESSIVE QUIZ ENGINE
-   Zero-lag Confetti + Web Audio + Lesson Picker + 5 Interactive Question Types
+   LEADERSHIP DEVELOPMENT PROGRAM (LDP 3 • CST TERM 2) — RAINBOW QUIZ ENGINE
+   Zero-lag Confetti + Web Audio + Lesson Picker + 6 Interactive Question Types
    ========================================================================== */
 
 (() => {
@@ -164,7 +164,7 @@
   /* ==================== LIGHTWEIGHT FLOATING STICKERS ==================== */
   function spawnBackgroundStickers() {
     const container = $("floating-stickers");
-    const icons = ["💖", "✨", "📚", "🌈", "⚡", "🎀", "🔥", "👑", "✍️", "🍜"];
+    const icons = ["💖", "✨", "🕊️", "🌿", "🤝", "⚖️", "🏠", "⚒️", "👑", "🌈"];
     container.innerHTML = "";
     for (let i = 0; i < icons.length; i++) {
       const el = document.createElement("span");
@@ -346,7 +346,7 @@
       : state.mode === "lesson"
         ? `${state.modeTitle.split(":")[0]} • ${st.difficulty}`
         : `${st.code} • ${st.difficulty}`;
-    $("hud-stage-name").textContent = isNightmare ? "Too Easy?! Mode" : st.name;
+    $("hud-stage-name").textContent = isNightmare ? "Genius Gauntlet" : st.name;
 
     $("hud-score").textContent = state.score;
     $("hud-streak").textContent = state.streak;
@@ -985,9 +985,9 @@
     const name = state.playerName;
 
     let rank = "B+";
-    let kicker = "RISING STORYTELLER ✨";
+    let kicker = "RISING CST LEADER ✨";
     let title = `Great Run, ${name}!! 💖`;
-    let loveNote = `You powered through the escalating difficulty levels, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this quiz for real! 💪🌈`;
+    let loveNote = `You powered through the escalating LDP 3 Term 2 stages, ${name}! Hit "Practice Missed Questions" below once and you're going to DESTROY this exam for real! 💪🌈`;
 
     const redeemed = state.redeemedIds.size;
     const redeemSuffix = redeemed > 0
@@ -996,26 +996,26 @@
 
     if (state.mode === "nightmare" && acc >= 90) {
       rank = "S++";
-      kicker = "💎 MYTHIC NIGHTMARE GODDESS 👑💀";
+      kicker = "💎 MYTHIC LDP 3 CST GODDESS 👑💀";
       title = `OKAY FINE ${name.toUpperCase()}, YOU'RE TOO SMART!! 😭🏆`;
-      loveNote = `NO WAY — ${acc}% ON THE 25-Q FULL-TEXT NIGHTMARE GAUNTLET?! Even with 5-digit mileages, Chinese characters, Pigou/Coase/Dale, and zero-choice recall?! Officially unstoppable.${redeemSuffix} Reynard bows down!! 👑💖✨`;
+      loveNote = `NO WAY — ${acc}% ON THE 25-Q TERM 2 CST NIGHTMARE GAUNTLET?! Even with exact encyclicals, CCC 1906, Johan Galtung, Shalom, Manobo, and zero-choice recall?! Officially unstoppable.${redeemSuffix} Reynard bows down!! 👑💖✨`;
     } else if (acc >= 92) {
       rank = "S+";
-      kicker = "ULTIMATE CREATIVE COMP QUEEN 👑🌈";
+      kicker = "ULTIMATE LDP 3 CST QUEEN 👑🌈";
       title = `ABSOLUTELY ICONIC, ${name.toUpperCase()}!! 🏆`;
-      loveNote = `WAIT A SECOND — ${acc}% ON ALL-HARD MODE?! You literally conquered every stage from Hard Stage 1 all the way to God-Tier Final Boss across ALL full texts & handouts!${redeemSuffix} Go destroy that exam!! 💖✨`;
+      loveNote = `WAIT A SECOND — ${acc}% ON ALL-HARD TERM 2 MODE?! You literally conquered every stage from Hard Stage 1 all the way to God-Tier Final Boss across ALL Term 2 CST slides & handouts!${redeemSuffix} Go destroy that exam!! 💖✨`;
     } else if (acc >= 80) {
       rank = "A+";
-      kicker = "FULL-TEXT SUPERSTAR 🌟";
+      kicker = "TERM 2 CST SUPERSTAR 🌟";
       title = `You Crushed Hard Mode, ${name}!! 💖`;
-      loveNote = `${acc}% on All-Hard Full-Text Mode — that's seriously elite, ${name}!${redeemSuffix} Hit "Re-Test Missed Questions" once and you're 100% invincible! 🔥✨`;
+      loveNote = `${acc}% on Leadership Development Program Term 2 Hard Mode — that's seriously elite, ${name}!${redeemSuffix} Hit "Practice Missed Questions" once and you're 100% invincible! 🔥✨`;
     } else if (acc >= 65) {
       rank = "A";
-      kicker = "PLOT TWIST CHAMPION ⚡";
+      kicker = "SOLIDARITY & PEACE CHAMPION ⚡";
       title = `Strong Run, ${name}!! 🎀`;
-      loveNote = `These questions pulled deep fine print from ALL 3 full texts and handouts, and you still scored ${acc}%!${redeemSuffix} Tap Practice Missed below to lock in the rest! 💕`;
+      loveNote = `These questions pulled deep encyclical fine print, Mindanao case studies, and slide drills from ALL Term 2 CST lessons, and you still scored ${acc}%!${redeemSuffix} Tap Practice Missed below to lock in the rest! 💕`;
     } else {
-      loveNote = `This new All-Hard mode starts brutal from Question 1 — every single miss just showed you an exam trap before the real test!${redeemSuffix} Hit "Practice Missed Questions" below to lock them all in! 💪🌈`;
+      loveNote = `This All-Hard LDP 3 Term 2 mode starts sharp from Question 1 — every single miss just caught a tricky exam distinction before the real test!${redeemSuffix} Hit "Practice Missed Questions" below to lock them all in! 💪🌈`;
     }
 
     $("res-rank").textContent = rank;
@@ -1072,7 +1072,7 @@
     const acc = Math.round((state.correctCount / total) * 100);
     const rank = $("res-rank").textContent;
     const text =
-      `💖 Creative Comp 2 Rainbow Quiz Result!\n` +
+      `💖 Leadership Development Program (LDP 3 • CST Term 2) Quiz Result!\n` +
       `👑 Player: ${state.playerName}\n` +
       `🏆 Rank: ${rank} (${state.correctCount}/${total} • ${acc}%)\n` +
       `⭐ Total XP: ${state.score} | 🔥 Max Streak: ${state.bestStreak}\n` +

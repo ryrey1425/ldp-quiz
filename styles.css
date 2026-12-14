@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CREATIVE COMP 2 — BUTTER-SMOOTH 60FPS HYPER-COLORFUL CANDY-POP UI
+   LEADERSHIP DEVELOPMENT PROGRAM (LDP 3 • CST TERM 2) — 60FPS CANDY-POP UI
    Zero blur animations, zero background-position repaints, zero jitter!
    ========================================================================== */
 
@@ -379,7 +379,7 @@ body.modal-open {
 
 .gradient-text {
   display: block;
-  font-size: clamp(2rem, 6vw, 3rem);
+  font-size: clamp(1.62rem, 5vw, 2.65rem);
   font-weight: 700;
   background: linear-gradient(90deg, #ff0080 0%, #ff6a00 35%, #9333ea 68%, #06b6d4 100%);
   -webkit-background-clip: text;
